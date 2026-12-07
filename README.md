@@ -14,6 +14,7 @@ Use Python 3.12. Create a virtual environment, install `requirements.txt`, and s
 | Aidy | Space policy updates | `AIDY_API_URL` and comma-separated `AIDY_TOPICS` GitHub secrets |
 | Supercluster / Sanity | Launch countdowns | `SANITY_API_URL` GitHub secret; Chromium and ChromeDriver on the runner |
 | SpaceNews, Breaking Defense, NYT | News headlines | Public RSS feeds |
+| Payload Space | Space industry headlines, marked with a violet tile | Public RSS feed at `https://payloadspace.com/feed/` |
 
 `TWITTER_USERS` is passed by the workflow but is not used by the current code. Never commit a `.env` file or API keys.
 

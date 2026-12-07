@@ -7,6 +7,7 @@ from nyt import pull_from_nyt
 from aidy import pull_from_aidy
 from breaking_defense import pull_from_breaking_defense
 from spacenews import pull_from_spacenews
+from payload import pull_from_payload
 from supercluster import pull_from_supercluster
 from vestaboard import push_to_vestaboard
 
@@ -25,6 +26,7 @@ MESSAGE_CHANGE_FREQUENCY = 7
 SOURCES = {
     "supercluster": pull_from_supercluster,
     "spacenews": pull_from_spacenews,
+    "payload": pull_from_payload,
     "nyt": pull_from_nyt,
     "aidy": pull_from_aidy,
     "breaking_defense": pull_from_breaking_defense,

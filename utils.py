@@ -12,6 +12,7 @@ NUM_OF_OLD_NEWS_TO_KEEP = 500
 SOURCES = [
     "supercluster",
     "spacenews",
+    "payload",
     "nyt",
     "aidy",
     "breaking_defense",
