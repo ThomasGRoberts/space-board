@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 0 | 0 |
-| spacenews | 0 | 0 | 0 | 0 |
+| spacenews | 7 | 7 | 1 | 1 |
 | breaking_defense | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4523,3 +4523,4 @@
 - **Nov 04, 12:59 AM** - After Flying Past the Moon, an Artemis II Astronaut Lands at a New Job in California (nyt)
 - **Nov 04, 04:09 PM** - As Picard on ‘Star Trek’, Patrick Stewart Influenced Generations of Scientists (nyt)
 - **Nov 05, 09:44 AM** - As Picard on ‘Star Trek’, Patrick Stewart Influenced Generations of Scientists (nyt)
+- **Dec 07, 01:12 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
