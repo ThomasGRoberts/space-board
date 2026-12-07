@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 0 | 0 |
 | spacenews | 7 | 7 | 1 | 1 |
-| breaking_defense | 0 | 0 | 0 | 0 |
+| breaking_defense | 2 | 2 | 1 | 1 |
 
 # Shown Order
 
@@ -4524,3 +4524,4 @@
 - **Nov 04, 04:09 PM** - As Picard on ‘Star Trek’, Patrick Stewart Influenced Generations of Scientists (nyt)
 - **Nov 05, 09:44 AM** - As Picard on ‘Star Trek’, Patrick Stewart Influenced Generations of Scientists (nyt)
 - **Dec 07, 01:12 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
+- **Dec 07, 01:52 PM** - China tested a space-based interceptor: Report (breaking_defense)

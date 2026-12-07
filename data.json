@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "b7be6f6c8f65a31889bafb5f0bd15f64",
+    "trigger_count": 0,
+    "current_item_id": "b48bf2bcc16330a5e4536a169dcebc8e",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10084,6 +10084,27 @@
             "shown": false,
             "type": "news",
             "fetched_datetime": "2026-12-07T13:12:19.422372Z"
+        },
+        {
+            "id": "b48bf2bcc16330a5e4536a169dcebc8e",
+            "source": "breaking_defense",
+            "text": "China tested a space-based interceptor: Report",
+            "source_link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:51:58.233735Z",
+            "shown_at": [
+                "2026-12-07T13:52:09.226218Z"
+            ]
+        },
+        {
+            "id": "d26ca191ef7edc600ac6d187855e51c4",
+            "source": "breaking_defense",
+            "text": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+            "source_link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:51:58.233778Z"
         }
     ]
 }
