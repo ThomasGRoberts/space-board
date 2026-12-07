@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "1dd690373b807499c2ec7136cfd185be",
+    "trigger_count": 0,
+    "current_item_id": "a0b4e90369539ac925e50e623ca1d247",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10273,6 +10273,18 @@
             "shown": false,
             "type": "news",
             "fetched_datetime": "2026-12-07T17:56:49.656002Z"
+        },
+        {
+            "id": "a0b4e90369539ac925e50e623ca1d247",
+            "source": "breaking_defense",
+            "text": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
+            "source_link": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T22:56:52.062454Z",
+            "shown_at": [
+                "2026-12-07T22:56:52.828614Z"
+            ]
         }
     ]
 }
