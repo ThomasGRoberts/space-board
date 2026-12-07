@@ -13,9 +13,8 @@ logging = Logger.setup_logger(__name__)
 # Example pubDate format: "Fri, 22 Sep 2023 09:13:12 +0000"
 date_format = "%a, %d %b %Y %H:%M:%S %z"
 
-# Define the allowed date range (last 2 days)
-MAX_AGE_DAYS = 2  
-cutoff_date = datetime.now().date() - timedelta(days=MAX_AGE_DAYS)
+# Include recent headlines after a weekend or a workflow outage.
+MAX_AGE_DAYS = 7
 
 def pull_from_breaking_defense(already_pushed: List[str]) -> List[str]:
     res = []
@@ -50,7 +49,7 @@ def pull_from_breaking_defense(already_pushed: List[str]) -> List[str]:
 
 
             created_at = datetime.strptime(pubdate_elem.text, date_format)
-            if created_at.date() < cutoff_date:
+            if created_at < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS):
                 continue
 
             id = md5((SOURCE + message).encode()).hexdigest()

@@ -1,7 +1,7 @@
 from typing import List
 import requests
 from hashlib import md5
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import xml.etree.ElementTree as ET  # NOQA
 
 from logger import Logger
@@ -15,6 +15,7 @@ logging = Logger.setup_logger(__name__)
 
 # Sat, 21 Sep 2024 06:32:38 +0000
 date_format = "%a, %d %b %Y %H:%M:%S %z"
+MAX_AGE_DAYS = 7
 
 
 def pull_from_spacenews(already_pushed: List[int]) -> List[str]:
@@ -43,7 +44,7 @@ def pull_from_spacenews(already_pushed: List[int]) -> List[str]:
                 continue
 
             created_at = datetime.strptime(item.find('./pubDate').text, date_format)
-            if created_at.date() != datetime.now(created_at.tzinfo).date():
+            if created_at < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS):
                 continue
 
             id = md5((SOURCE + message).encode()).hexdigest()
