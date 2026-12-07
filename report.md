@@ -5,7 +5,7 @@
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 | breaking_defense | 2 | 2 | 2 | 2 |
-| payload | 13 | 13 | 4 | 4 |
+| payload | 13 | 13 | 5 | 5 |
 
 # Shown Order
 
@@ -4538,3 +4538,4 @@
 - **Dec 07, 07:56 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
 - **Dec 07, 08:32 PM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
 - **Dec 07, 09:06 PM** - Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots (payload)
+- **Dec 07, 09:42 PM** - ICON is Producing and Selling Simulated Moon Dust (payload)
