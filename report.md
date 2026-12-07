@@ -5,7 +5,7 @@
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 | breaking_defense | 3 | 3 | 3 | 3 |
-| payload | 13 | 13 | 6 | 6 |
+| payload | 13 | 13 | 7 | 7 |
 
 # Shown Order
 
@@ -4541,3 +4541,4 @@
 - **Dec 07, 09:42 PM** - ICON is Producing and Selling Simulated Moon Dust (payload)
 - **Dec 07, 10:16 PM** - Exclusive: Aalyria Breaks Its Own Laser Comms Record (payload)
 - **Dec 07, 10:56 PM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
+- **Dec 07, 11:32 PM** - Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse (payload)
