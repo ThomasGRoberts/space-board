@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d1211d16de58fb46d60e88374b290e50",
+    "trigger_count": 0,
+    "current_item_id": "d0aed624392d3900c54dfdf68f7a5c65",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10096,9 +10096,12 @@
             "source": "spacenews",
             "text": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
             "source_link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422372Z"
+            "fetched_datetime": "2026-12-07T13:12:19.422372Z",
+            "shown_at": [
+                "2026-12-07T19:56:45.389181Z"
+            ]
         },
         {
             "id": "b48bf2bcc16330a5e4536a169dcebc8e",

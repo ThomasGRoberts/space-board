@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 1 | 1 | 1 | 1 |
-| spacenews | 7 | 7 | 6 | 6 |
+| spacenews | 7 | 7 | 7 | 7 |
 | breaking_defense | 2 | 2 | 2 | 2 |
 | payload | 13 | 13 | 2 | 2 |
 
@@ -4535,3 +4535,4 @@
 - **Dec 07, 05:56 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
 - **Dec 07, 06:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 07, 07:06 PM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)
+- **Dec 07, 07:56 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
