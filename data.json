@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "16796bf80d39663ecbe8a6a3d6520780",
+    "trigger_count": 0,
+    "current_item_id": "b21becaa9d160cfdf64451baa422dc95",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10060,9 +10060,12 @@
             "source": "spacenews",
             "text": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
             "source_link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422319Z"
+            "fetched_datetime": "2026-12-07T13:12:19.422319Z",
+            "shown_at": [
+                "2026-12-07T16:47:07.990885Z"
+            ]
         },
         {
             "id": "9a887f837bbfb1e8c4ab847d8ea44ad1",

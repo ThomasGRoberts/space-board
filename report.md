@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 1 | 1 | 1 | 1 |
-| spacenews | 7 | 7 | 3 | 3 |
+| spacenews | 7 | 7 | 4 | 4 |
 | breaking_defense | 2 | 2 | 2 | 2 |
 
 # Shown Order
@@ -4529,3 +4529,4 @@
 - **Dec 07, 03:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 07, 03:37 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
 - **Dec 07, 04:12 PM** - Basalt Space: Why we’re here. (spacenews)
+- **Dec 07, 04:47 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
