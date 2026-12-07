@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d0aed624392d3900c54dfdf68f7a5c65",
+    "trigger_count": 0,
+    "current_item_id": "9865db969930cc7114be743b705a4a76",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10168,9 +10168,12 @@
             "source": "payload",
             "text": "Varda’s Prescription for Growth, From CEO Will Bruey",
             "source_link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655897Z"
+            "fetched_datetime": "2026-12-07T17:56:49.655897Z",
+            "shown_at": [
+                "2026-12-07T20:32:17.474489Z"
+            ]
         },
         {
             "id": "53a44e09d4e67bb130f8fa674031908a",

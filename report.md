@@ -5,7 +5,7 @@
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 | breaking_defense | 2 | 2 | 2 | 2 |
-| payload | 13 | 13 | 2 | 2 |
+| payload | 13 | 13 | 3 | 3 |
 
 # Shown Order
 
@@ -4536,3 +4536,4 @@
 - **Dec 07, 06:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 07, 07:06 PM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)
 - **Dec 07, 07:56 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
+- **Dec 07, 08:32 PM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
