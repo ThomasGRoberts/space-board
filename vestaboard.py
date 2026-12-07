@@ -193,11 +193,11 @@ def push_to_vestaboard(item):
         logging.info(f"Formatted message for Vestaboard: {json.dumps(vba_data)}")
 
         layout_response = requests.post('https://vbml.vestaboard.com/compose', headers=headers, json=vba_data)
-        # layout_response.raise_for_status()
+        layout_response.raise_for_status()
         logging.info("Layout response received from Vestaboard.")
 
         vestaboard_response = requests.post('https://rw.vestaboard.com/', headers=headers, json=layout_response.json())
-        # vestaboard_response.raise_for_status()
+        vestaboard_response.raise_for_status()
         logging.info(f"Message pushed to Vestaboard successfully: {vestaboard_response.json()}")
 
         item["shown"] = True
@@ -212,5 +212,7 @@ def push_to_vestaboard(item):
 
     except requests.exceptions.RequestException as req_err:
         logging.error(f"Request error while pushing to Vestaboard: {req_err}")
+        raise
     except Exception as e:
         logging.error(f"An unexpected error occurred: {e}")
+        raise

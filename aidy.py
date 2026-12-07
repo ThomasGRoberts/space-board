@@ -12,17 +12,21 @@ load_dotenv()
 logging = Logger.setup_logger(__name__)
 
 SOURCE = 'aidy'
-AIDY_API_URL = os.environ.get('AIDY_API_URL') + "/api/topics/summarizer"
-AIDY_TOPICS = os.environ.get('AIDY_TOPICS').split(",")
+AIDY_API_URL = os.getenv('AIDY_API_URL')
+AIDY_TOPICS = [topic.strip() for topic in os.getenv('AIDY_TOPICS', '').split(',') if topic.strip()]
 
 def pull_from_aidy(already_pushed: list[str]) -> List[str]:
     res = []
+
+    if not AIDY_API_URL or not AIDY_TOPICS:
+        logging.warning('Aidy configuration is missing; skipping Aidy updates.')
+        return res
 
     try:
         for topic in AIDY_TOPICS:
             logging.info(f"Requesting bills for topic: {topic}")
             # Make API request
-            response = requests.get(f"{AIDY_API_URL}/{topic}")
+            response = requests.get(f"{AIDY_API_URL.rstrip('/')}/api/topics/summarizer/{topic}", timeout=20)
             response.raise_for_status()  # Will raise HTTPError if the status code is 4xx, 5xx
             response = response.json()
             message = response["current_summary"]

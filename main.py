@@ -40,7 +40,11 @@ def get_unseen_item_for_source(DB, source_name):
 
 def fetch_new_items(source, already_seen):
     '''Fetch new items from source'''
-    return SOURCES[source](already_seen)
+    try:
+        return SOURCES[source](already_seen)
+    except Exception:
+        logging.exception('Could not fetch from %s; trying the next source.', source)
+        return []
 
 def get_current_item(db):
     '''Get the current item shown on the board'''

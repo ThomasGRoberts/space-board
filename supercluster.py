@@ -34,7 +34,7 @@ def fetch_next_launch_details() -> Optional[Tuple[str, str]]:
     opts.add_argument("--headless")
     opts.add_argument("--no-sandbox")
     opts.add_argument("--disable-dev-shm-usage")
-    service = Service(executable_path="/usr/lib/chromium-browser/chromedriver")
+    service = Service()
     driver = webdriver.Chrome(service=service, options=opts)
 
     try:
@@ -74,9 +74,12 @@ def get_launch_item_for_message(message: str, link_from_homepage: str, already_p
     Call the Sanity API to retrieve launch data and return a launch item whose
     mini-description matches the provided message.
     """
+    year = datetime.now(timezone.utc).year
     query = (
         '\n*[\n  _type == "launch"\n  && !(_id in path("drafts.**"))\n'
-        '  && launchInfo.launchDate.utc match "2025*"\n] | order(launchInfo.launchDate.utc desc) { ... }\n'
+        f'  && (launchInfo.launchDate.utc match "{year}*" '
+        f'|| launchInfo.launchDate.utc match "{year + 1}*")\n'
+        '] | order(launchInfo.launchDate.utc desc) { ... }\n'
     )
     try:
         response = requests.get(SANITY_API_URL, params={'query': query})
@@ -116,9 +119,10 @@ def pull_from_supercluster(already_pushed: List[str]) -> List[Dict]:
     Pulls a launch item from Supercluster by first extracting the header message,
     then querying the API for a matching launch.
     """
-    message, link = fetch_next_launch_details()
-    if not message:
+    next_launch = fetch_next_launch_details()
+    if not next_launch:
         logging.info("No header message extracted.")
         return []
+    message, link = next_launch
     launch_item = get_launch_item_for_message(message, link, already_pushed)
     return [launch_item] if launch_item else []
