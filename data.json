@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "b48bf2bcc16330a5e4536a169dcebc8e",
+    "trigger_count": 0,
+    "current_item_id": "9e6eb08004f99a65d016f15c6d29f1fa",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10105,6 +10105,18 @@
             "shown": false,
             "type": "news",
             "fetched_datetime": "2026-12-07T13:51:58.233778Z"
+        },
+        {
+            "id": "9e6eb08004f99a65d016f15c6d29f1fa",
+            "source": "nyt",
+            "text": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
+            "source_link": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T14:26:53.903267Z",
+            "shown_at": [
+                "2026-12-07T14:27:04.762197Z"
+            ]
         }
     ]
 }
