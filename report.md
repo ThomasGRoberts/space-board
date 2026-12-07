@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 1 | 1 | 1 | 1 |
-| spacenews | 7 | 7 | 5 | 5 |
+| spacenews | 7 | 7 | 6 | 6 |
 | breaking_defense | 2 | 2 | 2 | 2 |
 | payload | 13 | 13 | 1 | 1 |
 
@@ -4533,3 +4533,4 @@
 - **Dec 07, 04:47 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 07, 05:22 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 07, 05:56 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
+- **Dec 07, 06:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)

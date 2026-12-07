@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "68922a7f51ca58e6d8df675ebebb0b5c",
+    "trigger_count": 0,
+    "current_item_id": "2d925407ff10f08cd3c7c6de7a1494d0",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10084,9 +10084,12 @@
             "source": "spacenews",
             "text": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
             "source_link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422355Z"
+            "fetched_datetime": "2026-12-07T13:12:19.422355Z",
+            "shown_at": [
+                "2026-12-07T18:32:19.710785Z"
+            ]
         },
         {
             "id": "d0aed624392d3900c54dfdf68f7a5c65",
