@@ -5,6 +5,7 @@
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 5 | 5 |
 | breaking_defense | 2 | 2 | 2 | 2 |
+| payload | 13 | 13 | 1 | 1 |
 
 # Shown Order
 
@@ -4531,3 +4532,4 @@
 - **Dec 07, 04:12 PM** - Basalt Space: Why we’re here. (spacenews)
 - **Dec 07, 04:47 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 07, 05:22 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
+- **Dec 07, 05:56 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)

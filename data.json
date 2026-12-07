@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9a887f837bbfb1e8c4ab847d8ea44ad1",
+    "trigger_count": 0,
+    "current_item_id": "68922a7f51ca58e6d8df675ebebb0b5c",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10132,6 +10132,126 @@
             "shown_at": [
                 "2026-12-07T14:27:04.762197Z"
             ]
+        },
+        {
+            "id": "68922a7f51ca58e6d8df675ebebb0b5c",
+            "source": "payload",
+            "text": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
+            "source_link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655854Z",
+            "shown_at": [
+                "2026-12-07T17:56:50.483871Z"
+            ]
+        },
+        {
+            "id": "d1211d16de58fb46d60e88374b290e50",
+            "source": "payload",
+            "text": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
+            "source_link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655883Z"
+        },
+        {
+            "id": "9865db969930cc7114be743b705a4a76",
+            "source": "payload",
+            "text": "Varda’s Prescription for Growth, From CEO Will Bruey",
+            "source_link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655897Z"
+        },
+        {
+            "id": "53a44e09d4e67bb130f8fa674031908a",
+            "source": "payload",
+            "text": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
+            "source_link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655908Z"
+        },
+        {
+            "id": "a69937a42490cc4225c88df3049c526f",
+            "source": "payload",
+            "text": "ICON is Producing and Selling Simulated Moon Dust",
+            "source_link": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655919Z"
+        },
+        {
+            "id": "1dd690373b807499c2ec7136cfd185be",
+            "source": "payload",
+            "text": "Exclusive: Aalyria Breaks Its Own Laser Comms Record",
+            "source_link": "https://payloadspace.com/exclusive-aalyria-breaks-its-own-laser-comms-record/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655929Z"
+        },
+        {
+            "id": "4e5e54ee08089685559243d8cda98b21",
+            "source": "payload",
+            "text": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse",
+            "source_link": "https://payloadspace.com/exclusive-eclipse-vxbs-ai-platform/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655939Z"
+        },
+        {
+            "id": "2a4a4dba402f84b588f1a14003955ad3",
+            "source": "payload",
+            "text": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
+            "source_link": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655953Z"
+        },
+        {
+            "id": "a061894ebbd8b277211ab44f20ea97f7",
+            "source": "payload",
+            "text": "WarpWare Raises $3.5M+ Seed",
+            "source_link": "https://payloadspace.com/warpware-raises-3-5m-seed/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655962Z"
+        },
+        {
+            "id": "a177eb77920fd388ec8ccdce7404d8b3",
+            "source": "payload",
+            "text": "KMI Space Wins $34M STRATFI to Relocate Sats",
+            "source_link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655974Z"
+        },
+        {
+            "id": "3cf0ef199f6efa7227cf19f86b419fe2",
+            "source": "payload",
+            "text": "Meridian Space UK Wins its First ESA Contract",
+            "source_link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655983Z"
+        },
+        {
+            "id": "5b5e536fb781aae2e9febf9c3a9b5062",
+            "source": "payload",
+            "text": "FCC OKs SpaceX Data Center Plan",
+            "source_link": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655993Z"
+        },
+        {
+            "id": "fe442acb767bf4c89264bf312ac351ff",
+            "source": "payload",
+            "text": "Exclusive: General Galactic Launches First In-Space Mission",
+            "source_link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.656002Z"
         }
     ]
 }
