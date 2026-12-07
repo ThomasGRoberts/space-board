@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d26ca191ef7edc600ac6d187855e51c4",
+    "trigger_count": 0,
+    "current_item_id": "16796bf80d39663ecbe8a6a3d6520780",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10048,9 +10048,12 @@
             "source": "spacenews",
             "text": "Basalt Space: Why we’re here.",
             "source_link": "https://spacenews.com/basalt-space-why-were-here/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422298Z"
+            "fetched_datetime": "2026-12-07T13:12:19.422298Z",
+            "shown_at": [
+                "2026-12-07T16:12:01.319753Z"
+            ]
         },
         {
             "id": "b21becaa9d160cfdf64451baa422dc95",
