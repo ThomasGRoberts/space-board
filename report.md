@@ -5,7 +5,7 @@
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 6 | 6 |
 | breaking_defense | 2 | 2 | 2 | 2 |
-| payload | 13 | 13 | 1 | 1 |
+| payload | 13 | 13 | 2 | 2 |
 
 # Shown Order
 
@@ -4534,3 +4534,4 @@
 - **Dec 07, 05:22 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 07, 05:56 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
 - **Dec 07, 06:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
+- **Dec 07, 07:06 PM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)

@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "2d925407ff10f08cd3c7c6de7a1494d0",
+    "trigger_count": 0,
+    "current_item_id": "d1211d16de58fb46d60e88374b290e50",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10153,9 +10153,12 @@
             "source": "payload",
             "text": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
             "source_link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655883Z"
+            "fetched_datetime": "2026-12-07T17:56:49.655883Z",
+            "shown_at": [
+                "2026-12-07T19:06:47.441175Z"
+            ]
         },
         {
             "id": "9865db969930cc7114be743b705a4a76",
