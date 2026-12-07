@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 2 | 2 |
-| breaking_defense | 2 | 2 | 1 | 1 |
+| breaking_defense | 2 | 2 | 2 | 2 |
 
 # Shown Order
 
@@ -4527,3 +4527,4 @@
 - **Dec 07, 01:52 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 07, 02:27 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 07, 03:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
+- **Dec 07, 03:37 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)

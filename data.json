@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "e87b07dd882ecdd0075db92ac82fc985",
+    "trigger_count": 0,
+    "current_item_id": "d26ca191ef7edc600ac6d187855e51c4",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10105,9 +10105,12 @@
             "source": "breaking_defense",
             "text": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
             "source_link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:51:58.233778Z"
+            "fetched_datetime": "2026-12-07T13:51:58.233778Z",
+            "shown_at": [
+                "2026-12-07T15:37:19.499016Z"
+            ]
         },
         {
             "id": "9e6eb08004f99a65d016f15c6d29f1fa",
