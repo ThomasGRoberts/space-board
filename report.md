@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 1 | 1 | 1 | 1 |
-| spacenews | 7 | 7 | 1 | 1 |
+| spacenews | 7 | 7 | 2 | 2 |
 | breaking_defense | 2 | 2 | 1 | 1 |
 
 # Shown Order
@@ -4526,3 +4526,4 @@
 - **Dec 07, 01:12 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
 - **Dec 07, 01:52 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 07, 02:27 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 07, 03:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)

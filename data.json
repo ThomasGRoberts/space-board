@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9e6eb08004f99a65d016f15c6d29f1fa",
+    "trigger_count": 0,
+    "current_item_id": "e87b07dd882ecdd0075db92ac82fc985",
     "data": [
         {
             "id": "046fa4923019b37625078d93e6b5573d",
@@ -10036,9 +10036,12 @@
             "source": "spacenews",
             "text": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
             "source_link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422272Z"
+            "fetched_datetime": "2026-12-07T13:12:19.422272Z",
+            "shown_at": [
+                "2026-12-07T15:02:54.413088Z"
+            ]
         },
         {
             "id": "16796bf80d39663ecbe8a6a3d6520780",
