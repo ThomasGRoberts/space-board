@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 3 | 3 | 3 |
-| payload | 13 | 13 | 11 | 11 |
+| payload | 13 | 13 | 12 | 12 |
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 
@@ -4378,3 +4378,4 @@
 - **Dec 08, 12:41 AM** - FCC OKs SpaceX Data Center Plan (payload)
 - **Dec 08, 01:17 AM** - Meridian Space UK Wins its First ESA Contract (payload)
 - **Dec 08, 01:52 AM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
+- **Dec 08, 11:03 AM** - WarpWare Raises $3.5M+ Seed (payload)
