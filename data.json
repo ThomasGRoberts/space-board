@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "5b5e536fb781aae2e9febf9c3a9b5062",
+    "trigger_count": 0,
+    "current_item_id": "3cf0ef199f6efa7227cf19f86b419fe2",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -45,9 +45,12 @@
             "source": "payload",
             "text": "Meridian Space UK Wins its First ESA Contract",
             "source_link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655983Z"
+            "fetched_datetime": "2026-12-07T17:56:49.655983Z",
+            "shown_at": [
+                "2026-12-08T01:17:00.329975Z"
+            ]
         },
         {
             "id": "a177eb77920fd388ec8ccdce7404d8b3",

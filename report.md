@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 3 | 3 | 3 |
-| payload | 13 | 13 | 9 | 9 |
+| payload | 13 | 13 | 10 | 10 |
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 
@@ -4376,3 +4376,4 @@
 - **Dec 07, 11:32 PM** - Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse (payload)
 - **Dec 08, 12:06 AM** - Exclusive: General Galactic Launches First In-Space Mission (payload)
 - **Dec 08, 12:41 AM** - FCC OKs SpaceX Data Center Plan (payload)
+- **Dec 08, 01:17 AM** - Meridian Space UK Wins its First ESA Contract (payload)
