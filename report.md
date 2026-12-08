@@ -5,7 +5,7 @@
 | breaking_defense | 3 | 5 | 5 | 7 |
 | payload | 3 | 16 | 15 | 17 |
 | nyt | 0 | 1 | 3 | 4 |
-| spacenews | 1 | 8 | 2 | 9 |
+| spacenews | 1 | 8 | 3 | 10 |
 
 # Shown Order
 
@@ -4393,3 +4393,4 @@
 - **Dec 08, 06:22 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
 - **Dec 08, 06:56 PM** - Golden Dome Caucus Will Lose ⅓ of Members Next Month (payload)
 - **Dec 08, 07:32 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
+- **Dec 08, 08:06 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
