@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 4 | 3 | 5 |
+| breaking_defense | 2 | 4 | 4 | 6 |
 | payload | 2 | 15 | 15 | 16 |
 | nyt | 0 | 1 | 3 | 4 |
 | spacenews | 1 | 8 | 4 | 9 |
@@ -4390,3 +4390,4 @@
 - **Dec 08, 04:36 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 08, 05:12 PM** - Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse (payload)
 - **Dec 08, 05:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 08, 06:22 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
