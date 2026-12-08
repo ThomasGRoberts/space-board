@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "349eb7025134b35332782bcc37fd7e64",
+    "trigger_count": 0,
+    "current_item_id": "0f314c7ac552e1def78c89bb32821678",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9913,6 +9913,18 @@
             "fetched_datetime": "2026-12-08T14:03:39.842050Z",
             "shown_at": [
                 "2026-12-08T14:03:40.904488Z"
+            ]
+        },
+        {
+            "id": "0f314c7ac552e1def78c89bb32821678",
+            "source": "spacenews",
+            "text": "Craft Prospect builds the foundations of Smart, Secure, Space",
+            "source_link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T16:36:38.045031Z",
+            "shown_at": [
+                "2026-12-08T16:36:38.842849Z"
             ]
         }
     ]

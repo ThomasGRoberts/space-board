@@ -5,7 +5,7 @@
 | breaking_defense | 2 | 4 | 3 | 5 |
 | payload | 15 | 15 | 15 | 15 |
 | nyt | 0 | 1 | 2 | 3 |
-| spacenews | 0 | 7 | 5 | 8 |
+| spacenews | 1 | 8 | 6 | 9 |
 
 # Shown Order
 
@@ -4387,3 +4387,4 @@
 - **Dec 08, 02:36 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
 - **Dec 08, 03:12 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 08, 03:47 PM** - Building space power together (breaking_defense)
+- **Dec 08, 04:36 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
