@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 3 | 3 | 3 |
+| breaking_defense | 4 | 4 | 4 | 4 |
 | payload | 14 | 14 | 14 | 14 |
 | nyt | 1 | 1 | 2 | 2 |
 | spacenews | 0 | 7 | 6 | 7 |
@@ -4382,3 +4382,4 @@
 - **Dec 08, 11:42 AM** - Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal (payload)
 - **Dec 08, 12:17 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
 - **Dec 08, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 08, 01:26 PM** - Building space power together (breaking_defense)
