@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "2a4a4dba402f84b588f1a14003955ad3",
+    "trigger_count": 0,
+    "current_item_id": "379077a1ebd700207d261d6cf5569365",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9873,6 +9873,18 @@
                 "2026-07-03T16:11:32.134437Z",
                 "2026-07-08T23:15:10.084373Z",
                 "2026-07-09T11:15:17.030497Z"
+            ]
+        },
+        {
+            "id": "379077a1ebd700207d261d6cf5569365",
+            "source": "payload",
+            "text": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
+            "source_link": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T12:17:27.439301Z",
+            "shown_at": [
+                "2026-12-08T12:17:28.306041Z"
             ]
         }
     ]
