@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "a061894ebbd8b277211ab44f20ea97f7",
+    "trigger_count": 0,
+    "current_item_id": "2a4a4dba402f84b588f1a14003955ad3",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -81,9 +81,12 @@
             "source": "payload",
             "text": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
             "source_link": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655953Z"
+            "fetched_datetime": "2026-12-07T17:56:49.655953Z",
+            "shown_at": [
+                "2026-12-08T11:42:05.586179Z"
+            ]
         },
         {
             "id": "4e5e54ee08089685559243d8cda98b21",

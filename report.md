@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 3 | 3 | 3 |
-| payload | 13 | 13 | 12 | 12 |
+| payload | 13 | 13 | 13 | 13 |
 | nyt | 1 | 1 | 1 | 1 |
 | spacenews | 7 | 7 | 7 | 7 |
 
@@ -4379,3 +4379,4 @@
 - **Dec 08, 01:17 AM** - Meridian Space UK Wins its First ESA Contract (payload)
 - **Dec 08, 01:52 AM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
 - **Dec 08, 11:03 AM** - WarpWare Raises $3.5M+ Seed (payload)
+- **Dec 08, 11:42 AM** - Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal (payload)
