@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 4 | 2 | 4 |
+| breaking_defense | 2 | 4 | 3 | 5 |
 | payload | 15 | 15 | 15 | 15 |
 | nyt | 0 | 1 | 2 | 3 |
 | spacenews | 0 | 7 | 6 | 8 |
@@ -4386,3 +4386,4 @@
 - **Dec 08, 02:03 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
 - **Dec 08, 02:36 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
 - **Dec 08, 03:12 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 08, 03:47 PM** - Building space power together (breaking_defense)
