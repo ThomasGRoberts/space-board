@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "349eb7025134b35332782bcc37fd7e64",
+    "trigger_count": 0,
+    "current_item_id": "82226fc4e0fe4795be8a47dc197ba6a4",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9898,6 +9898,18 @@
             "fetched_datetime": "2026-12-08T13:26:46.411182Z",
             "shown_at": [
                 "2026-12-08T13:26:47.129323Z"
+            ]
+        },
+        {
+            "id": "82226fc4e0fe4795be8a47dc197ba6a4",
+            "source": "payload",
+            "text": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
+            "source_link": "https://payloadspace.com/astrion-launches-a-platform-to-help-troops-make-quicker-decisions/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T14:03:39.842050Z",
+            "shown_at": [
+                "2026-12-08T14:03:40.904488Z"
             ]
         }
     ]

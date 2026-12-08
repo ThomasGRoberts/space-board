@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 3 | 4 |
-| payload | 14 | 14 | 14 | 14 |
+| payload | 15 | 15 | 15 | 15 |
 | nyt | 1 | 1 | 2 | 2 |
 | spacenews | 0 | 7 | 6 | 7 |
 
@@ -4383,3 +4383,4 @@
 - **Dec 08, 12:17 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
 - **Dec 08, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 08, 01:26 PM** - Building space power together (breaking_defense)
+- **Dec 08, 02:03 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
