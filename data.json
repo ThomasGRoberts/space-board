@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "3cf0ef199f6efa7227cf19f86b419fe2",
+    "trigger_count": 0,
+    "current_item_id": "a177eb77920fd388ec8ccdce7404d8b3",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -57,9 +57,12 @@
             "source": "payload",
             "text": "KMI Space Wins $34M STRATFI to Relocate Sats",
             "source_link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655974Z"
+            "fetched_datetime": "2026-12-07T17:56:49.655974Z",
+            "shown_at": [
+                "2026-12-08T01:52:07.349777Z"
+            ]
         },
         {
             "id": "a061894ebbd8b277211ab44f20ea97f7",
