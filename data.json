@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d26ca191ef7edc600ac6d187855e51c4",
+    "trigger_count": 0,
+    "current_item_id": "af93a87af02692f0427b3960f389d274",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9928,6 +9928,18 @@
             "fetched_datetime": "2026-12-08T16:36:38.045031Z",
             "shown_at": [
                 "2026-12-08T16:36:38.842849Z"
+            ]
+        },
+        {
+            "id": "af93a87af02692f0427b3960f389d274",
+            "source": "payload",
+            "text": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
+            "source_link": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T18:56:43.634071Z",
+            "shown_at": [
+                "2026-12-08T18:56:44.462236Z"
             ]
         }
     ]
