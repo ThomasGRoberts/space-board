@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 3 | 3 | 3 |
 | payload | 14 | 14 | 14 | 14 |
-| nyt | 1 | 1 | 1 | 1 |
+| nyt | 1 | 1 | 2 | 2 |
 | spacenews | 7 | 7 | 7 | 7 |
 
 # Shown Order
@@ -4381,3 +4381,4 @@
 - **Dec 08, 11:03 AM** - WarpWare Raises $3.5M+ Seed (payload)
 - **Dec 08, 11:42 AM** - Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal (payload)
 - **Dec 08, 12:17 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
+- **Dec 08, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
