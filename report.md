@@ -5,7 +5,7 @@
 | breaking_defense | 3 | 5 | 6 | 8 |
 | payload | 4 | 17 | 12 | 18 |
 | nyt | 0 | 1 | 4 | 5 |
-| spacenews | 1 | 8 | 3 | 10 |
+| spacenews | 1 | 8 | 4 | 11 |
 
 # Shown Order
 
@@ -4397,3 +4397,4 @@
 - **Dec 08, 08:42 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 08, 09:17 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)
 - **Dec 08, 09:51 PM** - Building space power together (breaking_defense)
+- **Dec 08, 10:26 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
