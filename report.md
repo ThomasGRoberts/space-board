@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 5 | 5 | 7 |
-| payload | 3 | 16 | 13 | 17 |
+| payload | 4 | 17 | 14 | 18 |
 | nyt | 0 | 1 | 4 | 5 |
 | spacenews | 1 | 8 | 3 | 10 |
 
@@ -4395,3 +4395,4 @@
 - **Dec 08, 07:32 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 08, 08:06 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 08, 08:42 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 08, 09:17 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)

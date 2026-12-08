@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9e6eb08004f99a65d016f15c6d29f1fa",
+    "trigger_count": 0,
+    "current_item_id": "224a06c8b39fdf9256a1228fb57e7d28",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9954,6 +9954,18 @@
             "fetched_datetime": "2026-12-08T19:32:27.962692Z",
             "shown_at": [
                 "2026-12-08T19:32:28.977167Z"
+            ]
+        },
+        {
+            "id": "224a06c8b39fdf9256a1228fb57e7d28",
+            "source": "payload",
+            "text": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
+            "source_link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T21:17:11.281046Z",
+            "shown_at": [
+                "2026-12-08T21:17:11.828230Z"
             ]
         }
     ]
