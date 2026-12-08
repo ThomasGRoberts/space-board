@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 6,
-    "current_item_id": "af93a87af02692f0427b3960f389d274",
+    "trigger_count": 0,
+    "current_item_id": "7eb3edac08696b52bb07b94bc675763b",
     "data": [
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
@@ -9940,6 +9940,18 @@
             "fetched_datetime": "2026-12-08T18:56:43.634071Z",
             "shown_at": [
                 "2026-12-08T18:56:44.462236Z"
+            ]
+        },
+        {
+            "id": "7eb3edac08696b52bb07b94bc675763b",
+            "source": "breaking_defense",
+            "text": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
+            "source_link": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T19:32:27.962692Z",
+            "shown_at": [
+                "2026-12-08T19:32:28.977167Z"
             ]
         }
     ]

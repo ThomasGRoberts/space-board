@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 4 | 4 | 6 |
+| breaking_defense | 3 | 5 | 5 | 7 |
 | payload | 3 | 16 | 15 | 17 |
 | nyt | 0 | 1 | 3 | 4 |
 | spacenews | 1 | 8 | 3 | 9 |
@@ -4392,3 +4392,4 @@
 - **Dec 08, 05:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 08, 06:22 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
 - **Dec 08, 06:56 PM** - Golden Dome Caucus Will Lose ⅓ of Members Next Month (payload)
+- **Dec 08, 07:32 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
