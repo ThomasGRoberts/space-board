@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 3 | 5 |
 | payload | 15 | 15 | 16 | 16 |
-| nyt | 0 | 1 | 2 | 3 |
+| nyt | 0 | 1 | 3 | 4 |
 | spacenews | 1 | 8 | 4 | 9 |
 
 # Shown Order
@@ -4389,3 +4389,4 @@
 - **Dec 08, 03:47 PM** - Building space power together (breaking_defense)
 - **Dec 08, 04:36 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 08, 05:12 PM** - Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse (payload)
+- **Dec 08, 05:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
