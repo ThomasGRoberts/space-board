@@ -1,9 +1,279 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-07T12:56:49.725400+00:00",
-    "trigger_count": 5,
+    "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
+    "trigger_count": 6,
     "current_item_id": "4e5e54ee08089685559243d8cda98b21",
     "data": [
+        {
+            "id": "a0b4e90369539ac925e50e623ca1d247",
+            "source": "breaking_defense",
+            "text": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
+            "source_link": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T22:56:52.062454Z",
+            "shown_at": [
+                "2026-12-07T22:56:52.828614Z"
+            ]
+        },
+        {
+            "id": "fe442acb767bf4c89264bf312ac351ff",
+            "source": "payload",
+            "text": "Exclusive: General Galactic Launches First In-Space Mission",
+            "source_link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.656002Z"
+        },
+        {
+            "id": "5b5e536fb781aae2e9febf9c3a9b5062",
+            "source": "payload",
+            "text": "FCC OKs SpaceX Data Center Plan",
+            "source_link": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655993Z"
+        },
+        {
+            "id": "3cf0ef199f6efa7227cf19f86b419fe2",
+            "source": "payload",
+            "text": "Meridian Space UK Wins its First ESA Contract",
+            "source_link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655983Z"
+        },
+        {
+            "id": "a177eb77920fd388ec8ccdce7404d8b3",
+            "source": "payload",
+            "text": "KMI Space Wins $34M STRATFI to Relocate Sats",
+            "source_link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655974Z"
+        },
+        {
+            "id": "a061894ebbd8b277211ab44f20ea97f7",
+            "source": "payload",
+            "text": "WarpWare Raises $3.5M+ Seed",
+            "source_link": "https://payloadspace.com/warpware-raises-3-5m-seed/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655962Z"
+        },
+        {
+            "id": "2a4a4dba402f84b588f1a14003955ad3",
+            "source": "payload",
+            "text": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
+            "source_link": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655953Z"
+        },
+        {
+            "id": "4e5e54ee08089685559243d8cda98b21",
+            "source": "payload",
+            "text": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse",
+            "source_link": "https://payloadspace.com/exclusive-eclipse-vxbs-ai-platform/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655939Z",
+            "shown_at": [
+                "2026-12-07T23:32:11.865573Z"
+            ]
+        },
+        {
+            "id": "1dd690373b807499c2ec7136cfd185be",
+            "source": "payload",
+            "text": "Exclusive: Aalyria Breaks Its Own Laser Comms Record",
+            "source_link": "https://payloadspace.com/exclusive-aalyria-breaks-its-own-laser-comms-record/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655929Z",
+            "shown_at": [
+                "2026-12-07T22:16:35.140086Z"
+            ]
+        },
+        {
+            "id": "a69937a42490cc4225c88df3049c526f",
+            "source": "payload",
+            "text": "ICON is Producing and Selling Simulated Moon Dust",
+            "source_link": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655919Z",
+            "shown_at": [
+                "2026-12-07T21:42:10.543784Z"
+            ]
+        },
+        {
+            "id": "53a44e09d4e67bb130f8fa674031908a",
+            "source": "payload",
+            "text": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
+            "source_link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655908Z",
+            "shown_at": [
+                "2026-12-07T21:06:48.482903Z"
+            ]
+        },
+        {
+            "id": "9865db969930cc7114be743b705a4a76",
+            "source": "payload",
+            "text": "Varda’s Prescription for Growth, From CEO Will Bruey",
+            "source_link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655897Z",
+            "shown_at": [
+                "2026-12-07T20:32:17.474489Z"
+            ]
+        },
+        {
+            "id": "d1211d16de58fb46d60e88374b290e50",
+            "source": "payload",
+            "text": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
+            "source_link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655883Z",
+            "shown_at": [
+                "2026-12-07T19:06:47.441175Z"
+            ]
+        },
+        {
+            "id": "68922a7f51ca58e6d8df675ebebb0b5c",
+            "source": "payload",
+            "text": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
+            "source_link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T17:56:49.655854Z",
+            "shown_at": [
+                "2026-12-07T17:56:50.483871Z"
+            ]
+        },
+        {
+            "id": "9e6eb08004f99a65d016f15c6d29f1fa",
+            "source": "nyt",
+            "text": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
+            "source_link": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T14:26:53.903267Z",
+            "shown_at": [
+                "2026-12-07T14:27:04.762197Z"
+            ]
+        },
+        {
+            "id": "d26ca191ef7edc600ac6d187855e51c4",
+            "source": "breaking_defense",
+            "text": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+            "source_link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:51:58.233778Z",
+            "shown_at": [
+                "2026-12-07T15:37:19.499016Z"
+            ]
+        },
+        {
+            "id": "b48bf2bcc16330a5e4536a169dcebc8e",
+            "source": "breaking_defense",
+            "text": "China tested a space-based interceptor: Report",
+            "source_link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:51:58.233735Z",
+            "shown_at": [
+                "2026-12-07T13:52:09.226218Z"
+            ]
+        },
+        {
+            "id": "d0aed624392d3900c54dfdf68f7a5c65",
+            "source": "spacenews",
+            "text": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
+            "source_link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422372Z",
+            "shown_at": [
+                "2026-12-07T19:56:45.389181Z"
+            ]
+        },
+        {
+            "id": "2d925407ff10f08cd3c7c6de7a1494d0",
+            "source": "spacenews",
+            "text": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+            "source_link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422355Z",
+            "shown_at": [
+                "2026-12-07T18:32:19.710785Z"
+            ]
+        },
+        {
+            "id": "9a887f837bbfb1e8c4ab847d8ea44ad1",
+            "source": "spacenews",
+            "text": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+            "source_link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422338Z",
+            "shown_at": [
+                "2026-12-07T17:22:25.673258Z"
+            ]
+        },
+        {
+            "id": "b21becaa9d160cfdf64451baa422dc95",
+            "source": "spacenews",
+            "text": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+            "source_link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422319Z",
+            "shown_at": [
+                "2026-12-07T16:47:07.990885Z"
+            ]
+        },
+        {
+            "id": "16796bf80d39663ecbe8a6a3d6520780",
+            "source": "spacenews",
+            "text": "Basalt Space: Why we’re here.",
+            "source_link": "https://spacenews.com/basalt-space-why-were-here/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422298Z",
+            "shown_at": [
+                "2026-12-07T16:12:01.319753Z"
+            ]
+        },
+        {
+            "id": "e87b07dd882ecdd0075db92ac82fc985",
+            "source": "spacenews",
+            "text": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+            "source_link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422272Z",
+            "shown_at": [
+                "2026-12-07T15:02:54.413088Z"
+            ]
+        },
+        {
+            "id": "b7be6f6c8f65a31889bafb5f0bd15f64",
+            "source": "spacenews",
+            "text": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+            "source_link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-07T13:12:19.422207Z",
+            "shown_at": [
+                "2026-12-07T13:12:30.242222Z"
+            ]
+        },
         {
             "id": "046fa4923019b37625078d93e6b5573d",
             "source": "nyt",
@@ -9585,708 +9855,6 @@
                 "2026-07-03T16:11:32.134437Z",
                 "2026-07-08T23:15:10.084373Z",
                 "2026-07-09T11:15:17.030497Z"
-            ]
-        },
-        {
-            "id": "e4998703bc98dad144d44dadb04cfadf",
-            "source": "nyt",
-            "text": "A Mission to Save NASA’s Swift Telescope Launches to Orbit",
-            "source_link": "https://www.nytimes.com/2026/07/03/science/nasa-swift-telescope-rescue-mission.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-03T12:44:05.695222Z",
-            "shown_at": [
-                "2026-07-03T12:44:07.333828Z",
-                "2026-07-04T04:49:21.088902Z",
-                "2026-07-04T15:44:46.743043Z",
-                "2026-07-04T17:35:01.463207Z",
-                "2026-07-04T22:54:39.021385Z",
-                "2026-07-05T14:59:27.349593Z",
-                "2026-07-05T18:29:17.316759Z",
-                "2026-07-06T04:59:11.031332Z",
-                "2026-07-06T06:44:57.329006Z",
-                "2026-07-07T02:59:25.227417Z",
-                "2026-07-07T19:49:50.006728Z",
-                "2026-07-08T03:55:06.708648Z",
-                "2026-07-08T07:29:35.866407Z",
-                "2026-07-09T18:59:28.428766Z",
-                "2026-07-10T01:55:16.909498Z",
-                "2026-07-10T05:35:15.750820Z",
-                "2026-07-10T07:54:49.928477Z"
-            ]
-        },
-        {
-            "id": "25020e10f3500ede1d4757e366675c62",
-            "source": "spacenews",
-            "text": "Perovskite solar panel startup Verde Technologies shifts focus to space",
-            "source_link": "https://spacenews.com/perovskite-solar-panel-startup-verde-technologies-shifts-focus-to-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-02T21:34:50.931782Z",
-            "shown_at": [
-                "2026-07-02T21:34:54.348884Z",
-                "2026-07-03T18:14:43.464169Z",
-                "2026-07-03T19:59:26.769101Z",
-                "2026-07-04T16:24:52.055549Z"
-            ]
-        },
-        {
-            "id": "e06b30b5036f56bd71cd4f7a18693e31",
-            "source": "breaking_defense",
-            "text": "Pentagon continues to ‘struggle’ with key weapons development timelines: GAO",
-            "source_link": "https://breakingdefense.com/2026/07/pentagon-continues-to-struggle-with-key-weapons-development-timelines-gao/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-02T20:16:11.701251Z",
-            "shown_at": [
-                "2026-07-02T20:16:12.575103Z",
-                "2026-07-02T23:16:55.292306Z",
-                "2026-07-03T01:09:24.351444Z",
-                "2026-07-03T06:51:43.096030Z",
-                "2026-07-03T17:05:09.335451Z",
-                "2026-07-03T18:49:27.390962Z",
-                "2026-07-04T01:54:41.033811Z",
-                "2026-07-04T03:39:14.033884Z",
-                "2026-07-04T11:24:43.115245Z",
-                "2026-07-05T12:39:26.408956Z",
-                "2026-07-05T14:24:58.867407Z",
-                "2026-07-05T17:55:07.049073Z",
-                "2026-07-05T21:24:44.296277Z",
-                "2026-07-06T00:09:24.149141Z",
-                "2026-07-06T04:25:04.379429Z",
-                "2026-07-06T15:45:05.638193Z",
-                "2026-07-06T19:55:07.341655Z",
-                "2026-07-06T21:39:35.702397Z",
-                "2026-07-06T23:29:30.091993Z",
-                "2026-07-07T07:44:59.471227Z",
-                "2026-07-07T20:29:29.945261Z",
-                "2026-07-07T22:35:12.538921Z",
-                "2026-07-08T03:19:24.628123Z",
-                "2026-07-08T08:44:56.830937Z",
-                "2026-07-08T10:49:28.034994Z",
-                "2026-07-08T14:50:42.916187Z",
-                "2026-07-09T03:29:25.741615Z",
-                "2026-07-09T05:24:44.375532Z",
-                "2026-07-09T07:44:13.833318Z"
-            ]
-        },
-        {
-            "id": "c0e65cf291762bddd8db7e1cb3bb9765",
-            "source": "spacenews",
-            "text": "Polish space tech company Sybilla Technologies secures funds to enter U.S. market",
-            "source_link": "https://spacenews.com/polish-space-tech-company-sybilla-technologies-secures-funds-to-enter-u-s-market/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-02T19:24:55.076762Z",
-            "shown_at": [
-                "2026-07-02T20:59:23.793139Z"
-            ]
-        },
-        {
-            "id": "383109aab2d35c05548ba65590b68b24",
-            "source": "spacenews",
-            "text": "Isar Aerospace to launch German-built Planet imaging satellite",
-            "source_link": "https://spacenews.com/isar-aerospace-to-launch-german-built-planet-imaging-satellite/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-02T19:24:55.076687Z",
-            "shown_at": [
-                "2026-07-02T19:24:56.109387Z",
-                "2026-07-02T23:59:12.670026Z",
-                "2026-07-08T06:14:52.196752Z"
-            ]
-        },
-        {
-            "id": "aa7636583419aa9bd202f6e32b997ac8",
-            "source": "spacenews",
-            "text": "Final Atlas 5 Amazon Leo mission launches",
-            "source_link": "https://spacenews.com/final-atlas-5-amazon-leo-mission-launches/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-02T10:36:53.290914Z",
-            "shown_at": [
-                "2026-07-02T10:36:54.200272Z",
-                "2026-07-05T08:35:06.990899Z"
-            ]
-        },
-        {
-            "id": "52527c53f63e306ace27b52e54aaaa87",
-            "source": "spacenews",
-            "text": "Report links Starliner problems to overconfidence and unrealistic schedules",
-            "source_link": "https://spacenews.com/report-links-starliner-problems-to-overconfidence-and-unrealistic-schedules/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T22:39:41.965935Z",
-            "shown_at": [
-                "2026-07-01T22:39:43.103118Z",
-                "2026-07-04T18:09:33.044250Z"
-            ]
-        },
-        {
-            "id": "74354fecb97684415da9db55f6c3cc34",
-            "source": "breaking_defense",
-            "text": "Space firm Vantor expands portfolio as it tracks ‘geopolitical shift in the marketplace’: CEO",
-            "source_link": "https://breakingdefense.com/2026/07/space-firm-vantor-expands-portfolio-as-it-tracks-geopolitical-shift-in-the-marketplace-ceo/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T20:54:35.147715Z",
-            "shown_at": [
-                "2026-07-01T20:54:36.694526Z",
-                "2026-07-02T05:14:34.777426Z",
-                "2026-07-02T13:59:22.463811Z",
-                "2026-07-02T16:29:34.621320Z",
-                "2026-07-03T02:59:12.260258Z",
-                "2026-07-03T20:35:06.820806Z",
-                "2026-07-04T00:05:26.511450Z",
-                "2026-07-04T05:25:03.722568Z",
-                "2026-07-04T13:15:03.139155Z",
-                "2026-07-04T15:09:42.636342Z",
-                "2026-07-04T20:29:25.466682Z",
-                "2026-07-04T22:19:24.724861Z",
-                "2026-07-05T09:09:41.702846Z",
-                "2026-07-05T10:54:44.943198Z",
-                "2026-07-05T16:09:27.218733Z",
-                "2026-07-06T02:29:09.038138Z",
-                "2026-07-06T06:09:28.362434Z",
-                "2026-07-07T01:15:11.622162Z",
-                "2026-07-07T03:49:56.945919Z",
-                "2026-07-07T05:44:52.628530Z",
-                "2026-07-07T10:26:14.192800Z",
-                "2026-07-07T13:01:16.626314Z",
-                "2026-07-07T15:25:27.098178Z",
-                "2026-07-08T00:19:02.522419Z",
-                "2026-07-08T05:05:18.670341Z",
-                "2026-07-08T06:49:54.690062Z"
-            ]
-        },
-        {
-            "id": "b594bcf9b6a5381fb72492156a22f96d",
-            "source": "spacenews",
-            "text": "FCC to vote on satellite licensing overhaul July 22",
-            "source_link": "https://spacenews.com/fcc-to-vote-on-satellite-licensing-overhaul-july-22/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T20:19:54.008562Z",
-            "shown_at": [
-                "2026-07-01T20:19:55.005047Z",
-                "2026-07-02T09:01:32.679407Z",
-                "2026-07-05T10:19:29.661090Z",
-                "2026-07-05T12:05:09.210234Z",
-                "2026-07-06T18:05:10.480675Z",
-                "2026-07-08T10:05:27.470663Z"
-            ]
-        },
-        {
-            "id": "bcab2cd20be3a34bfd56fdeb4d57558e",
-            "source": "spacenews",
-            "text": "Unseen threats overhead: Drones endanger U.S. rocket launch sites",
-            "source_link": "https://spacenews.com/unseen-threats-overhead-drones-endanger-u-s-rocket-launch-sites/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T16:54:32.141369Z",
-            "shown_at": [
-                "2026-07-01T16:54:34.198308Z",
-                "2026-07-02T13:10:27.651025Z",
-                "2026-07-05T19:05:18.766845Z",
-                "2026-07-07T01:49:15.032494Z"
-            ]
-        },
-        {
-            "id": "f18f51cd61964f31ae77747e081c6c60",
-            "source": "nyt",
-            "text": "NASA Aims to Catch a Falling Space Telescope and Push It Back Up",
-            "source_link": "https://www.nytimes.com/2026/06/29/science/nasa-falling-space-telescope-swift.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T13:35:56.618082Z",
-            "shown_at": [
-                "2026-07-01T16:19:31.908879Z",
-                "2026-07-01T21:29:15.581652Z",
-                "2026-07-02T15:06:14.354995Z",
-                "2026-07-03T00:34:54.690954Z",
-                "2026-07-04T01:19:27.223399Z",
-                "2026-07-04T03:05:19.194088Z",
-                "2026-07-04T06:35:25.519682Z",
-                "2026-07-05T02:29:31.478402Z",
-                "2026-07-05T06:09:33.402397Z",
-                "2026-07-05T07:59:25.877516Z",
-                "2026-07-05T09:44:50.508976Z",
-                "2026-07-05T11:29:30.985894Z",
-                "2026-07-05T13:14:53.463218Z",
-                "2026-07-05T16:44:55.452159Z",
-                "2026-07-08T09:24:50.426503Z"
-            ]
-        },
-        {
-            "id": "8174463bd1e5ba7b5d568fcfab067f85",
-            "source": "nyt",
-            "text": "Curiosity, Perseverance and Now Promise? NASA May Send a Mars Rover to the Moon.",
-            "source_link": "https://www.nytimes.com/2026/06/30/science/nasa-moon-base-research.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T13:35:56.618055Z",
-            "shown_at": [
-                "2026-07-01T15:05:05.376844Z",
-                "2026-07-01T18:15:01.992273Z",
-                "2026-07-01T23:52:02.368903Z",
-                "2026-07-02T08:15:43.678825Z",
-                "2026-07-02T17:05:36.385445Z",
-                "2026-07-03T02:24:17.174502Z",
-                "2026-07-06T00:44:49.939753Z",
-                "2026-07-06T03:05:27.222689Z",
-                "2026-07-06T08:59:25.290794Z",
-                "2026-07-06T14:55:02.453320Z",
-                "2026-07-06T22:54:59.866517Z",
-                "2026-07-07T00:39:46.532717Z",
-                "2026-07-07T05:05:24.018270Z",
-                "2026-07-07T23:44:57.749785Z",
-                "2026-07-08T02:09:30.616523Z"
-            ]
-        },
-        {
-            "id": "87c781bde7b5638820e36018e84a23c0",
-            "source": "nyt",
-            "text": "The Vera Rubin Telescope Begins Surveying Our Cosmos",
-            "source_link": "https://www.nytimes.com/2026/06/30/science/rubin-telescope.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T13:35:56.618017Z",
-            "shown_at": [
-                "2026-07-01T13:35:57.449410Z",
-                "2026-07-02T02:09:51.040950Z",
-                "2026-07-02T12:34:55.495200Z",
-                "2026-07-02T22:09:31.487417Z",
-                "2026-07-03T04:14:39.715343Z",
-                "2026-07-03T06:06:09.871637Z",
-                "2026-07-03T17:39:26.923297Z",
-                "2026-07-03T21:44:47.129020Z",
-                "2026-07-04T10:14:51.737269Z",
-                "2026-07-04T11:59:35.048502Z",
-                "2026-07-04T19:19:16.535497Z",
-                "2026-07-05T04:24:51.389125Z",
-                "2026-07-05T20:14:42.265888Z",
-                "2026-07-05T21:59:14.018011Z",
-                "2026-07-06T11:44:56.740642Z",
-                "2026-07-06T21:05:21.838887Z",
-                "2026-07-07T06:59:18.066052Z",
-                "2026-07-07T11:40:11.230590Z",
-                "2026-07-07T13:35:07.994813Z"
-            ]
-        },
-        {
-            "id": "019869af4b4581b483a844391026edf1",
-            "source": "spacenews",
-            "text": "Latitude plans to conduct first launch from Oman",
-            "source_link": "https://spacenews.com/latitude-plans-to-conduct-first-launch-from-oman/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T12:45:53.200898Z",
-            "shown_at": [
-                "2026-07-01T15:44:37.264327Z",
-                "2026-07-04T09:39:31.254832Z"
-            ]
-        },
-        {
-            "id": "c0f7babf45229904eec0c414aedc814b",
-            "source": "spacenews",
-            "text": "EchoStar’s satellite TV and wireless subsidiaries file for bankruptcy",
-            "source_link": "https://spacenews.com/echostars-satellite-tv-and-wireless-subsidiaries-file-for-bankruptcy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T12:45:53.200852Z",
-            "shown_at": [
-                "2026-07-01T14:21:38.771698Z"
-            ]
-        },
-        {
-            "id": "409550b1e10b6ed1b52024c6f80603a8",
-            "source": "spacenews",
-            "text": "Vantor offers up-to-date imagery with WorldView 3D",
-            "source_link": "https://spacenews.com/vantor-offers-up-to-date-imagery-with-worldview-3d/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T12:45:53.200790Z",
-            "shown_at": [
-                "2026-07-01T12:45:54.045469Z",
-                "2026-07-02T06:25:05.942288Z",
-                "2026-07-03T07:54:47.210367Z"
-            ]
-        },
-        {
-            "id": "b60dcd7a270027270c6c39836f9a7c9b",
-            "source": "spacenews",
-            "text": "Blue Origin outlines new launch pad approach as it pushes to return New Glenn to flight",
-            "source_link": "https://spacenews.com/blue-origin-outlines-new-launch-pad-approach-as-it-pushes-to-return-new-glenn-to-flight/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T11:54:56.231271Z",
-            "shown_at": [
-                "2026-07-01T11:54:57.362070Z",
-                "2026-07-05T17:19:29.883377Z"
-            ]
-        },
-        {
-            "id": "5016b3d20bc2555a6272628eed99cc19",
-            "source": "spacenews",
-            "text": "The SpaceX IPO tells one story. Here is the more important one.",
-            "source_link": "https://spacenews.com/the-spacex-ipo-tells-one-story-here-is-the-more-important-one/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-01T11:14:47.660208Z",
-            "shown_at": [
-                "2026-07-01T11:14:48.709264Z",
-                "2026-07-03T10:15:44.271445Z",
-                "2026-07-05T03:09:29.800464Z"
-            ]
-        },
-        {
-            "id": "be8295e6f578f57da46540778e2e44f7",
-            "source": "spacenews",
-            "text": "NASA awards nearly $600 million in lunar lander missions",
-            "source_link": "https://spacenews.com/nasa-awards-nearly-600-million-in-lunar-lander-missions/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T23:59:15.665056Z",
-            "shown_at": [
-                "2026-06-30T23:59:16.492305Z",
-                "2026-07-03T05:29:08.971768Z",
-                "2026-07-05T06:44:45.402119Z"
-            ]
-        },
-        {
-            "id": "d742981ec206cfcd8b6672e5972c0ffb",
-            "source": "spacenews",
-            "text": "TechnoMile Recognized among Notable Vendors in Contract Lifecycle Management Platforms Landscape Report",
-            "source_link": "https://spacenews.com/technomile-recognized-among-notable-vendors-in-contract-lifecycle-management-platforms-landscape-report/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T22:44:46.865689Z",
-            "shown_at": [
-                "2026-06-30T22:44:47.802529Z",
-                "2026-07-04T07:55:01.242180Z",
-                "2026-07-04T12:39:29.134745Z"
-            ]
-        },
-        {
-            "id": "d23d7c1911fb5c3aaec9d066e8f2ef90",
-            "source": "spacenews",
-            "text": "Space Force fields mobile satellite-jamming system ",
-            "source_link": "https://spacenews.com/space-force-fields-mobile-satellite-jamming-system/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T19:49:33.469152Z",
-            "shown_at": [
-                "2026-06-30T19:49:35.458351Z",
-                "2026-07-01T07:39:19.123858Z",
-                "2026-07-02T02:44:26.863919Z",
-                "2026-07-04T04:14:40.462227Z"
-            ]
-        },
-        {
-            "id": "1562cb2acc77aade28aa8d50e024edf4",
-            "source": "spacenews",
-            "text": "Matthew Williams Joins the Commercial Space Federation as Senior Advisor, National Security",
-            "source_link": "https://spacenews.com/matthew-williams-joins-the-commercial-space-federation-as-senior-advisor-national-security/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T18:35:42.826715Z",
-            "shown_at": [
-                "2026-06-30T18:35:45.083676Z"
-            ]
-        },
-        {
-            "id": "b2512fc0cbfc1e48c00506d4833a56d4",
-            "source": "spacenews",
-            "text": "SSC Space, Firefly set 2028 target for first orbital launch from Sweden’s Esrange",
-            "source_link": "https://spacenews.com/ssc-space-firefly-set-2028-target-for-first-orbital-launch-from-swedens-esrange/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T13:06:10.311627Z",
-            "shown_at": [
-                "2026-06-30T14:07:11.069207Z",
-                "2026-07-07T00:04:34.134271Z"
-            ]
-        },
-        {
-            "id": "1ef3d0b14a32cd3f98c1e526f4725212",
-            "source": "spacenews",
-            "text": "Vast names Isakowitz as a senior adviser",
-            "source_link": "https://spacenews.com/vast-names-isakowitz-as-a-senior-adviser/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-06-30T13:06:10.311568Z",
-            "shown_at": [
-                "2026-06-30T13:06:11.864139Z"
-            ]
-        },
-        {
-            "id": "b7be6f6c8f65a31889bafb5f0bd15f64",
-            "source": "spacenews",
-            "text": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-            "source_link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422207Z",
-            "shown_at": [
-                "2026-12-07T13:12:30.242222Z"
-            ]
-        },
-        {
-            "id": "e87b07dd882ecdd0075db92ac82fc985",
-            "source": "spacenews",
-            "text": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-            "source_link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422272Z",
-            "shown_at": [
-                "2026-12-07T15:02:54.413088Z"
-            ]
-        },
-        {
-            "id": "16796bf80d39663ecbe8a6a3d6520780",
-            "source": "spacenews",
-            "text": "Basalt Space: Why we’re here.",
-            "source_link": "https://spacenews.com/basalt-space-why-were-here/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422298Z",
-            "shown_at": [
-                "2026-12-07T16:12:01.319753Z"
-            ]
-        },
-        {
-            "id": "b21becaa9d160cfdf64451baa422dc95",
-            "source": "spacenews",
-            "text": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-            "source_link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422319Z",
-            "shown_at": [
-                "2026-12-07T16:47:07.990885Z"
-            ]
-        },
-        {
-            "id": "9a887f837bbfb1e8c4ab847d8ea44ad1",
-            "source": "spacenews",
-            "text": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-            "source_link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422338Z",
-            "shown_at": [
-                "2026-12-07T17:22:25.673258Z"
-            ]
-        },
-        {
-            "id": "2d925407ff10f08cd3c7c6de7a1494d0",
-            "source": "spacenews",
-            "text": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-            "source_link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422355Z",
-            "shown_at": [
-                "2026-12-07T18:32:19.710785Z"
-            ]
-        },
-        {
-            "id": "d0aed624392d3900c54dfdf68f7a5c65",
-            "source": "spacenews",
-            "text": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-            "source_link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:12:19.422372Z",
-            "shown_at": [
-                "2026-12-07T19:56:45.389181Z"
-            ]
-        },
-        {
-            "id": "b48bf2bcc16330a5e4536a169dcebc8e",
-            "source": "breaking_defense",
-            "text": "China tested a space-based interceptor: Report",
-            "source_link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:51:58.233735Z",
-            "shown_at": [
-                "2026-12-07T13:52:09.226218Z"
-            ]
-        },
-        {
-            "id": "d26ca191ef7edc600ac6d187855e51c4",
-            "source": "breaking_defense",
-            "text": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-            "source_link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T13:51:58.233778Z",
-            "shown_at": [
-                "2026-12-07T15:37:19.499016Z"
-            ]
-        },
-        {
-            "id": "9e6eb08004f99a65d016f15c6d29f1fa",
-            "source": "nyt",
-            "text": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
-            "source_link": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T14:26:53.903267Z",
-            "shown_at": [
-                "2026-12-07T14:27:04.762197Z"
-            ]
-        },
-        {
-            "id": "68922a7f51ca58e6d8df675ebebb0b5c",
-            "source": "payload",
-            "text": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
-            "source_link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655854Z",
-            "shown_at": [
-                "2026-12-07T17:56:50.483871Z"
-            ]
-        },
-        {
-            "id": "d1211d16de58fb46d60e88374b290e50",
-            "source": "payload",
-            "text": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
-            "source_link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655883Z",
-            "shown_at": [
-                "2026-12-07T19:06:47.441175Z"
-            ]
-        },
-        {
-            "id": "9865db969930cc7114be743b705a4a76",
-            "source": "payload",
-            "text": "Varda’s Prescription for Growth, From CEO Will Bruey",
-            "source_link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655897Z",
-            "shown_at": [
-                "2026-12-07T20:32:17.474489Z"
-            ]
-        },
-        {
-            "id": "53a44e09d4e67bb130f8fa674031908a",
-            "source": "payload",
-            "text": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
-            "source_link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655908Z",
-            "shown_at": [
-                "2026-12-07T21:06:48.482903Z"
-            ]
-        },
-        {
-            "id": "a69937a42490cc4225c88df3049c526f",
-            "source": "payload",
-            "text": "ICON is Producing and Selling Simulated Moon Dust",
-            "source_link": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655919Z",
-            "shown_at": [
-                "2026-12-07T21:42:10.543784Z"
-            ]
-        },
-        {
-            "id": "1dd690373b807499c2ec7136cfd185be",
-            "source": "payload",
-            "text": "Exclusive: Aalyria Breaks Its Own Laser Comms Record",
-            "source_link": "https://payloadspace.com/exclusive-aalyria-breaks-its-own-laser-comms-record/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655929Z",
-            "shown_at": [
-                "2026-12-07T22:16:35.140086Z"
-            ]
-        },
-        {
-            "id": "4e5e54ee08089685559243d8cda98b21",
-            "source": "payload",
-            "text": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse",
-            "source_link": "https://payloadspace.com/exclusive-eclipse-vxbs-ai-platform/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655939Z",
-            "shown_at": [
-                "2026-12-07T23:32:11.865573Z"
-            ]
-        },
-        {
-            "id": "2a4a4dba402f84b588f1a14003955ad3",
-            "source": "payload",
-            "text": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
-            "source_link": "https://payloadspace.com/signals-trends-and-details-in-the-senates-fy27-space-force-budget-proposal/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655953Z"
-        },
-        {
-            "id": "a061894ebbd8b277211ab44f20ea97f7",
-            "source": "payload",
-            "text": "WarpWare Raises $3.5M+ Seed",
-            "source_link": "https://payloadspace.com/warpware-raises-3-5m-seed/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655962Z"
-        },
-        {
-            "id": "a177eb77920fd388ec8ccdce7404d8b3",
-            "source": "payload",
-            "text": "KMI Space Wins $34M STRATFI to Relocate Sats",
-            "source_link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655974Z"
-        },
-        {
-            "id": "3cf0ef199f6efa7227cf19f86b419fe2",
-            "source": "payload",
-            "text": "Meridian Space UK Wins its First ESA Contract",
-            "source_link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655983Z"
-        },
-        {
-            "id": "5b5e536fb781aae2e9febf9c3a9b5062",
-            "source": "payload",
-            "text": "FCC OKs SpaceX Data Center Plan",
-            "source_link": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.655993Z"
-        },
-        {
-            "id": "fe442acb767bf4c89264bf312ac351ff",
-            "source": "payload",
-            "text": "Exclusive: General Galactic Launches First In-Space Mission",
-            "source_link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
-            "shown": false,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T17:56:49.656002Z"
-        },
-        {
-            "id": "a0b4e90369539ac925e50e623ca1d247",
-            "source": "breaking_defense",
-            "text": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
-            "source_link": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-07T22:56:52.062454Z",
-            "shown_at": [
-                "2026-12-07T22:56:52.828614Z"
             ]
         }
     ]
