@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 8 | 8 | 21 |
+| payload | 4 | 8 | 8 | 20 |
 | breaking_defense | 4 | 7 | 7 | 13 |
 | spacenews | 1 | 2 | 6 | 9 |
-| nyt | 0 | 0 | 5 | 9 |
+| nyt | 0 | 0 | 6 | 10 |
 
 # Shown Order
 
@@ -4400,3 +4400,4 @@
 - **Dec 09, 08:32 PM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
 - **Dec 09, 09:06 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 09, 09:41 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
+- **Dec 09, 10:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
