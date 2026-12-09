@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 8 | 9 | 21 |
 | breaking_defense | 4 | 6 | 7 | 12 |
-| spacenews | 1 | 2 | 5 | 9 |
+| spacenews | 1 | 2 | 6 | 10 |
 | nyt | 0 | 0 | 5 | 10 |
 
 # Shown Order
@@ -4402,3 +4402,4 @@
 - **Dec 09, 09:41 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 09, 10:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 09, 10:51 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
+- **Dec 09, 11:27 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
