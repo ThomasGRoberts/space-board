@@ -5,7 +5,7 @@
 | payload | 5 | 20 | 9 | 24 |
 | breaking_defense | 3 | 5 | 6 | 9 |
 | spacenews | 2 | 2 | 6 | 11 |
-| nyt | 0 | 0 | 5 | 7 |
+| nyt | 0 | 0 | 6 | 8 |
 
 # Shown Order
 
@@ -4390,3 +4390,4 @@
 - **Dec 09, 02:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 09, 03:07 PM** - Exclusive: Portal’s Starburst-1 Conducts First Maneuver (payload)
 - **Dec 09, 03:42 PM** - Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio (payload)
+- **Dec 09, 04:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
