@@ -5,7 +5,7 @@
 | payload | 5 | 8 | 9 | 23 |
 | breaking_defense | 3 | 6 | 7 | 12 |
 | spacenews | 1 | 2 | 5 | 8 |
-| nyt | 0 | 0 | 6 | 9 |
+| nyt | 0 | 0 | 5 | 9 |
 
 # Shown Order
 
