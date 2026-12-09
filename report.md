@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 18 | 7 | 21 |
+| payload | 4 | 18 | 8 | 22 |
 | breaking_defense | 3 | 6 | 7 | 10 |
 | spacenews | 1 | 1 | 6 | 12 |
 | nyt | 0 | 1 | 6 | 8 |
@@ -4385,3 +4385,4 @@
 - **Dec 09, 11:36 AM** - Building space power together (breaking_defense)
 - **Dec 09, 12:12 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 09, 12:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 09, 01:22 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)
