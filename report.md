@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 5 | 18 | 9 | 21 |
-| breaking_defense | 3 | 6 | 6 | 9 |
+| breaking_defense | 3 | 6 | 7 | 10 |
 | spacenews | 1 | 8 | 5 | 12 |
 | nyt | 0 | 1 | 6 | 7 |
 
@@ -4382,3 +4382,4 @@
 - **Dec 09, 01:21 AM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 09, 01:56 AM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
 - **Dec 09, 11:02 AM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
+- **Dec 09, 11:36 AM** - Building space power together (breaking_defense)
