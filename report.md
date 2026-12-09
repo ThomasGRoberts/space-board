@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 8 | 8 | 20 |
+| payload | 4 | 8 | 9 | 21 |
 | breaking_defense | 4 | 7 | 7 | 13 |
 | spacenews | 1 | 2 | 5 | 9 |
 | nyt | 0 | 0 | 6 | 10 |
@@ -4401,3 +4401,4 @@
 - **Dec 09, 09:06 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 09, 09:41 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 09, 10:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 09, 10:51 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
