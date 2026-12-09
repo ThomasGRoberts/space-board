@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "7eb3edac08696b52bb07b94bc675763b",
+    "trigger_count": 0,
+    "current_item_id": "c51c924b2199e6fb4d0f55b020d60708",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9963,6 +9963,18 @@
             "fetched_datetime": "2026-12-09T16:52:03.961045Z",
             "shown_at": [
                 "2026-12-09T16:52:04.711127Z"
+            ]
+        },
+        {
+            "id": "c51c924b2199e6fb4d0f55b020d60708",
+            "source": "breaking_defense",
+            "text": "SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan",
+            "source_link": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T18:02:35.431000Z",
+            "shown_at": [
+                "2026-12-09T18:02:36.321688Z"
             ]
         }
     ]

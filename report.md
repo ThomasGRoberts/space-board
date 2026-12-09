@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 6 | 8 | 9 | 24 |
-| breaking_defense | 3 | 5 | 7 | 10 |
+| breaking_defense | 4 | 6 | 8 | 11 |
 | spacenews | 1 | 2 | 5 | 9 |
 | nyt | 0 | 0 | 5 | 8 |
 
@@ -4393,3 +4393,4 @@
 - **Dec 09, 04:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 09, 04:52 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
 - **Dec 09, 05:26 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
+- **Dec 09, 06:02 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
