@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 6 | 8 | 9 | 24 |
 | breaking_defense | 4 | 6 | 7 | 11 |
-| spacenews | 1 | 2 | 5 | 9 |
+| spacenews | 1 | 2 | 6 | 9 |
 | nyt | 0 | 0 | 5 | 8 |
 
 # Shown Order
@@ -4394,3 +4394,4 @@
 - **Dec 09, 04:52 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
 - **Dec 09, 05:26 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 09, 06:02 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
+- **Dec 09, 06:37 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
