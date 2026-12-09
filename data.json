@@ -1,9 +1,95 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-08T00:02:31.470065+00:00",
-    "trigger_count": 4,
+    "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
+    "trigger_count": 5,
     "current_item_id": "3cf0ef199f6efa7227cf19f86b419fe2",
     "data": [
+        {
+            "id": "224a06c8b39fdf9256a1228fb57e7d28",
+            "source": "payload",
+            "text": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
+            "source_link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T21:17:11.281046Z",
+            "shown_at": [
+                "2026-12-08T21:17:11.828230Z"
+            ]
+        },
+        {
+            "id": "7eb3edac08696b52bb07b94bc675763b",
+            "source": "breaking_defense",
+            "text": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
+            "source_link": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T19:32:27.962692Z",
+            "shown_at": [
+                "2026-12-08T19:32:28.977167Z"
+            ]
+        },
+        {
+            "id": "af93a87af02692f0427b3960f389d274",
+            "source": "payload",
+            "text": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
+            "source_link": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T18:56:43.634071Z",
+            "shown_at": [
+                "2026-12-08T18:56:44.462236Z"
+            ]
+        },
+        {
+            "id": "0f314c7ac552e1def78c89bb32821678",
+            "source": "spacenews",
+            "text": "Craft Prospect builds the foundations of Smart, Secure, Space",
+            "source_link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T16:36:38.045031Z",
+            "shown_at": [
+                "2026-12-08T16:36:38.842849Z"
+            ]
+        },
+        {
+            "id": "82226fc4e0fe4795be8a47dc197ba6a4",
+            "source": "payload",
+            "text": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
+            "source_link": "https://payloadspace.com/astrion-launches-a-platform-to-help-troops-make-quicker-decisions/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T14:03:39.842050Z",
+            "shown_at": [
+                "2026-12-08T14:03:40.904488Z"
+            ]
+        },
+        {
+            "id": "349eb7025134b35332782bcc37fd7e64",
+            "source": "breaking_defense",
+            "text": "Building space power together",
+            "source_link": "https://breakingdefense.com/2026/12/building-space-power-together/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T13:26:46.411182Z",
+            "shown_at": [
+                "2026-12-08T13:26:47.129323Z",
+                "2026-12-08T15:47:09.656847Z",
+                "2026-12-08T21:51:57.458050Z"
+            ]
+        },
+        {
+            "id": "379077a1ebd700207d261d6cf5569365",
+            "source": "payload",
+            "text": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
+            "source_link": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-08T12:17:27.439301Z",
+            "shown_at": [
+                "2026-12-08T12:17:28.306041Z"
+            ]
+        },
         {
             "id": "a0b4e90369539ac925e50e623ca1d247",
             "source": "breaking_defense",
@@ -9784,192 +9870,6 @@
                 "2026-07-06T12:19:40.884615Z",
                 "2026-07-07T14:20:07.558099Z",
                 "2026-07-09T05:59:05.804402Z"
-            ]
-        },
-        {
-            "id": "fd88d50160e95bbbea6a77c538e1f466",
-            "source": "spacenews",
-            "text": "Centre for Space Futures, Novaspace and SpaceTech Gulf  Sign Agreement to Develop Global Space Capability Mapping Dashboard",
-            "source_link": "https://spacenews.com/centre-for-space-futures-novaspace-and-spacetech-gulf-sign-agreement-to-develop-global-space-capability-mapping-dashboard/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T10:29:29.139125Z",
-            "shown_at": [
-                "2026-07-06T10:29:30.874187Z",
-                "2026-07-06T22:19:23.982197Z",
-                "2026-07-07T06:24:58.165725Z",
-                "2026-07-11T03:19:34.553710Z",
-                "2026-07-12T15:09:26.443807Z"
-            ]
-        },
-        {
-            "id": "5080c731af9a1af342bcf067a13769eb",
-            "source": "spacenews",
-            "text": "Tianwen-2 arrives at asteroid Kamo’oalewa, first image revealed ",
-            "source_link": "https://spacenews.com/tianwen-2-arrives-at-asteroid-kamooalewa-first-image-revealed/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T09:55:17.903079Z",
-            "shown_at": [
-                "2026-07-06T09:55:18.581274Z",
-                "2026-07-12T07:49:43.210198Z",
-                "2026-07-12T16:55:03.732677Z",
-                "2026-07-13T05:29:30.364041Z"
-            ]
-        },
-        {
-            "id": "d7d28bd16aea8c54a1542dac538de58f",
-            "source": "spacenews",
-            "text": "NASA and Small Business Administration partner on funding key space technologies",
-            "source_link": "https://spacenews.com/nasa-and-small-business-administration-partner-on-funding-key-space-technologies/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T01:55:02.889139Z",
-            "shown_at": [
-                "2026-07-06T01:55:03.776446Z",
-                "2026-07-07T04:24:58.597217Z",
-                "2026-07-12T03:59:20.173898Z",
-                "2026-07-12T11:35:17.602638Z"
-            ]
-        },
-        {
-            "id": "ab74f710818ce417d42a2000d540cc41",
-            "source": "spacenews",
-            "text": "Airbus to build Aeolus-2 wind-monitoring satellite",
-            "source_link": "https://spacenews.com/airbus-to-build-aeolus-2-wind-monitoring-satellite/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-05T15:34:53.614493Z",
-            "shown_at": [
-                "2026-07-05T15:34:54.573303Z",
-                "2026-07-11T00:15:01.452575Z",
-                "2026-07-11T06:55:09.686710Z"
-            ]
-        },
-        {
-            "id": "625e6359419fc8133a7a6224f77f634e",
-            "source": "spacenews",
-            "text": "GAO flags satellite costs, launch risks in Space Force portfolio",
-            "source_link": "https://spacenews.com/gao-flags-satellite-costs-launch-risks-in-space-force-portfolio/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-04T10:49:32.686555Z",
-            "shown_at": [
-                "2026-07-04T10:49:35.665902Z"
-            ]
-        },
-        {
-            "id": "e5041b58661e42e94c10af968c5ff1c7",
-            "source": "spacenews",
-            "text": "Pegasus launches Swift reboost mission",
-            "source_link": "https://spacenews.com/pegasus-launches-swift-reboost-mission/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-03T21:09:15.694985Z",
-            "shown_at": [
-                "2026-07-03T21:09:18.018742Z",
-                "2026-07-09T08:39:42.759411Z",
-                "2026-07-10T09:09:27.647157Z"
-            ]
-        },
-        {
-            "id": "89ea3810088e6c1106ae84dcb4b14403",
-            "source": "spacenews",
-            "text": "Chinese satellite manufacturer Hongqing raises $191 million",
-            "source_link": "https://spacenews.com/chinese-satellite-manufacturer-hongqing-raises-191-million/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-03T16:11:31.114011Z",
-            "shown_at": [
-                "2026-07-03T16:11:32.134437Z",
-                "2026-07-08T23:15:10.084373Z",
-                "2026-07-09T11:15:17.030497Z"
-            ]
-        },
-        {
-            "id": "379077a1ebd700207d261d6cf5569365",
-            "source": "payload",
-            "text": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
-            "source_link": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T12:17:27.439301Z",
-            "shown_at": [
-                "2026-12-08T12:17:28.306041Z"
-            ]
-        },
-        {
-            "id": "349eb7025134b35332782bcc37fd7e64",
-            "source": "breaking_defense",
-            "text": "Building space power together",
-            "source_link": "https://breakingdefense.com/2026/12/building-space-power-together/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T13:26:46.411182Z",
-            "shown_at": [
-                "2026-12-08T13:26:47.129323Z",
-                "2026-12-08T15:47:09.656847Z",
-                "2026-12-08T21:51:57.458050Z"
-            ]
-        },
-        {
-            "id": "82226fc4e0fe4795be8a47dc197ba6a4",
-            "source": "payload",
-            "text": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
-            "source_link": "https://payloadspace.com/astrion-launches-a-platform-to-help-troops-make-quicker-decisions/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T14:03:39.842050Z",
-            "shown_at": [
-                "2026-12-08T14:03:40.904488Z"
-            ]
-        },
-        {
-            "id": "0f314c7ac552e1def78c89bb32821678",
-            "source": "spacenews",
-            "text": "Craft Prospect builds the foundations of Smart, Secure, Space",
-            "source_link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T16:36:38.045031Z",
-            "shown_at": [
-                "2026-12-08T16:36:38.842849Z"
-            ]
-        },
-        {
-            "id": "af93a87af02692f0427b3960f389d274",
-            "source": "payload",
-            "text": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
-            "source_link": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T18:56:43.634071Z",
-            "shown_at": [
-                "2026-12-08T18:56:44.462236Z"
-            ]
-        },
-        {
-            "id": "7eb3edac08696b52bb07b94bc675763b",
-            "source": "breaking_defense",
-            "text": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
-            "source_link": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T19:32:27.962692Z",
-            "shown_at": [
-                "2026-12-08T19:32:28.977167Z"
-            ]
-        },
-        {
-            "id": "224a06c8b39fdf9256a1228fb57e7d28",
-            "source": "payload",
-            "text": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
-            "source_link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-08T21:17:11.281046Z",
-            "shown_at": [
-                "2026-12-08T21:17:11.828230Z"
             ]
         }
     ]
