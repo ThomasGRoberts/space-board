@@ -5,7 +5,7 @@
 | payload | 4 | 18 | 7 | 21 |
 | breaking_defense | 3 | 6 | 7 | 10 |
 | spacenews | 1 | 8 | 6 | 13 |
-| nyt | 0 | 1 | 6 | 7 |
+| nyt | 0 | 1 | 7 | 8 |
 
 # Shown Order
 
@@ -4384,3 +4384,4 @@
 - **Dec 09, 11:02 AM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 09, 11:36 AM** - Building space power together (breaking_defense)
 - **Dec 09, 12:12 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
+- **Dec 09, 12:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
