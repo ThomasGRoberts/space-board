@@ -5,7 +5,7 @@
 | payload | 5 | 8 | 8 | 23 |
 | breaking_defense | 4 | 6 | 7 | 11 |
 | spacenews | 1 | 2 | 6 | 9 |
-| nyt | 0 | 0 | 5 | 8 |
+| nyt | 0 | 0 | 6 | 9 |
 
 # Shown Order
 
@@ -4395,3 +4395,4 @@
 - **Dec 09, 05:26 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 09, 06:02 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
 - **Dec 09, 06:37 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
+- **Dec 09, 07:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
