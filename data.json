@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "3cf0ef199f6efa7227cf19f86b419fe2",
+    "trigger_count": 0,
+    "current_item_id": "2df6b1c8b25cc236fa724cc23095fe78",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9870,6 +9870,18 @@
                 "2026-07-06T12:19:40.884615Z",
                 "2026-07-07T14:20:07.558099Z",
                 "2026-07-09T05:59:05.804402Z"
+            ]
+        },
+        {
+            "id": "2df6b1c8b25cc236fa724cc23095fe78",
+            "source": "breaking_defense",
+            "text": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T00:11:52.279912Z",
+            "shown_at": [
+                "2026-12-09T00:11:53.051873Z"
             ]
         }
     ]

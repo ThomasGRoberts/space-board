@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 17 | 11 | 19 |
-| breaking_defense | 2 | 5 | 5 | 8 |
+| breaking_defense | 3 | 6 | 6 | 9 |
 | spacenews | 1 | 8 | 4 | 11 |
 | nyt | 0 | 1 | 5 | 6 |
 
@@ -4377,3 +4377,4 @@
 - **Dec 08, 10:26 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 08, 11:02 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 08, 11:37 PM** - Meridian Space UK Wins its First ESA Contract (payload)
+- **Dec 09, 12:11 AM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
