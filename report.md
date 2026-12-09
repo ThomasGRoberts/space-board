@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 5 | 18 | 8 | 21 |
 | breaking_defense | 3 | 6 | 7 | 10 |
-| spacenews | 1 | 8 | 5 | 12 |
+| spacenews | 1 | 8 | 6 | 13 |
 | nyt | 0 | 1 | 6 | 7 |
 
 # Shown Order
@@ -4383,3 +4383,4 @@
 - **Dec 09, 01:56 AM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
 - **Dec 09, 11:02 AM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 09, 11:36 AM** - Building space power together (breaking_defense)
+- **Dec 09, 12:12 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
