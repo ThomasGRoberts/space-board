@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 3 | 18 | 7 | 22 |
+| payload | 5 | 20 | 8 | 23 |
 | breaking_defense | 3 | 5 | 7 | 10 |
-| spacenews | 2 | 2 | 6 | 13 |
+| spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 6 | 7 |
 
 # Shown Order
@@ -4388,3 +4388,4 @@
 - **Dec 09, 01:22 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)
 - **Dec 09, 01:56 PM** - New threats don’t always need new hardware (breaking_defense)
 - **Dec 09, 02:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 09, 03:07 PM** - Exclusive: Portal’s Starburst-1 Conducts First Maneuver (payload)
