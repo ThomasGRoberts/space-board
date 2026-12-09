@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 18 | 7 | 22 |
 | breaking_defense | 3 | 5 | 7 | 10 |
-| spacenews | 1 | 1 | 6 | 12 |
-| nyt | 0 | 1 | 6 | 8 |
+| spacenews | 2 | 2 | 7 | 13 |
+| nyt | 0 | 0 | 6 | 7 |
 
 # Shown Order
 
@@ -4387,3 +4387,4 @@
 - **Dec 09, 12:47 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 09, 01:22 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)
 - **Dec 09, 01:56 PM** - New threats don’t always need new hardware (breaking_defense)
+- **Dec 09, 02:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)

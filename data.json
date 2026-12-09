@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "804110e596fbfd322b302ee5626adca8",
+    "trigger_count": 0,
+    "current_item_id": "ecaf586a87ca01bd919a9a897571d52c",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9913,6 +9913,18 @@
             "fetched_datetime": "2026-12-09T13:56:42.103445Z",
             "shown_at": [
                 "2026-12-09T13:56:42.869892Z"
+            ]
+        },
+        {
+            "id": "ecaf586a87ca01bd919a9a897571d52c",
+            "source": "spacenews",
+            "text": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+            "source_link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T14:32:33.907828Z",
+            "shown_at": [
+                "2026-12-09T14:32:34.718842Z"
             ]
         }
     ]
