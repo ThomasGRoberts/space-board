@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "224a06c8b39fdf9256a1228fb57e7d28",
+    "trigger_count": 0,
+    "current_item_id": "804110e596fbfd322b302ee5626adca8",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9901,6 +9901,18 @@
             "fetched_datetime": "2026-12-09T11:02:43.649852Z",
             "shown_at": [
                 "2026-12-09T11:02:44.475840Z"
+            ]
+        },
+        {
+            "id": "804110e596fbfd322b302ee5626adca8",
+            "source": "breaking_defense",
+            "text": "New threats don’t always need new hardware",
+            "source_link": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T13:56:42.103445Z",
+            "shown_at": [
+                "2026-12-09T13:56:42.869892Z"
             ]
         }
     ]
