@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "68922a7f51ca58e6d8df675ebebb0b5c",
+    "trigger_count": 0,
+    "current_item_id": "c87551a52e8e2e392ab710cdb0644a5f",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9885,6 +9885,18 @@
             "fetched_datetime": "2026-12-09T00:11:52.279912Z",
             "shown_at": [
                 "2026-12-09T00:11:53.051873Z"
+            ]
+        },
+        {
+            "id": "c87551a52e8e2e392ab710cdb0644a5f",
+            "source": "payload",
+            "text": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows",
+            "source_link": "https://payloadspace.com/european-human-spaceflight-proposal-has-popular-support-espi-data-shows/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T11:02:43.649852Z",
+            "shown_at": [
+                "2026-12-09T11:02:44.475840Z"
             ]
         }
     ]
