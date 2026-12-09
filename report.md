@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 5 | 20 | 8 | 23 |
-| breaking_defense | 3 | 5 | 7 | 10 |
+| payload | 5 | 20 | 9 | 24 |
+| breaking_defense | 3 | 5 | 7 | 9 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 5 | 7 |
 
@@ -4389,3 +4389,4 @@
 - **Dec 09, 01:56 PM** - New threats don’t always need new hardware (breaking_defense)
 - **Dec 09, 02:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 09, 03:07 PM** - Exclusive: Portal’s Starburst-1 Conducts First Maneuver (payload)
+- **Dec 09, 03:42 PM** - Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio (payload)
