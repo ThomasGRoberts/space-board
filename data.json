@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9e6eb08004f99a65d016f15c6d29f1fa",
+    "trigger_count": 0,
+    "current_item_id": "c9ba13402fa4f3c9930d2b3c4aece66e",
     "data": [
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
@@ -9950,6 +9950,18 @@
             "fetched_datetime": "2026-12-09T15:07:01.961490Z",
             "shown_at": [
                 "2026-12-09T15:42:06.137639Z"
+            ]
+        },
+        {
+            "id": "c9ba13402fa4f3c9930d2b3c4aece66e",
+            "source": "payload",
+            "text": "True Anomaly Unveils Flight Autonomy Software",
+            "source_link": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T16:52:03.961045Z",
+            "shown_at": [
+                "2026-12-09T16:52:04.711127Z"
             ]
         }
     ]

@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 5 | 20 | 9 | 24 |
+| payload | 6 | 21 | 10 | 25 |
 | breaking_defense | 3 | 5 | 6 | 9 |
-| spacenews | 1 | 2 | 5 | 11 |
+| spacenews | 1 | 2 | 5 | 10 |
 | nyt | 0 | 0 | 6 | 8 |
 
 # Shown Order
@@ -4391,3 +4391,4 @@
 - **Dec 09, 03:07 PM** - Exclusive: Portal’s Starburst-1 Conducts First Maneuver (payload)
 - **Dec 09, 03:42 PM** - Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio (payload)
 - **Dec 09, 04:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 09, 04:52 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
