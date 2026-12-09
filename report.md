@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 5 | 8 | 8 | 23 |
+| payload | 5 | 8 | 9 | 24 |
 | breaking_defense | 3 | 6 | 6 | 11 |
 | spacenews | 1 | 2 | 6 | 9 |
 | nyt | 0 | 0 | 6 | 9 |
@@ -4396,3 +4396,4 @@
 - **Dec 09, 06:02 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
 - **Dec 09, 06:37 PM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
 - **Dec 09, 07:17 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 09, 07:51 PM** - MDA Space Canadarm3 Tech Repurposed For Moon Base (payload)
