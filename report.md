@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 17 | 10 | 19 |
+| payload | 4 | 17 | 9 | 19 |
 | breaking_defense | 3 | 6 | 6 | 9 |
 | spacenews | 1 | 8 | 5 | 12 |
-| nyt | 0 | 1 | 5 | 6 |
+| nyt | 0 | 1 | 6 | 7 |
 
 # Shown Order
 
@@ -4379,3 +4379,4 @@
 - **Dec 08, 11:37 PM** - Meridian Space UK Wins its First ESA Contract (payload)
 - **Dec 09, 12:11 AM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
 - **Dec 09, 12:46 AM** - Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware (spacenews)
+- **Dec 09, 01:21 AM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
