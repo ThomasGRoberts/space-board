@@ -5,7 +5,7 @@
 | breaking_defense | 3 | 6 | 7 | 14 |
 | payload | 2 | 8 | 6 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
-| nyt | 1 | 1 | 5 | 10 |
+| nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
 
@@ -4376,3 +4376,4 @@
 - **Dec 10, 03:52 PM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
 - **Dec 10, 04:27 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 10, 05:02 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
+- **Dec 10, 05:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
