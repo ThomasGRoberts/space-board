@@ -5,7 +5,7 @@
 | breaking_defense | 3 | 6 | 7 | 13 |
 | payload | 4 | 8 | 8 | 19 |
 | spacenews | 1 | 2 | 6 | 10 |
-| nyt | 0 | 0 | 5 | 10 |
+| nyt | 0 | 0 | 6 | 11 |
 
 # Shown Order
 
@@ -4362,3 +4362,4 @@
 - **Dec 09, 10:51 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
 - **Dec 09, 11:27 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 10, 12:03 AM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
+- **Dec 10, 12:37 AM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
