@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 8 | 14 |
-| payload | 2 | 8 | 5 | 15 |
+| payload | 2 | 8 | 6 | 16 |
 | spacenews | 1 | 2 | 7 | 12 |
 | nyt | 1 | 1 | 5 | 11 |
 
@@ -4375,3 +4375,4 @@
 - **Dec 10, 03:17 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 10, 03:52 PM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
 - **Dec 10, 04:27 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 10, 05:02 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
