@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 7 | 14 |
-| payload | 4 | 8 | 8 | 15 |
+| payload | 5 | 9 | 8 | 16 |
 | spacenews | 1 | 2 | 6 | 12 |
 | nyt | 1 | 1 | 5 | 11 |
 
@@ -4369,3 +4369,4 @@
 - **Dec 10, 11:36 AM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
 - **Dec 10, 12:11 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
 - **Dec 10, 12:47 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
+- **Dec 10, 01:22 PM** - What Dueling NDAA Bills Mean for Space (payload)

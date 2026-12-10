@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-10T00:03:04.343893+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d0aed624392d3900c54dfdf68f7a5c65",
+    "trigger_count": 0,
+    "current_item_id": "7f5eb31fbf467ea95102ded36028c58e",
     "data": [
         {
             "id": "9682486de487abcdaea47d7f9baed40a",
@@ -9884,6 +9884,18 @@
             "fetched_datetime": "2026-12-10T11:36:42.086926Z",
             "shown_at": [
                 "2026-12-10T11:36:42.607057Z"
+            ]
+        },
+        {
+            "id": "7f5eb31fbf467ea95102ded36028c58e",
+            "source": "payload",
+            "text": "What Dueling NDAA Bills Mean for Space",
+            "source_link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T13:22:01.629357Z",
+            "shown_at": [
+                "2026-12-10T13:22:02.710762Z"
             ]
         }
     ]
