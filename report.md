@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 5 | 6 | 14 |
-| payload | 2 | 6 | 6 | 14 |
+| breaking_defense | 1 | 5 | 6 | 13 |
+| payload | 2 | 6 | 7 | 15 |
 | spacenews | 1 | 2 | 7 | 13 |
 | nyt | 1 | 1 | 6 | 11 |
 
@@ -4383,3 +4383,4 @@
 - **Dec 10, 08:11 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 10, 08:47 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
 - **Dec 10, 09:22 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
+- **Dec 10, 09:56 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
