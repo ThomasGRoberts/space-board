@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 6 | 7 | 14 |
 | payload | 2 | 7 | 6 | 14 |
-| spacenews | 1 | 2 | 6 | 12 |
+| spacenews | 1 | 2 | 7 | 13 |
 | nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4378,3 +4378,4 @@
 - **Dec 10, 05:02 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 10, 05:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 10, 06:27 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
+- **Dec 10, 07:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
