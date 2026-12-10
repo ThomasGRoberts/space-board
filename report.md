@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 5 | 6 | 13 |
+| breaking_defense | 2 | 5 | 7 | 14 |
 | payload | 5 | 8 | 8 | 15 |
-| spacenews | 0 | 2 | 5 | 12 |
+| spacenews | 0 | 2 | 5 | 11 |
 | nyt | 1 | 1 | 6 | 12 |
 
 # Shown Order
@@ -4371,3 +4371,4 @@
 - **Dec 10, 12:47 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
 - **Dec 10, 01:22 PM** - What Dueling NDAA Bills Mean for Space (payload)
 - **Dec 10, 02:02 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 10, 02:41 PM** - Building space power together (breaking_defense)
