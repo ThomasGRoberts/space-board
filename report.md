@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 6 | 7 | 14 |
-| payload | 2 | 7 | 6 | 14 |
+| breaking_defense | 2 | 5 | 7 | 13 |
+| payload | 2 | 7 | 7 | 15 |
 | spacenews | 1 | 2 | 7 | 13 |
 | nyt | 1 | 1 | 5 | 11 |
 
@@ -4379,3 +4379,4 @@
 - **Dec 10, 05:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 10, 06:27 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 10, 07:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
+- **Dec 10, 07:37 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
