@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 5 | 7 | 14 |
+| breaking_defense | 3 | 6 | 8 | 14 |
 | payload | 3 | 8 | 6 | 15 |
 | spacenews | 0 | 2 | 6 | 12 |
 | nyt | 1 | 1 | 6 | 11 |
@@ -4373,3 +4373,4 @@
 - **Dec 10, 02:02 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 10, 02:41 PM** - Building space power together (breaking_defense)
 - **Dec 10, 03:17 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
+- **Dec 10, 03:52 PM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
