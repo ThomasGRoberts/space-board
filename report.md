@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 5 | 6 | 13 |
+| breaking_defense | 1 | 5 | 7 | 14 |
 | payload | 2 | 6 | 6 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
 | nyt | 1 | 1 | 6 | 11 |
@@ -4385,3 +4385,4 @@
 - **Dec 10, 09:22 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 10, 09:56 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 10, 10:36 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 10, 11:11 PM** - China tested a space-based interceptor: Report (breaking_defense)
