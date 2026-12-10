@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 6 | 6 | 13 |
+| breaking_defense | 2 | 6 | 7 | 14 |
 | payload | 2 | 8 | 6 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
 | nyt | 1 | 1 | 6 | 11 |
@@ -4377,3 +4377,4 @@
 - **Dec 10, 04:27 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 10, 05:02 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 10, 05:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 10, 06:27 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
