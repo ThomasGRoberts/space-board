@@ -5,7 +5,7 @@
 | breaking_defense | 1 | 5 | 6 | 13 |
 | payload | 2 | 6 | 7 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
-| nyt | 1 | 1 | 5 | 11 |
+| nyt | 1 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4384,3 +4384,4 @@
 - **Dec 10, 08:47 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
 - **Dec 10, 09:22 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 10, 09:56 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
+- **Dec 10, 10:36 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
