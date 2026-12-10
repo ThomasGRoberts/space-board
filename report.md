@@ -5,7 +5,7 @@
 | breaking_defense | 2 | 5 | 7 | 13 |
 | payload | 2 | 7 | 6 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
-| nyt | 1 | 1 | 5 | 11 |
+| nyt | 1 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4380,3 +4380,4 @@
 - **Dec 10, 06:27 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 10, 07:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 10, 07:37 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
+- **Dec 10, 08:11 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
