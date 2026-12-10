@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 7 | 13 |
 | payload | 4 | 8 | 9 | 18 |
-| spacenews | 1 | 2 | 5 | 10 |
+| spacenews | 1 | 2 | 6 | 11 |
 | nyt | 0 | 0 | 5 | 11 |
 
 # Shown Order
@@ -4364,3 +4364,4 @@
 - **Dec 10, 12:03 AM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
 - **Dec 10, 12:37 AM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 10, 01:12 AM** - Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal (payload)
+- **Dec 10, 01:47 AM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
