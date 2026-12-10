@@ -1,9 +1,117 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-09T00:02:18.218815+00:00",
-    "trigger_count": 6,
-    "current_item_id": "b21becaa9d160cfdf64451baa422dc95",
+    "last_run_datetime": "2026-12-10T00:03:04.343893+00:00",
+    "trigger_count": 0,
+    "current_item_id": "a0b4e90369539ac925e50e623ca1d247",
     "data": [
+        {
+            "id": "9682486de487abcdaea47d7f9baed40a",
+            "source": "breaking_defense",
+            "text": "Space Force developing new plan to expand US launch capacity",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T21:41:57.767206Z",
+            "shown_at": [
+                "2026-12-09T21:41:58.604327Z"
+            ]
+        },
+        {
+            "id": "c51c924b2199e6fb4d0f55b020d60708",
+            "source": "breaking_defense",
+            "text": "SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan",
+            "source_link": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T18:02:35.431000Z",
+            "shown_at": [
+                "2026-12-09T18:02:36.321688Z"
+            ]
+        },
+        {
+            "id": "c9ba13402fa4f3c9930d2b3c4aece66e",
+            "source": "payload",
+            "text": "True Anomaly Unveils Flight Autonomy Software",
+            "source_link": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T16:52:03.961045Z",
+            "shown_at": [
+                "2026-12-09T16:52:04.711127Z"
+            ]
+        },
+        {
+            "id": "ef8254f49b9a97577d53f1d9fb91d62c",
+            "source": "payload",
+            "text": "Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio",
+            "source_link": "https://payloadspace.com/exclusive-anysignal-unveils-astromodem-s1-sdn-compatible-radio/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T15:07:01.961490Z",
+            "shown_at": [
+                "2026-12-09T15:42:06.137639Z"
+            ]
+        },
+        {
+            "id": "53d045706110a07d3c66c9c93a285887",
+            "source": "payload",
+            "text": "Exclusive: Portal’s Starburst-1 Conducts First Maneuver",
+            "source_link": "https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T15:07:01.961465Z",
+            "shown_at": [
+                "2026-12-09T15:07:02.970871Z"
+            ]
+        },
+        {
+            "id": "ecaf586a87ca01bd919a9a897571d52c",
+            "source": "spacenews",
+            "text": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+            "source_link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T14:32:33.907828Z",
+            "shown_at": [
+                "2026-12-09T14:32:34.718842Z"
+            ]
+        },
+        {
+            "id": "804110e596fbfd322b302ee5626adca8",
+            "source": "breaking_defense",
+            "text": "New threats don’t always need new hardware",
+            "source_link": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T13:56:42.103445Z",
+            "shown_at": [
+                "2026-12-09T13:56:42.869892Z"
+            ]
+        },
+        {
+            "id": "c87551a52e8e2e392ab710cdb0644a5f",
+            "source": "payload",
+            "text": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows",
+            "source_link": "https://payloadspace.com/european-human-spaceflight-proposal-has-popular-support-espi-data-shows/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T11:02:43.649852Z",
+            "shown_at": [
+                "2026-12-09T11:02:44.475840Z"
+            ]
+        },
+        {
+            "id": "2df6b1c8b25cc236fa724cc23095fe78",
+            "source": "breaking_defense",
+            "text": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-09T00:11:52.279912Z",
+            "shown_at": [
+                "2026-12-09T00:11:53.051873Z"
+            ]
+        },
         {
             "id": "224a06c8b39fdf9256a1228fb57e7d28",
             "source": "payload",
@@ -105,7 +213,8 @@
             "fetched_datetime": "2026-12-07T22:56:52.062454Z",
             "shown_at": [
                 "2026-12-07T22:56:52.828614Z",
-                "2026-12-09T20:32:25.973293Z"
+                "2026-12-09T20:32:25.973293Z",
+                "2026-12-10T00:03:09.286779Z"
             ]
         },
         {
@@ -9746,255 +9855,6 @@
             "fetched_datetime": "2026-07-07T11:05:11.280976Z",
             "shown_at": [
                 "2026-07-07T11:05:12.305584Z"
-            ]
-        },
-        {
-            "id": "ac8b0ddd1af045bfdced126a6b616ed2",
-            "source": "nyt",
-            "text": "Mysterious Spheres Found in Australia Are Likely Space Debris",
-            "source_link": "https://www.nytimes.com/2026/07/07/world/australia/queensland-australia-space-balls-debris.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T09:44:54.650360Z",
-            "shown_at": [
-                "2026-07-07T09:44:55.609446Z",
-                "2026-07-08T05:39:31.244145Z",
-                "2026-07-08T12:49:39.863427Z",
-                "2026-07-08T20:49:24.049409Z",
-                "2026-07-08T22:39:33.960571Z",
-                "2026-07-10T03:44:57.508173Z",
-                "2026-07-10T15:39:31.621790Z",
-                "2026-07-10T19:54:49.671048Z",
-                "2026-07-11T14:49:44.421749Z",
-                "2026-07-12T09:05:31.557880Z",
-                "2026-07-13T18:35:12.710555Z"
-            ]
-        },
-        {
-            "id": "d2fe506e5471870beec243af31f94622",
-            "source": "nyt",
-            "text": "Cut the Alien Jokes, These Mysterious Spheres Are Likely Space Debris",
-            "source_link": "https://www.nytimes.com/2026/07/07/world/australia/queensland-australia-space-balls-debris.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T09:05:26.301672Z",
-            "shown_at": [
-                "2026-07-07T09:05:27.345686Z",
-                "2026-07-08T15:25:57.364519Z",
-                "2026-07-09T00:26:06.096195Z",
-                "2026-07-09T06:39:39.799142Z",
-                "2026-07-09T09:39:40.414730Z",
-                "2026-07-11T11:09:19.927934Z",
-                "2026-07-11T13:05:09.490668Z",
-                "2026-07-12T03:25:06.864279Z",
-                "2026-07-12T16:19:31.375182Z",
-                "2026-07-14T01:35:04.615813Z",
-                "2026-07-14T06:25:16.804581Z"
-            ]
-        },
-        {
-            "id": "df2cda5cb0d59795e2334b9945558b47",
-            "source": "spacenews",
-            "text": "Isar Aerospace signs agreement for Canadian launch site",
-            "source_link": "https://spacenews.com/isar-aerospace-signs-agreement-for-canadian-launch-site/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T08:27:07.446487Z",
-            "shown_at": [
-                "2026-07-07T08:27:08.105493Z",
-                "2026-07-08T20:14:52.328661Z",
-                "2026-07-12T05:49:43.579613Z"
-            ]
-        },
-        {
-            "id": "4124a4fa06cad9146a2c5cf02251ed03",
-            "source": "spacenews",
-            "text": "Blue Origin continues work on lunar landers during recovery from New Glenn explosion",
-            "source_link": "https://spacenews.com/blue-origin-continues-work-on-lunar-landers-during-recovery-from-new-glenn-explosion/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T20:29:16.398396Z",
-            "shown_at": [
-                "2026-07-06T20:29:18.569330Z",
-                "2026-07-10T11:09:19.589666Z",
-                "2026-07-11T12:29:31.276581Z"
-            ]
-        },
-        {
-            "id": "8df224900636b2a21fef3da5a42cbaaf",
-            "source": "spacenews",
-            "text": "Iridium folds Aireon aviation safety service into Rocket Lab-bound business",
-            "source_link": "https://spacenews.com/iridium-folds-aireon-aviation-safety-service-into-rocket-lab-bound-business/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T19:15:16.053925Z",
-            "shown_at": [
-                "2026-07-06T19:15:16.981716Z",
-                "2026-07-11T22:34:28.020049Z"
-            ]
-        },
-        {
-            "id": "a9619fd53a76e0a6777978fa1246c5dc",
-            "source": "spacenews",
-            "text": "NASA adds three European firms to the commercial data program",
-            "source_link": "https://spacenews.com/nasa-adds-three-european-firms-to-the-commercial-data-program/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T16:19:36.541933Z",
-            "shown_at": [
-                "2026-07-06T16:19:39.492459Z",
-                "2026-07-07T21:55:03.706194Z",
-                "2026-07-08T04:29:21.266487Z",
-                "2026-07-09T02:54:55.555659Z",
-                "2026-07-10T01:19:41.532807Z"
-            ]
-        },
-        {
-            "id": "1c98fe1f80a4a758913e4e8678ca8014",
-            "source": "spacenews",
-            "text": "BAE microchip designed for strategic defense missions passes radiation test",
-            "source_link": "https://spacenews.com/bae-microchip-designed-for-strategic-defense-missions-passes-radiation-test/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T13:39:31.170582Z",
-            "shown_at": [
-                "2026-07-06T14:15:12.017046Z",
-                "2026-07-10T22:19:33.309837Z"
-            ]
-        },
-        {
-            "id": "17d097a325035199fc180c3370a39722",
-            "source": "spacenews",
-            "text": "The term ‘dual-use’ is misleading and dangerous",
-            "source_link": "https://spacenews.com/the-term-dual-use-is-misleading-and-dangerous/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T13:39:31.170517Z",
-            "shown_at": [
-                "2026-07-06T13:39:32.088122Z",
-                "2026-07-08T00:59:36.875213Z"
-            ]
-        },
-        {
-            "id": "7c41cb9acd6e359fd4e0179717aecaa7",
-            "source": "spacenews",
-            "text": "Connected Aircraft Fleet Set to Exceed 70,000 by 2035",
-            "source_link": "https://spacenews.com/connected-aircraft-fleet-set-to-exceed-70000-by-2035/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-06T12:19:39.958531Z",
-            "shown_at": [
-                "2026-07-06T12:19:40.884615Z",
-                "2026-07-07T14:20:07.558099Z",
-                "2026-07-09T05:59:05.804402Z"
-            ]
-        },
-        {
-            "id": "2df6b1c8b25cc236fa724cc23095fe78",
-            "source": "breaking_defense",
-            "text": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T00:11:52.279912Z",
-            "shown_at": [
-                "2026-12-09T00:11:53.051873Z"
-            ]
-        },
-        {
-            "id": "c87551a52e8e2e392ab710cdb0644a5f",
-            "source": "payload",
-            "text": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows",
-            "source_link": "https://payloadspace.com/european-human-spaceflight-proposal-has-popular-support-espi-data-shows/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T11:02:43.649852Z",
-            "shown_at": [
-                "2026-12-09T11:02:44.475840Z"
-            ]
-        },
-        {
-            "id": "804110e596fbfd322b302ee5626adca8",
-            "source": "breaking_defense",
-            "text": "New threats don’t always need new hardware",
-            "source_link": "https://breakingdefense.com/2026/12/new-threats-dont-always-need-new-hardware/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T13:56:42.103445Z",
-            "shown_at": [
-                "2026-12-09T13:56:42.869892Z"
-            ]
-        },
-        {
-            "id": "ecaf586a87ca01bd919a9a897571d52c",
-            "source": "spacenews",
-            "text": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-            "source_link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T14:32:33.907828Z",
-            "shown_at": [
-                "2026-12-09T14:32:34.718842Z"
-            ]
-        },
-        {
-            "id": "53d045706110a07d3c66c9c93a285887",
-            "source": "payload",
-            "text": "Exclusive: Portal’s Starburst-1 Conducts First Maneuver",
-            "source_link": "https://payloadspace.com/exclusive-portals-starburst-1-conducts-first-maneuver/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T15:07:01.961465Z",
-            "shown_at": [
-                "2026-12-09T15:07:02.970871Z"
-            ]
-        },
-        {
-            "id": "ef8254f49b9a97577d53f1d9fb91d62c",
-            "source": "payload",
-            "text": "Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio",
-            "source_link": "https://payloadspace.com/exclusive-anysignal-unveils-astromodem-s1-sdn-compatible-radio/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T15:07:01.961490Z",
-            "shown_at": [
-                "2026-12-09T15:42:06.137639Z"
-            ]
-        },
-        {
-            "id": "c9ba13402fa4f3c9930d2b3c4aece66e",
-            "source": "payload",
-            "text": "True Anomaly Unveils Flight Autonomy Software",
-            "source_link": "https://payloadspace.com/true-anomaly-unveils-flight-autonomy-software/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T16:52:03.961045Z",
-            "shown_at": [
-                "2026-12-09T16:52:04.711127Z"
-            ]
-        },
-        {
-            "id": "c51c924b2199e6fb4d0f55b020d60708",
-            "source": "breaking_defense",
-            "text": "SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan",
-            "source_link": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T18:02:35.431000Z",
-            "shown_at": [
-                "2026-12-09T18:02:36.321688Z"
-            ]
-        },
-        {
-            "id": "9682486de487abcdaea47d7f9baed40a",
-            "source": "breaking_defense",
-            "text": "Space Force developing new plan to expand US launch capacity",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-09T21:41:57.767206Z",
-            "shown_at": [
-                "2026-12-09T21:41:58.604327Z"
             ]
         }
     ]
