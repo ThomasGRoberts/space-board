@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 5 | 7 | 14 |
 | payload | 3 | 8 | 7 | 15 |
-| spacenews | 0 | 2 | 5 | 11 |
+| spacenews | 0 | 2 | 6 | 12 |
 | nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4372,3 +4372,4 @@
 - **Dec 10, 01:22 PM** - What Dueling NDAA Bills Mean for Space (payload)
 - **Dec 10, 02:02 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 10, 02:41 PM** - Building space power together (breaking_defense)
+- **Dec 10, 03:17 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
