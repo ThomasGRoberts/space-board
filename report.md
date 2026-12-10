@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 5 | 7 | 14 |
 | payload | 2 | 6 | 6 | 14 |
-| spacenews | 1 | 2 | 6 | 12 |
+| spacenews | 1 | 2 | 7 | 13 |
 | nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4386,3 +4386,4 @@
 - **Dec 10, 09:56 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 10, 10:36 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 10, 11:11 PM** - China tested a space-based interceptor: Report (breaking_defense)
+- **Dec 10, 11:46 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
