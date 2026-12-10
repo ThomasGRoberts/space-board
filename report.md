@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 7 | 13 |
-| payload | 4 | 8 | 8 | 18 |
+| payload | 4 | 8 | 9 | 19 |
 | spacenews | 1 | 2 | 5 | 10 |
 | nyt | 0 | 0 | 6 | 11 |
 
@@ -4363,3 +4363,4 @@
 - **Dec 09, 11:27 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 10, 12:03 AM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
 - **Dec 10, 12:37 AM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 10, 01:12 AM** - Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal (payload)
