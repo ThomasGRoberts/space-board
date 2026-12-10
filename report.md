@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 7 | 14 |
 | payload | 4 | 8 | 8 | 15 |
-| spacenews | 1 | 2 | 5 | 11 |
-| nyt | 1 | 1 | 6 | 12 |
+| spacenews | 1 | 2 | 6 | 12 |
+| nyt | 1 | 1 | 5 | 12 |
 
 # Shown Order
 
@@ -4368,3 +4368,4 @@
 - **Dec 10, 11:02 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 10, 11:36 AM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
 - **Dec 10, 12:11 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
+- **Dec 10, 12:47 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
