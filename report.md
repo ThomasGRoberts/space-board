@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 5 | 6 | 13 |
+| breaking_defense | 2 | 5 | 7 | 14 |
 | payload | 2 | 7 | 6 | 15 |
 | spacenews | 1 | 2 | 7 | 12 |
-| nyt | 1 | 1 | 6 | 12 |
+| nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
 
@@ -4381,3 +4381,4 @@
 - **Dec 10, 07:02 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 10, 07:37 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
 - **Dec 10, 08:11 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 10, 08:47 PM** - DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems (breaking_defense)
