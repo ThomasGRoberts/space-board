@@ -5,7 +5,7 @@
 | breaking_defense | 2 | 5 | 6 | 13 |
 | payload | 5 | 9 | 8 | 16 |
 | spacenews | 1 | 2 | 6 | 12 |
-| nyt | 1 | 1 | 5 | 11 |
+| nyt | 1 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4370,3 +4370,4 @@
 - **Dec 10, 12:11 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
 - **Dec 10, 12:47 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
 - **Dec 10, 01:22 PM** - What Dueling NDAA Bills Mean for Space (payload)
+- **Dec 10, 02:02 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
