@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 6 | 8 | 14 |
 | payload | 3 | 8 | 6 | 15 |
-| spacenews | 0 | 2 | 6 | 12 |
+| spacenews | 1 | 3 | 7 | 13 |
 | nyt | 1 | 1 | 5 | 11 |
 
 # Shown Order
@@ -4374,3 +4374,4 @@
 - **Dec 10, 02:41 PM** - Building space power together (breaking_defense)
 - **Dec 10, 03:17 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 10, 03:52 PM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
+- **Dec 10, 04:27 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
