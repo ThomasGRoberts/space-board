@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 1 | 1 | 6 | 12 |
 | breaking_defense | 2 | 4 | 7 | 14 |
-| payload | 3 | 6 | 7 | 14 |
-| nyt | 0 | 1 | 5 | 11 |
+| payload | 3 | 6 | 7 | 13 |
+| nyt | 0 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4388,3 +4388,4 @@
 - **Dec 11, 02:02 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
 - **Dec 11, 02:37 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 11, 03:12 PM** - Basalt Space: Why we’re here. (spacenews)
+- **Dec 11, 03:46 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
