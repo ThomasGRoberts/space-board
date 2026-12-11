@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 1 | 2 | 7 | 12 |
-| breaking_defense | 1 | 4 | 6 | 13 |
+| breaking_defense | 1 | 4 | 7 | 14 |
 | payload | 2 | 6 | 6 | 15 |
 | nyt | 1 | 1 | 6 | 11 |
 
@@ -4379,3 +4379,4 @@
 - **Dec 10, 11:46 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 11, 12:21 AM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)
 - **Dec 11, 12:56 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 11, 01:32 AM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
