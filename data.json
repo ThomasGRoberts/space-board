@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d2d0d006d3e2b6d4f35f37924fcfa318",
+    "trigger_count": 0,
+    "current_item_id": "0bf3d373472c85e0b7d563ef438a9532",
     "data": [
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
@@ -9930,6 +9930,18 @@
             "fetched_datetime": "2026-12-11T14:36:59.211227Z",
             "shown_at": [
                 "2026-12-11T14:37:00.174169Z"
+            ]
+        },
+        {
+            "id": "0bf3d373472c85e0b7d563ef438a9532",
+            "source": "breaking_defense",
+            "text": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T18:42:18.122693Z",
+            "shown_at": [
+                "2026-12-11T18:42:18.618761Z"
             ]
         }
     ]
