@@ -1,9 +1,71 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-10T00:03:04.343893+00:00",
-    "trigger_count": 2,
+    "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
+    "trigger_count": 3,
     "current_item_id": "0f314c7ac552e1def78c89bb32821678",
     "data": [
+        {
+            "id": "047b7bc40ee8831f9a93e8715ff8569f",
+            "source": "spacenews",
+            "text": "Space Force targets budget and procurement rules in next phase of reforms",
+            "source_link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T16:27:04.431381Z",
+            "shown_at": [
+                "2026-12-10T16:27:05.283842Z"
+            ]
+        },
+        {
+            "id": "82b7f68da9c87b8a030bb50a3dfc6076",
+            "source": "breaking_defense",
+            "text": "Space Force will test space-based interceptors on orbit next year: Meink",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T15:52:05.972982Z",
+            "shown_at": [
+                "2026-12-10T15:52:06.835858Z"
+            ]
+        },
+        {
+            "id": "7f5eb31fbf467ea95102ded36028c58e",
+            "source": "payload",
+            "text": "What Dueling NDAA Bills Mean for Space",
+            "source_link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T13:22:01.629357Z",
+            "shown_at": [
+                "2026-12-10T13:22:02.710762Z"
+            ]
+        },
+        {
+            "id": "9d34699b434411a014a47256c144d14b",
+            "source": "payload",
+            "text": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
+            "source_link": "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T11:36:42.086926Z",
+            "shown_at": [
+                "2026-12-10T11:36:42.607057Z"
+            ]
+        },
+        {
+            "id": "d2d0d006d3e2b6d4f35f37924fcfa318",
+            "source": "nyt",
+            "text": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
+            "source_link": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-10T11:02:16.362028Z",
+            "shown_at": [
+                "2026-12-10T11:02:17.268264Z",
+                "2026-12-10T20:11:54.864188Z",
+                "2026-12-10T22:36:48.752134Z"
+            ]
+        },
         {
             "id": "9682486de487abcdaea47d7f9baed40a",
             "source": "breaking_defense",
@@ -9808,133 +9870,6 @@
             "fetched_datetime": "2026-07-07T19:14:57.556428Z",
             "shown_at": [
                 "2026-07-07T19:14:58.433017Z"
-            ]
-        },
-        {
-            "id": "9f492c60536665a1c2bb1a58fa6a7994",
-            "source": "spacenews",
-            "text": "Apolink makes contact with first relay satellite",
-            "source_link": "https://spacenews.com/apolink-makes-contact-with-first-relay-satellite/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T18:35:32.410814Z",
-            "shown_at": [
-                "2026-07-07T18:35:36.109700Z",
-                "2026-07-10T04:59:47.413217Z",
-                "2026-07-14T05:15:10.175273Z"
-            ]
-        },
-        {
-            "id": "8f5be7baec06f7642e2cc3db8d37aef8",
-            "source": "spacenews",
-            "text": "Arianespace opens door to GEO rideshare opportunities from 2029",
-            "source_link": "https://spacenews.com/arianespace-opens-door-to-geo-rideshare-opportunities-from-2029/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T17:54:53.159841Z",
-            "shown_at": [
-                "2026-07-07T17:54:54.129852Z"
-            ]
-        },
-        {
-            "id": "24f40a94f8ab6bc4e6485c79045e355a",
-            "source": "spacenews",
-            "text": "SpaceX launches Transporter-17 amid concerns about rideshare program’s future",
-            "source_link": "https://spacenews.com/spacex-launches-transporter-17-amid-concerns-about-rideshare-programs-future/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T17:16:09.641928Z",
-            "shown_at": [
-                "2026-07-07T17:16:10.584364Z",
-                "2026-07-10T20:29:54.254179Z"
-            ]
-        },
-        {
-            "id": "1ca9fb3df840886e7d4b70f06fd7f593",
-            "source": "spacenews",
-            "text": "Simera Sense to provide imagers for Canary Islands constellation",
-            "source_link": "https://spacenews.com/simera-sense-to-provide-imagers-for-canary-islands-constellation/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T12:15:04.179040Z",
-            "shown_at": [
-                "2026-07-07T12:15:05.121030Z",
-                "2026-07-08T16:06:20.642207Z",
-                "2026-07-10T06:45:00.024493Z"
-            ]
-        },
-        {
-            "id": "d2417beb55e5947f23268315a76ec480",
-            "source": "spacenews",
-            "text": "SpaceX satellite wins test Pentagon’s commitment to competition",
-            "source_link": "https://spacenews.com/spacexs-wins-test-pentagons-commitment-to-competition/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T11:05:11.280976Z",
-            "shown_at": [
-                "2026-07-07T11:05:12.305584Z"
-            ]
-        },
-        {
-            "id": "d2d0d006d3e2b6d4f35f37924fcfa318",
-            "source": "nyt",
-            "text": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
-            "source_link": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-10T11:02:16.362028Z",
-            "shown_at": [
-                "2026-12-10T11:02:17.268264Z",
-                "2026-12-10T20:11:54.864188Z",
-                "2026-12-10T22:36:48.752134Z"
-            ]
-        },
-        {
-            "id": "9d34699b434411a014a47256c144d14b",
-            "source": "payload",
-            "text": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
-            "source_link": "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-10T11:36:42.086926Z",
-            "shown_at": [
-                "2026-12-10T11:36:42.607057Z"
-            ]
-        },
-        {
-            "id": "7f5eb31fbf467ea95102ded36028c58e",
-            "source": "payload",
-            "text": "What Dueling NDAA Bills Mean for Space",
-            "source_link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-10T13:22:01.629357Z",
-            "shown_at": [
-                "2026-12-10T13:22:02.710762Z"
-            ]
-        },
-        {
-            "id": "82b7f68da9c87b8a030bb50a3dfc6076",
-            "source": "breaking_defense",
-            "text": "Space Force will test space-based interceptors on orbit next year: Meink",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-10T15:52:05.972982Z",
-            "shown_at": [
-                "2026-12-10T15:52:06.835858Z"
-            ]
-        },
-        {
-            "id": "047b7bc40ee8831f9a93e8715ff8569f",
-            "source": "spacenews",
-            "text": "Space Force targets budget and procurement rules in next phase of reforms",
-            "source_link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-10T16:27:04.431381Z",
-            "shown_at": [
-                "2026-12-10T16:27:05.283842Z"
             ]
         }
     ]

@@ -2,18 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
+| spacenews | 1 | 2 | 7 | 13 |
 | breaking_defense | 1 | 5 | 7 | 14 |
 | payload | 2 | 6 | 6 | 14 |
-| spacenews | 1 | 2 | 7 | 13 |
 | nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
 
-- **Jul 07, 11:05 AM** - SpaceX satellite wins test Pentagon’s commitment to competition (spacenews)
-- **Jul 07, 12:15 PM** - Simera Sense to provide imagers for Canary Islands constellation (spacenews)
-- **Jul 07, 05:16 PM** - SpaceX launches Transporter-17 amid concerns about rideshare program’s future (spacenews)
-- **Jul 07, 05:54 PM** - Arianespace opens door to GEO rideshare opportunities from 2029 (spacenews)
-- **Jul 07, 06:35 PM** - Apolink makes contact with first relay satellite (spacenews)
 - **Jul 07, 07:14 PM** - Spirit Electronics Announces Managed Access to U.S.-Based Advanced Semiconductor Manufacturing for Aerospace and Defense Programs (spacenews)
 - **Jul 07, 09:19 PM** - Cosmic Conjoined Twins, Caught on Camera (nyt)
 - **Jul 07, 11:09 PM** - Orbit Fab hires new CEO and raises funding to support satellite refueling business (spacenews)
@@ -24,7 +19,6 @@
 - **Jul 08, 12:05 PM** - Venus Aerospace raises $91 million to scale rocket engine technology (spacenews)
 - **Jul 08, 01:29 PM** - Fi expands Starlink direct-to-device capability into dog-tracking (spacenews)
 - **Jul 08, 02:15 PM** - The satellite industry’s most expensive problem isn’t in orbit (spacenews)
-- **Jul 08, 04:06 PM** - Simera Sense to provide imagers for Canary Islands constellation (spacenews)
 - **Jul 08, 04:49 PM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
 - **Jul 08, 05:36 PM** - Eight NATO allies to create new satellite mega-constellation (breaking_defense)
 - **Jul 08, 06:19 PM** - Is this the year for a NASA authorization bill? (spacenews)
@@ -59,9 +53,7 @@
 - **Jul 10, 02:29 AM** - Why DoD, Silicon Valley now are betting on solar power beaming sats (breaking_defense)
 - **Jul 10, 03:05 AM** - Volatility is often the price of ambition (spacenews)
 - **Jul 10, 04:19 AM** - Eight NATO allies to create new satellite mega-constellation (breaking_defense)
-- **Jul 10, 04:59 AM** - Apolink makes contact with first relay satellite (spacenews)
 - **Jul 10, 06:09 AM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
-- **Jul 10, 06:45 AM** - Simera Sense to provide imagers for Canary Islands constellation (spacenews)
 - **Jul 10, 07:19 AM** - China becomes second country to recover orbital booster with Long March 10B (spacenews)
 - **Jul 10, 08:29 AM** - Eight NATO allies to create new satellite mega-constellation (breaking_defense)
 - **Jul 10, 09:49 AM** - This Star Just Ate a Planet, and It’s Not Done Yet (nyt)
@@ -78,7 +70,6 @@
 - **Jul 10, 06:09 PM** - Cosmic Conjoined Twins, Caught on Camera (nyt)
 - **Jul 10, 06:45 PM** - Earth observation satellites pass telecom in European space industry sales (spacenews)
 - **Jul 10, 07:19 PM** - Eight NATO allies to create new satellite mega-constellation (breaking_defense)
-- **Jul 10, 08:29 PM** - SpaceX launches Transporter-17 amid concerns about rideshare program’s future (spacenews)
 - **Jul 10, 09:05 PM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
 - **Jul 10, 09:39 PM** - This Star Just Ate a Planet, and It’s Not Done Yet (nyt)
 - **Jul 10, 10:54 PM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
@@ -184,7 +175,6 @@
 - **Jul 14, 02:28 AM** - Space capitalism needs more than a bull market (spacenews)
 - **Jul 14, 04:05 AM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
 - **Jul 14, 04:39 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
-- **Jul 14, 05:15 AM** - Apolink makes contact with first relay satellite (spacenews)
 - **Jul 14, 05:49 AM** - Why DoD, Silicon Valley now are betting on solar power beaming sats (breaking_defense)
 - **Jul 14, 07:06 AM** - Orbit Fab hires new CEO and raises funding to support satellite refueling business (spacenews)
 - **Jul 14, 07:45 AM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
