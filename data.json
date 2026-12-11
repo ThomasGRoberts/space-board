@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 6,
-    "current_item_id": "7eb3edac08696b52bb07b94bc675763b",
+    "trigger_count": 0,
+    "current_item_id": "076b2e4c59ee3f6200a0bc493c198382",
     "data": [
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
@@ -9873,6 +9873,18 @@
             "fetched_datetime": "2026-07-07T19:14:57.556428Z",
             "shown_at": [
                 "2026-07-07T19:14:58.433017Z"
+            ]
+        },
+        {
+            "id": "076b2e4c59ee3f6200a0bc493c198382",
+            "source": "payload",
+            "text": "NATO DIANA Backs Dozens of Space Startups",
+            "source_link": "https://payloadspace.com/nato-diana-backs-dozens-of-space-startups/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T11:02:40.415202Z",
+            "shown_at": [
+                "2026-12-11T11:02:40.856574Z"
             ]
         }
     ]

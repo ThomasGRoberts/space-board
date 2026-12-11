@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 1 | 2 | 6 | 12 |
 | breaking_defense | 1 | 4 | 7 | 14 |
-| payload | 2 | 6 | 6 | 14 |
-| nyt | 1 | 1 | 6 | 11 |
+| payload | 3 | 7 | 7 | 15 |
+| nyt | 0 | 1 | 5 | 11 |
 
 # Shown Order
 
@@ -4380,3 +4380,4 @@
 - **Dec 11, 12:21 AM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)
 - **Dec 11, 12:56 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 01:32 AM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
+- **Dec 11, 11:02 AM** - NATO DIANA Backs Dozens of Space Startups (payload)
