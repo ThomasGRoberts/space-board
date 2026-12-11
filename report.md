@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 0 | 1 | 5 | 12 |
-| breaking_defense | 2 | 4 | 7 | 14 |
+| breaking_defense | 3 | 5 | 8 | 15 |
 | payload | 3 | 5 | 7 | 13 |
 | nyt | 0 | 1 | 6 | 12 |
 
@@ -4394,3 +4394,4 @@
 - **Dec 11, 05:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 11, 06:06 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 06:42 PM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
+- **Dec 11, 07:16 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)

@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 6,
-    "current_item_id": "0bf3d373472c85e0b7d563ef438a9532",
+    "trigger_count": 0,
+    "current_item_id": "dfd4822b19cb28da52abbc46f18b7155",
     "data": [
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
@@ -9942,6 +9942,18 @@
             "fetched_datetime": "2026-12-11T18:42:18.122693Z",
             "shown_at": [
                 "2026-12-11T18:42:18.618761Z"
+            ]
+        },
+        {
+            "id": "dfd4822b19cb28da52abbc46f18b7155",
+            "source": "breaking_defense",
+            "text": "From orbit to operations: Turning space intelligence into actionable insights",
+            "source_link": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T19:16:56.144886Z",
+            "shown_at": [
+                "2026-12-11T19:16:57.018651Z"
             ]
         }
     ]
