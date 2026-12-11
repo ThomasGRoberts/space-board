@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 1 | 2 | 6 | 12 |
-| breaking_defense | 1 | 3 | 7 | 13 |
+| spacenews | 1 | 1 | 6 | 11 |
+| breaking_defense | 2 | 4 | 8 | 14 |
 | payload | 3 | 8 | 7 | 15 |
 | nyt | 0 | 1 | 5 | 11 |
 
@@ -4386,3 +4386,4 @@
 - **Dec 11, 12:51 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 11, 01:26 PM** - Amazon Leo Signs Launch Deal with Relativity Space (payload)
 - **Dec 11, 02:02 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
+- **Dec 11, 02:37 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)

@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 6,
-    "current_item_id": "1e8fdc2a18e0af8f89956717b4f1b3d7",
+    "trigger_count": 0,
+    "current_item_id": "90b01547ebb2bd15632ef6c79791b9a8",
     "data": [
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
@@ -9912,6 +9912,18 @@
             "fetched_datetime": "2026-12-11T14:02:39.405325Z",
             "shown_at": [
                 "2026-12-11T14:02:40.343231Z"
+            ]
+        },
+        {
+            "id": "90b01547ebb2bd15632ef6c79791b9a8",
+            "source": "breaking_defense",
+            "text": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T14:36:59.211227Z",
+            "shown_at": [
+                "2026-12-11T14:37:00.174169Z"
             ]
         }
     ]
