@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 1 | 2 | 7 | 12 |
-| breaking_defense | 1 | 4 | 6 | 13 |
+| spacenews | 1 | 2 | 6 | 12 |
+| breaking_defense | 1 | 4 | 7 | 14 |
 | payload | 2 | 6 | 6 | 14 |
-| nyt | 0 | 1 | 6 | 12 |
+| nyt | 0 | 1 | 6 | 11 |
 
 # Shown Order
 
@@ -4383,3 +4383,4 @@
 - **Dec 11, 11:02 AM** - NATO DIANA Backs Dozens of Space Startups (payload)
 - **Dec 11, 11:41 AM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 11, 12:17 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 11, 12:51 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
