@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 0 | 1 | 5 | 12 |
-| breaking_defense | 1 | 4 | 6 | 14 |
-| payload | 3 | 5 | 8 | 14 |
+| breaking_defense | 1 | 4 | 7 | 15 |
+| payload | 3 | 5 | 8 | 13 |
 | nyt | 0 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4390,3 +4390,4 @@
 - **Dec 11, 03:12 PM** - Basalt Space: Why we’re here. (spacenews)
 - **Dec 11, 03:46 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 04:22 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
+- **Dec 11, 04:56 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
