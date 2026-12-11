@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 1 | 2 | 7 | 13 |
 | breaking_defense | 1 | 4 | 6 | 13 |
-| payload | 2 | 6 | 6 | 14 |
+| payload | 2 | 6 | 7 | 15 |
 | nyt | 1 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4377,3 +4377,4 @@
 - **Dec 10, 10:36 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 10, 11:11 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 10, 11:46 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
+- **Dec 11, 12:21 AM** - Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo (payload)
