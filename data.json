@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9682486de487abcdaea47d7f9baed40a",
+    "trigger_count": 0,
+    "current_item_id": "93e17270208bfede69c23e5e52a55cac",
     "data": [
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
@@ -9888,6 +9888,18 @@
             "fetched_datetime": "2026-12-11T11:02:40.415202Z",
             "shown_at": [
                 "2026-12-11T11:02:40.856574Z"
+            ]
+        },
+        {
+            "id": "93e17270208bfede69c23e5e52a55cac",
+            "source": "payload",
+            "text": "Amazon Leo Signs Launch Deal with Relativity Space",
+            "source_link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T13:26:59.044826Z",
+            "shown_at": [
+                "2026-12-11T13:26:59.733145Z"
             ]
         }
     ]
