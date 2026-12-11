@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 0 | 1 | 6 | 13 |
-| breaking_defense | 1 | 4 | 7 | 14 |
+| breaking_defense | 1 | 3 | 7 | 13 |
 | payload | 3 | 5 | 7 | 13 |
-| nyt | 0 | 1 | 5 | 11 |
+| nyt | 0 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4392,3 +4392,4 @@
 - **Dec 11, 04:22 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
 - **Dec 11, 04:56 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
 - **Dec 11, 05:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 11, 06:06 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
