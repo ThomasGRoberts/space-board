@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 0 | 1 | 5 | 12 |
 | breaking_defense | 3 | 5 | 8 | 15 |
-| payload | 3 | 5 | 6 | 13 |
+| payload | 3 | 5 | 7 | 14 |
 | nyt | 0 | 1 | 6 | 11 |
 
 # Shown Order
@@ -4395,3 +4395,4 @@
 - **Dec 11, 06:06 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 06:42 PM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
 - **Dec 11, 07:16 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
+- **Dec 11, 07:51 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
