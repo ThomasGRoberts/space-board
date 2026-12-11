@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 1 | 1 | 6 | 11 |
+| spacenews | 1 | 1 | 7 | 12 |
 | breaking_defense | 2 | 4 | 7 | 14 |
-| payload | 3 | 8 | 7 | 15 |
+| payload | 3 | 6 | 7 | 14 |
 | nyt | 0 | 1 | 5 | 11 |
 
 # Shown Order
@@ -4387,3 +4387,4 @@
 - **Dec 11, 01:26 PM** - Amazon Leo Signs Launch Deal with Relativity Space (payload)
 - **Dec 11, 02:02 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
 - **Dec 11, 02:37 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
+- **Dec 11, 03:12 PM** - Basalt Space: Why we’re here. (spacenews)
