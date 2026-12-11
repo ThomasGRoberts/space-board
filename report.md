@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 1 | 2 | 6 | 12 |
-| breaking_defense | 1 | 4 | 7 | 14 |
+| spacenews | 1 | 2 | 7 | 13 |
+| breaking_defense | 1 | 4 | 7 | 13 |
 | payload | 2 | 6 | 6 | 14 |
 | nyt | 0 | 1 | 5 | 11 |
 
@@ -4381,3 +4381,4 @@
 - **Dec 11, 12:56 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 01:32 AM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 11, 11:02 AM** - NATO DIANA Backs Dozens of Space Startups (payload)
+- **Dec 11, 11:41 AM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
