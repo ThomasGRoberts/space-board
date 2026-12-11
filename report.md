@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 0 | 1 | 5 | 12 |
+| spacenews | 0 | 1 | 6 | 13 |
 | breaking_defense | 3 | 4 | 8 | 14 |
-| payload | 3 | 5 | 7 | 14 |
+| payload | 3 | 5 | 7 | 13 |
 | nyt | 0 | 1 | 5 | 11 |
 
 # Shown Order
@@ -4400,3 +4400,4 @@
 - **Dec 11, 09:07 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 09:42 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 11, 10:22 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
+- **Dec 11, 10:57 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
