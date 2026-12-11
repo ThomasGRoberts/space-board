@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 0 | 1 | 5 | 12 |
 | breaking_defense | 3 | 4 | 8 | 14 |
-| payload | 3 | 5 | 6 | 13 |
-| nyt | 0 | 1 | 6 | 12 |
+| payload | 3 | 5 | 7 | 14 |
+| nyt | 0 | 1 | 6 | 11 |
 
 # Shown Order
 
@@ -4399,3 +4399,4 @@
 - **Dec 11, 08:32 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
 - **Dec 11, 09:07 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 11, 09:42 PM** - China tested a space-based interceptor: Report (breaking_defense)
+- **Dec 11, 10:22 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
