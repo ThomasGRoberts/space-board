@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 4 | 8 | 15 |
-| payload | 2 | 4 | 6 | 12 |
+| breaking_defense | 3 | 4 | 8 | 14 |
+| payload | 2 | 4 | 7 | 13 |
 | spacenews | 0 | 1 | 5 | 12 |
 | nyt | 1 | 1 | 7 | 12 |
 
@@ -4389,3 +4389,4 @@
 - **Dec 12, 01:51 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 12, 11:02 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 12, 11:36 AM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
+- **Dec 12, 12:12 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
