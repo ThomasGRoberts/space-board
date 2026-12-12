@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 8 | 14 |
 | payload | 2 | 4 | 7 | 13 |
-| spacenews | 0 | 1 | 5 | 12 |
+| spacenews | 0 | 1 | 6 | 13 |
 | nyt | 1 | 1 | 6 | 12 |
 
 # Shown Order
@@ -4390,3 +4390,4 @@
 - **Dec 12, 11:02 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 12, 11:36 AM** - As the space arms race speeds up, UN talks on preventing war in the heavens stall (breaking_defense)
 - **Dec 12, 12:12 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
+- **Dec 12, 12:46 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
