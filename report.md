@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 7 | 14 |
 | payload | 0 | 3 | 6 | 13 |
-| spacenews | 0 | 1 | 6 | 12 |
+| spacenews | 0 | 1 | 6 | 13 |
 | nyt | 1 | 1 | 7 | 12 |
 
 # Shown Order
@@ -4394,3 +4394,4 @@
 - **Dec 12, 01:22 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 12, 02:02 PM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
 - **Dec 12, 02:36 PM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
+- **Dec 12, 03:12 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
