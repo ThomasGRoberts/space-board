@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 7 | 14 |
 | payload | 3 | 5 | 7 | 13 |
-| spacenews | 0 | 1 | 6 | 13 |
-| nyt | 0 | 1 | 5 | 11 |
+| spacenews | 0 | 1 | 6 | 12 |
+| nyt | 0 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4386,3 +4386,4 @@
 - **Dec 12, 12:07 AM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
 - **Dec 12, 12:42 AM** - NATO DIANA Backs Dozens of Space Startups (payload)
 - **Dec 12, 01:16 AM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
+- **Dec 12, 01:51 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
