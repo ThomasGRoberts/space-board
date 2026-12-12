@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 3 | 7 | 14 |
 | payload | 0 | 3 | 6 | 13 |
-| spacenews | 0 | 0 | 6 | 11 |
+| spacenews | 0 | 0 | 7 | 12 |
 | nyt | 1 | 1 | 7 | 13 |
 
 # Shown Order
@@ -4398,3 +4398,4 @@
 - **Dec 12, 03:47 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 12, 04:21 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 12, 04:56 PM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
+- **Dec 12, 05:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
