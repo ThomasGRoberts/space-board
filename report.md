@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 4 | 7 | 14 |
+| breaking_defense | 3 | 4 | 8 | 14 |
 | payload | 3 | 5 | 7 | 13 |
 | spacenews | 0 | 1 | 5 | 12 |
 | nyt | 0 | 1 | 6 | 12 |
@@ -4383,3 +4383,4 @@
 - **Dec 11, 10:22 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
 - **Dec 11, 10:57 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 11, 11:34 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 12, 12:07 AM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
