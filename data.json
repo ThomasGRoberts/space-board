@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-12T00:02:34.001759+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d2d0d006d3e2b6d4f35f37924fcfa318",
+    "trigger_count": 0,
+    "current_item_id": "70cf7b6e98a05eb8ae9aa438686fb969",
     "data": [
         {
             "id": "dfd4822b19cb28da52abbc46f18b7155",
@@ -9880,6 +9880,18 @@
                 "2026-07-08T11:29:15.284873Z",
                 "2026-07-11T10:35:19.153248Z",
                 "2026-07-15T00:54:35.254493Z"
+            ]
+        },
+        {
+            "id": "70cf7b6e98a05eb8ae9aa438686fb969",
+            "source": "nyt",
+            "text": "This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists",
+            "source_link": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-12T11:02:24.865089Z",
+            "shown_at": [
+                "2026-12-12T11:02:25.758220Z"
             ]
         }
     ]
