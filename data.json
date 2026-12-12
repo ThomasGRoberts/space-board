@@ -1,9 +1,81 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-11T00:02:31.548109+00:00",
-    "trigger_count": 5,
+    "last_run_datetime": "2026-12-12T00:02:34.001759+00:00",
+    "trigger_count": 6,
     "current_item_id": "d2d0d006d3e2b6d4f35f37924fcfa318",
     "data": [
+        {
+            "id": "dfd4822b19cb28da52abbc46f18b7155",
+            "source": "breaking_defense",
+            "text": "From orbit to operations: Turning space intelligence into actionable insights",
+            "source_link": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T19:16:56.144886Z",
+            "shown_at": [
+                "2026-12-11T19:16:57.018651Z"
+            ]
+        },
+        {
+            "id": "0bf3d373472c85e0b7d563ef438a9532",
+            "source": "breaking_defense",
+            "text": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T18:42:18.122693Z",
+            "shown_at": [
+                "2026-12-11T18:42:18.618761Z"
+            ]
+        },
+        {
+            "id": "90b01547ebb2bd15632ef6c79791b9a8",
+            "source": "breaking_defense",
+            "text": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T14:36:59.211227Z",
+            "shown_at": [
+                "2026-12-11T14:37:00.174169Z"
+            ]
+        },
+        {
+            "id": "1e8fdc2a18e0af8f89956717b4f1b3d7",
+            "source": "payload",
+            "text": "Space Force Lays Out War Plans as Budget Fight Drags On",
+            "source_link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T14:02:39.405325Z",
+            "shown_at": [
+                "2026-12-11T14:02:40.343231Z"
+            ]
+        },
+        {
+            "id": "93e17270208bfede69c23e5e52a55cac",
+            "source": "payload",
+            "text": "Amazon Leo Signs Launch Deal with Relativity Space",
+            "source_link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T13:26:59.044826Z",
+            "shown_at": [
+                "2026-12-11T13:26:59.733145Z"
+            ]
+        },
+        {
+            "id": "076b2e4c59ee3f6200a0bc493c198382",
+            "source": "payload",
+            "text": "NATO DIANA Backs Dozens of Space Startups",
+            "source_link": "https://payloadspace.com/nato-diana-backs-dozens-of-space-startups/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-11T11:02:40.415202Z",
+            "shown_at": [
+                "2026-12-11T11:02:40.856574Z"
+            ]
+        },
         {
             "id": "047b7bc40ee8831f9a93e8715ff8569f",
             "source": "spacenews",
@@ -9804,163 +9876,6 @@
                 "2026-07-08T11:29:15.284873Z",
                 "2026-07-11T10:35:19.153248Z",
                 "2026-07-15T00:54:35.254493Z"
-            ]
-        },
-        {
-            "id": "4d842e0f19504c88b5e227ab5753bcce",
-            "source": "spacenews",
-            "text": "Space Force adds Relativity, Impulse Space to national security launch program",
-            "source_link": "https://spacenews.com/space-force-adds-relativity-impulse-space-to-national-security-launch-program/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T08:05:58.546959Z",
-            "shown_at": [
-                "2026-07-08T08:05:59.845109Z",
-                "2026-07-11T18:59:15.013156Z",
-                "2026-07-13T17:25:02.906740Z"
-            ]
-        },
-        {
-            "id": "7f1d7e8fb29505ad4adc93d6724d0d71",
-            "source": "spacenews",
-            "text": "Skyroot prepares for first orbital launch attempt",
-            "source_link": "https://spacenews.com/skyroot-prepares-for-first-orbital-launch-attempt/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T02:44:59.644890Z",
-            "shown_at": [
-                "2026-07-08T02:45:00.265818Z",
-                "2026-07-09T01:05:30.815953Z"
-            ]
-        },
-        {
-            "id": "58b4da5efebabce069257350a7ed8c08",
-            "source": "spacenews",
-            "text": "D-Orbit signs launch-services contract with ArkEdge Space",
-            "source_link": "https://spacenews.com/d-orbit-signs-launch-services-contract-with-arkedge-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T01:35:08.639607Z",
-            "shown_at": [
-                "2026-07-08T01:35:09.568586Z"
-            ]
-        },
-        {
-            "id": "619140e5a51d7b2dca7726caf3910c59",
-            "source": "spacenews",
-            "text": "Orbit Fab hires new CEO and raises funding to support satellite refueling business",
-            "source_link": "https://spacenews.com/orbit-fab-hires-new-ceo-and-raises-funding-to-support-satellite-refueling-business/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T23:09:19.551834Z",
-            "shown_at": [
-                "2026-07-07T23:09:21.814786Z",
-                "2026-07-11T05:05:30.669882Z",
-                "2026-07-12T09:45:04.002592Z",
-                "2026-07-14T07:06:06.841697Z"
-            ]
-        },
-        {
-            "id": "155a3bab5e7d3d21990b3f6bb71f7fb2",
-            "source": "nyt",
-            "text": "Cosmic Conjoined Twins, Caught on Camera",
-            "source_link": "https://www.nytimes.com/2026/07/07/science/torifune-asteroid-contact-binary.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T21:19:07.468294Z",
-            "shown_at": [
-                "2026-07-07T21:19:09.169232Z",
-                "2026-07-08T18:59:24.594159Z",
-                "2026-07-09T02:19:20.952721Z",
-                "2026-07-09T04:45:14.710316Z",
-                "2026-07-10T18:09:35.126697Z",
-                "2026-07-12T22:05:30.006869Z",
-                "2026-07-13T12:37:29.241105Z",
-                "2026-07-14T10:19:41.835605Z"
-            ]
-        },
-        {
-            "id": "a3d30911c59ddec920c1f206dc0b1550",
-            "source": "spacenews",
-            "text": "Spirit Electronics Announces Managed Access to U.S.-Based Advanced Semiconductor Manufacturing for Aerospace and Defense Programs",
-            "source_link": "https://spacenews.com/spirit-electronics-announces-managed-access-to-u-s-based-advanced-semiconductor-manufacturing-for-aerospace-and-defense-programs/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-07T19:14:57.556428Z",
-            "shown_at": [
-                "2026-07-07T19:14:58.433017Z"
-            ]
-        },
-        {
-            "id": "076b2e4c59ee3f6200a0bc493c198382",
-            "source": "payload",
-            "text": "NATO DIANA Backs Dozens of Space Startups",
-            "source_link": "https://payloadspace.com/nato-diana-backs-dozens-of-space-startups/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T11:02:40.415202Z",
-            "shown_at": [
-                "2026-12-11T11:02:40.856574Z"
-            ]
-        },
-        {
-            "id": "93e17270208bfede69c23e5e52a55cac",
-            "source": "payload",
-            "text": "Amazon Leo Signs Launch Deal with Relativity Space",
-            "source_link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T13:26:59.044826Z",
-            "shown_at": [
-                "2026-12-11T13:26:59.733145Z"
-            ]
-        },
-        {
-            "id": "1e8fdc2a18e0af8f89956717b4f1b3d7",
-            "source": "payload",
-            "text": "Space Force Lays Out War Plans as Budget Fight Drags On",
-            "source_link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T14:02:39.405325Z",
-            "shown_at": [
-                "2026-12-11T14:02:40.343231Z"
-            ]
-        },
-        {
-            "id": "90b01547ebb2bd15632ef6c79791b9a8",
-            "source": "breaking_defense",
-            "text": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T14:36:59.211227Z",
-            "shown_at": [
-                "2026-12-11T14:37:00.174169Z"
-            ]
-        },
-        {
-            "id": "0bf3d373472c85e0b7d563ef438a9532",
-            "source": "breaking_defense",
-            "text": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T18:42:18.122693Z",
-            "shown_at": [
-                "2026-12-11T18:42:18.618761Z"
-            ]
-        },
-        {
-            "id": "dfd4822b19cb28da52abbc46f18b7155",
-            "source": "breaking_defense",
-            "text": "From orbit to operations: Turning space intelligence into actionable insights",
-            "source_link": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-11T19:16:56.144886Z",
-            "shown_at": [
-                "2026-12-11T19:16:57.018651Z"
             ]
         }
     ]
