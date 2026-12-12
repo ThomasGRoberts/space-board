@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 8 | 15 |
-| payload | 0 | 3 | 5 | 12 |
+| payload | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 1 | 6 | 12 |
 | nyt | 1 | 1 | 7 | 12 |
 
@@ -4393,3 +4393,4 @@
 - **Dec 12, 12:46 PM** - What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists (spacenews)
 - **Dec 12, 01:22 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 12, 02:02 PM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
+- **Dec 12, 02:36 PM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
