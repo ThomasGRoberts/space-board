@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 3 | 6 | 13 |
+| breaking_defense | 0 | 3 | 7 | 14 |
 | payload | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 1 | 1 | 7 | 13 |
@@ -4408,3 +4408,4 @@
 - **Dec 12, 09:56 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
 - **Dec 12, 10:32 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 12, 11:06 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 12, 11:41 PM** - China tested a space-based interceptor: Report (breaking_defense)
