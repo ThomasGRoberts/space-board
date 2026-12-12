@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 3 | 6 | 14 |
-| payload | 0 | 3 | 6 | 13 |
+| payload | 0 | 3 | 7 | 14 |
 | spacenews | 0 | 0 | 6 | 11 |
 | nyt | 1 | 1 | 7 | 13 |
 
@@ -4401,3 +4401,4 @@
 - **Dec 12, 05:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
 - **Dec 12, 06:06 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 12, 06:41 PM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
+- **Dec 12, 07:31 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
