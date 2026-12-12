@@ -5,7 +5,7 @@
 | breaking_defense | 2 | 3 | 7 | 14 |
 | payload | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
-| nyt | 1 | 1 | 7 | 12 |
+| nyt | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
@@ -4399,3 +4399,4 @@
 - **Dec 12, 04:21 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 12, 04:56 PM** - KMI Space Wins $34M STRATFI to Relocate Sats (payload)
 - **Dec 12, 05:32 PM** - Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering (spacenews)
+- **Dec 12, 06:06 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
