@@ -5,7 +5,7 @@
 | nyt | 1 | 1 | 7 | 13 |
 | breaking_defense | 0 | 3 | 6 | 14 |
 | payload | 0 | 3 | 6 | 13 |
-| spacenews | 0 | 0 | 6 | 11 |
+| spacenews | 0 | 0 | 7 | 12 |
 
 # Shown Order
 
@@ -4407,3 +4407,4 @@
 - **Dec 12, 11:06 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 12, 11:41 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 13, 12:17 AM** - WarpWare Raises $3.5M+ Seed (payload)
+- **Dec 13, 12:51 AM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
