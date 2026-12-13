@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 1 | 7 | 13 |
-| breaking_defense | 0 | 3 | 6 | 13 |
-| payload | 0 | 2 | 6 | 13 |
+| nyt | 0 | 1 | 6 | 13 |
+| breaking_defense | 0 | 3 | 7 | 14 |
+| payload | 0 | 1 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4413,3 +4413,4 @@
 - **Dec 13, 11:37 AM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
 - **Dec 13, 12:11 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 13, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 13, 01:27 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
