@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 6 | 13 |
-| breaking_defense | 0 | 2 | 6 | 14 |
-| payload | 0 | 0 | 7 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 2 | 6 | 13 |
+| payload | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4419,3 +4419,4 @@
 - **Dec 13, 03:12 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 13, 03:47 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
 - **Dec 13, 04:22 PM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
+- **Dec 13, 04:57 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
