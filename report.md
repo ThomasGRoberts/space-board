@@ -2,14 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
+| nyt | 1 | 1 | 7 | 13 |
 | breaking_defense | 0 | 3 | 7 | 14 |
 | payload | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 11 |
-| nyt | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
-- **Jul 08, 11:29 AM** - The government’s options to address strained spaceports (spacenews)
 - **Jul 08, 12:05 PM** - Venus Aerospace raises $91 million to scale rocket engine technology (spacenews)
 - **Jul 08, 01:29 PM** - Fi expands Starlink direct-to-device capability into dog-tracking (spacenews)
 - **Jul 08, 02:15 PM** - The satellite industry’s most expensive problem isn’t in orbit (spacenews)
@@ -76,7 +75,6 @@
 - **Jul 11, 08:49 AM** - New Singapore space agency seeks to build up the country’s space industry (spacenews)
 - **Jul 11, 09:24 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
 - **Jul 11, 09:59 AM** - Why DoD, Silicon Valley now are betting on solar power beaming sats (breaking_defense)
-- **Jul 11, 10:35 AM** - The government’s options to address strained spaceports (spacenews)
 - **Jul 11, 11:49 AM** - Space Force adds two startups to small, medium launch pool (breaking_defense)
 - **Jul 11, 01:39 PM** - Parabilis tests propulsion system for maneuverable cubesats (spacenews)
 - **Jul 11, 02:15 PM** - Why DoD, Silicon Valley now are betting on solar power beaming sats (breaking_defense)
@@ -185,7 +183,6 @@
 - **Jul 14, 11:09 PM** - Is this the year for a NASA authorization bill? (spacenews)
 - **Jul 14, 11:45 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 15, 12:19 AM** - Help GPS resiliency against Russia with this one simple change (breaking_defense)
-- **Jul 15, 12:54 AM** - The government’s options to address strained spaceports (spacenews)
 - **Jul 15, 01:29 AM** - Wally Funk, Who Set an Age Record for Space Travel, Dies at 87 (nyt)
 - **Jul 15, 02:05 AM** - Space Force adds two startups to small, medium launch pool (breaking_defense)
 - **Jul 15, 02:44 AM** - Space Force completes procurement reorganization, creating nine acquisition portfolios (spacenews)
