@@ -5,7 +5,7 @@
 | nyt | 0 | 1 | 6 | 13 |
 | breaking_defense | 0 | 3 | 6 | 14 |
 | payload | 0 | 0 | 7 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4415,3 +4415,4 @@
 - **Dec 13, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 13, 01:27 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 13, 02:02 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
+- **Dec 13, 02:36 PM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
