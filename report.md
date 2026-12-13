@@ -5,7 +5,7 @@
 | nyt | 0 | 1 | 6 | 13 |
 | breaking_defense | 0 | 3 | 6 | 14 |
 | payload | 0 | 2 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 11 |
+| spacenews | 0 | 0 | 7 | 12 |
 
 # Shown Order
 
@@ -4411,3 +4411,4 @@
 - **Dec 13, 01:26 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 13, 11:02 AM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
 - **Dec 13, 11:37 AM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
+- **Dec 13, 12:11 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
