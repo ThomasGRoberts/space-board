@@ -5,7 +5,7 @@
 | nyt | 0 | 1 | 6 | 13 |
 | breaking_defense | 0 | 0 | 6 | 13 |
 | payload | 0 | 0 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4427,3 +4427,4 @@
 - **Dec 13, 07:51 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 13, 08:26 PM** - China tested a space-based interceptor: Report (breaking_defense)
 - **Dec 13, 09:02 PM** - Meridian Space UK Wins its First ESA Contract (payload)
+- **Dec 13, 09:37 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
