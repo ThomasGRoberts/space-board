@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 7 | 14 |
-| breaking_defense | 0 | 2 | 6 | 13 |
+| breaking_defense | 0 | 2 | 7 | 14 |
 | payload | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
 
@@ -4421,3 +4421,4 @@
 - **Dec 13, 04:22 PM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
 - **Dec 13, 04:57 PM** - OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight (spacenews)
 - **Dec 13, 05:32 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 13, 06:06 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
