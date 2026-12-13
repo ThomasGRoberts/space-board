@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 6 | 13 |
-| breaking_defense | 0 | 3 | 7 | 14 |
-| payload | 0 | 2 | 6 | 12 |
+| breaking_defense | 0 | 3 | 6 | 14 |
+| payload | 0 | 2 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4410,3 +4410,4 @@
 - **Dec 13, 12:51 AM** - Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy (spacenews)
 - **Dec 13, 01:26 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 13, 11:02 AM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
+- **Dec 13, 11:37 AM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
