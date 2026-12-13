@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 7 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | payload | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 13 |
 
@@ -4425,3 +4425,4 @@
 - **Dec 13, 06:42 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
 - **Dec 13, 07:16 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
 - **Dec 13, 07:51 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
+- **Dec 13, 08:26 PM** - China tested a space-based interceptor: Report (breaking_defense)
