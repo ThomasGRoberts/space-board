@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 1 | 6 | 12 |
-| breaking_defense | 0 | 3 | 6 | 14 |
+| nyt | 0 | 1 | 7 | 13 |
+| breaking_defense | 0 | 3 | 6 | 13 |
 | payload | 0 | 2 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 
@@ -4412,3 +4412,4 @@
 - **Dec 13, 11:02 AM** - Space Force will test space-based interceptors on orbit next year: Meink (breaking_defense)
 - **Dec 13, 11:37 AM** - Varda’s Prescription for Growth, From CEO Will Bruey (payload)
 - **Dec 13, 12:11 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 13, 12:52 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
