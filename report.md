@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 7 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | payload | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 13 |
 
@@ -4429,3 +4429,4 @@
 - **Dec 13, 09:02 PM** - Meridian Space UK Wins its First ESA Contract (payload)
 - **Dec 13, 09:37 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 13, 10:16 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 13, 10:51 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
