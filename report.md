@@ -5,7 +5,7 @@
 | nyt | 0 | 1 | 6 | 13 |
 | breaking_defense | 0 | 1 | 6 | 13 |
 | payload | 0 | 0 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4423,3 +4423,4 @@
 - **Dec 13, 05:32 PM** - NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook (nyt)
 - **Dec 13, 06:06 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
 - **Dec 13, 06:42 PM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
+- **Dec 13, 07:16 PM** - Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit (spacenews)
