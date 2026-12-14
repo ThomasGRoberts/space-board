@@ -5,7 +5,7 @@
 | nyt | 0 | 0 | 6 | 12 |
 | breaking_defense | 2 | 2 | 7 | 13 |
 | payload | 2 | 2 | 7 | 14 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4453,3 +4453,4 @@
 - **Dec 14, 07:47 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 14, 08:22 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
 - **Dec 14, 08:56 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
+- **Dec 14, 09:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
