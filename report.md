@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 6 | 14 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| payload | 0 | 0 | 6 | 12 |
+| payload | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4434,3 +4434,4 @@
 - **Dec 14, 12:02 AM** - Basalt Space: Why we’re here. (spacenews)
 - **Dec 14, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 14, 01:11 AM** - Building space power together (breaking_defense)
+- **Dec 14, 01:47 AM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
