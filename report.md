@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 6 | 13 |
-| breaking_defense | 2 | 2 | 7 | 13 |
+| breaking_defense | 2 | 2 | 7 | 14 |
 | payload | 2 | 2 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 
@@ -4455,3 +4455,4 @@
 - **Dec 14, 08:56 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
 - **Dec 14, 09:32 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 14, 10:11 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 14, 10:52 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
