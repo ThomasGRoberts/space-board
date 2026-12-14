@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 7 | 13 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | payload | 2 | 2 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 
@@ -4442,3 +4442,4 @@
 - **Dec 14, 01:22 PM** - ILRS Member Kazakhstan Joins the Artemis Accords (payload)
 - **Dec 14, 01:56 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 14, 02:32 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 14, 03:07 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
