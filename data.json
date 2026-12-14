@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-14T00:02:27.895791+00:00",
-    "trigger_count": 6,
-    "current_item_id": "dfd4822b19cb28da52abbc46f18b7155",
+    "trigger_count": 0,
+    "current_item_id": "bba7762ce005220be8c76f0864486e43",
     "data": [
         {
             "id": "70cf7b6e98a05eb8ae9aa438686fb969",
@@ -9943,6 +9943,18 @@
             "fetched_datetime": "2026-12-14T11:02:35.844442Z",
             "shown_at": [
                 "2026-12-14T11:02:36.451413Z"
+            ]
+        },
+        {
+            "id": "bba7762ce005220be8c76f0864486e43",
+            "source": "payload",
+            "text": "ILRS Member Kazakhstan Joins the Artemis Accords",
+            "source_link": "https://payloadspace.com/ilrs-member-kazakhstan-joins-the-artemis-accords/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T13:22:22.809271Z",
+            "shown_at": [
+                "2026-12-14T13:22:23.446443Z"
             ]
         }
     ]

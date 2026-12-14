@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 0 | 6 | 13 |
+| nyt | 0 | 0 | 6 | 12 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| payload | 1 | 1 | 7 | 13 |
+| payload | 2 | 2 | 8 | 14 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4439,3 +4439,4 @@
 - **Dec 14, 11:36 AM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 14, 12:12 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 14, 12:47 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
+- **Dec 14, 01:22 PM** - ILRS Member Kazakhstan Joins the Artemis Accords (payload)
