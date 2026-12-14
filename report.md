@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | payload | 2 | 2 | 7 | 14 |
 | spacenews | 0 | 0 | 7 | 13 |
@@ -4441,3 +4441,4 @@
 - **Dec 14, 12:47 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
 - **Dec 14, 01:22 PM** - ILRS Member Kazakhstan Joins the Artemis Accords (payload)
 - **Dec 14, 01:56 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 14, 02:32 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
