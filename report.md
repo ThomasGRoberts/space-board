@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 6 | 12 |
 | breaking_defense | 2 | 2 | 7 | 14 |
-| payload | 2 | 2 | 7 | 13 |
+| payload | 2 | 2 | 8 | 14 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4452,3 +4452,4 @@
 - **Dec 14, 07:12 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 14, 07:47 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 14, 08:22 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
+- **Dec 14, 08:56 PM** - Astrion Launches a Platform to Help Troops Make Quicker Decisions (payload)
