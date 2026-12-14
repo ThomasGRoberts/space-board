@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 7 | 13 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 1 | 1 | 7 | 13 |
 | payload | 2 | 2 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 
@@ -4450,3 +4450,4 @@
 - **Dec 14, 06:02 PM** - NATO DIANA Backs Dozens of Space Startups (payload)
 - **Dec 14, 06:36 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 14, 07:12 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 14, 07:47 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)

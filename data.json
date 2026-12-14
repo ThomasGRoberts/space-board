@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-14T00:02:27.895791+00:00",
-    "trigger_count": 6,
-    "current_item_id": "70cf7b6e98a05eb8ae9aa438686fb969",
+    "trigger_count": 0,
+    "current_item_id": "b8b1d8cdcecd326ece037318fa7b647b",
     "data": [
         {
             "id": "70cf7b6e98a05eb8ae9aa438686fb969",
@@ -9965,6 +9965,18 @@
             "fetched_datetime": "2026-12-14T13:22:22.809271Z",
             "shown_at": [
                 "2026-12-14T13:22:23.446443Z"
+            ]
+        },
+        {
+            "id": "b8b1d8cdcecd326ece037318fa7b647b",
+            "source": "breaking_defense",
+            "text": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+            "source_link": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T19:47:11.902553Z",
+            "shown_at": [
+                "2026-12-14T19:47:12.711942Z"
             ]
         }
     ]
