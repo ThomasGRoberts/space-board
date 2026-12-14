@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-14T00:02:27.895791+00:00",
-    "trigger_count": 6,
-    "current_item_id": "379077a1ebd700207d261d6cf5569365",
+    "trigger_count": 0,
+    "current_item_id": "b5d76932d970d26e5d70d3da9223d743",
     "data": [
         {
             "id": "70cf7b6e98a05eb8ae9aa438686fb969",
@@ -9928,6 +9928,18 @@
                 "2026-07-08T12:05:21.932946Z",
                 "2026-07-12T13:24:40.999411Z",
                 "2026-07-15T06:29:27.606496Z"
+            ]
+        },
+        {
+            "id": "b5d76932d970d26e5d70d3da9223d743",
+            "source": "payload",
+            "text": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
+            "source_link": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T11:02:35.844442Z",
+            "shown_at": [
+                "2026-12-14T11:02:36.451413Z"
             ]
         }
     ]

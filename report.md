@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 1 | 6 | 13 |
-| breaking_defense | 0 | 0 | 7 | 13 |
-| payload | 0 | 0 | 7 | 13 |
+| nyt | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 6 | 13 |
+| payload | 1 | 1 | 8 | 14 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4435,3 +4435,4 @@
 - **Dec 14, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 14, 01:11 AM** - Building space power together (breaking_defense)
 - **Dec 14, 01:47 AM** - Blue’s $10B+ Series A—And New Glenn’s Waitlist (payload)
+- **Dec 14, 11:02 AM** - NASA Eyes Northrop Kick Stage for Artemis Moon Landings (payload)
