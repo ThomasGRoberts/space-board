@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | payload | 2 | 2 | 7 | 14 |
 | spacenews | 0 | 0 | 7 | 13 |
@@ -4445,3 +4445,4 @@
 - **Dec 14, 03:07 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 14, 03:42 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
 - **Dec 14, 04:17 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
+- **Dec 14, 04:52 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
