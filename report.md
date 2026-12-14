@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 6 | 13 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| payload | 2 | 2 | 7 | 13 |
+| payload | 2 | 2 | 8 | 14 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4443,3 +4443,4 @@
 - **Dec 14, 01:56 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 14, 02:32 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 14, 03:07 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
+- **Dec 14, 03:42 PM** - US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test (payload)
