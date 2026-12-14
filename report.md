@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 1 | 7 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | payload | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 13 |
 
@@ -4433,3 +4433,4 @@
 - **Dec 13, 11:26 PM** - WarpWare Raises $3.5M+ Seed (payload)
 - **Dec 14, 12:02 AM** - Basalt Space: Why we’re here. (spacenews)
 - **Dec 14, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 14, 01:11 AM** - Building space power together (breaking_defense)
