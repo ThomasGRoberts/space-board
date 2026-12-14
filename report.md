@@ -5,7 +5,7 @@
 | nyt | 0 | 0 | 6 | 12 |
 | breaking_defense | 0 | 0 | 6 | 13 |
 | payload | 2 | 2 | 8 | 14 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4440,3 +4440,4 @@
 - **Dec 14, 12:12 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 14, 12:47 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
 - **Dec 14, 01:22 PM** - ILRS Member Kazakhstan Joins the Artemis Accords (payload)
+- **Dec 14, 01:56 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
