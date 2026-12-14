@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 6 | 13 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| payload | 2 | 2 | 7 | 13 |
+| payload | 2 | 2 | 8 | 14 |
 | spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4447,3 +4447,4 @@
 - **Dec 14, 04:17 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 14, 04:52 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 14, 05:27 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
+- **Dec 14, 06:02 PM** - NATO DIANA Backs Dozens of Space Startups (payload)
