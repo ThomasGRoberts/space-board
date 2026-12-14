@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | nyt | 0 | 0 | 6 | 13 |
-| breaking_defense | 1 | 1 | 7 | 13 |
+| breaking_defense | 2 | 2 | 8 | 14 |
 | payload | 2 | 2 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 
@@ -4451,3 +4451,4 @@
 - **Dec 14, 06:36 PM** - Craft Prospect builds the foundations of Smart, Secure, Space (spacenews)
 - **Dec 14, 07:12 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 14, 07:47 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 14, 08:22 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
