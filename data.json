@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
-    "trigger_count": 6,
-    "current_item_id": "349eb7025134b35332782bcc37fd7e64",
+    "trigger_count": 0,
+    "current_item_id": "320b6fac718716cf944258e182616790",
     "data": [
         {
             "id": "70a9cf112c93f686264ba7536380fdf6",
@@ -9929,6 +9929,18 @@
                 "2026-07-14T11:40:19.133693Z",
                 "2026-07-15T03:55:02.257418Z",
                 "2026-07-15T15:49:36.775456Z"
+            ]
+        },
+        {
+            "id": "320b6fac718716cf944258e182616790",
+            "source": "payload",
+            "text": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
+            "source_link": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T01:46:57.898590Z",
+            "shown_at": [
+                "2026-12-15T01:46:58.621900Z"
             ]
         }
     ]
