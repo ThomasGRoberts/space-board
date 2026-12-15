@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 2 | 6 | 13 |
-| payload | 3 | 5 | 8 | 15 |
+| breaking_defense | 2 | 2 | 7 | 13 |
+| payload | 3 | 5 | 7 | 15 |
 | nyt | 0 | 0 | 6 | 12 |
 | spacenews | 1 | 1 | 6 | 12 |
 
@@ -4449,3 +4449,4 @@
 - **Dec 15, 04:22 PM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
 - **Dec 15, 04:57 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 15, 05:32 PM** - 2026 Wrapped: Space Policy (payload)
+- **Dec 15, 06:07 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
