@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 3 | 6 | 13 |
 | payload | 4 | 6 | 7 | 14 |
-| nyt | 1 | 1 | 6 | 12 |
+| nyt | 1 | 1 | 7 | 13 |
 | spacenews | 1 | 1 | 7 | 13 |
 
 # Shown Order
@@ -4459,3 +4459,4 @@
 - **Dec 15, 10:11 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 15, 10:46 PM** - Building at the Extremes: Manufacturing for a New Era of Spaceflight (payload)
 - **Dec 15, 11:21 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 15, 11:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
