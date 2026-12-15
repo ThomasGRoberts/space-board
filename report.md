@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 2 | 7 | 13 |
 | payload | 3 | 5 | 7 | 14 |
-| nyt | 0 | 0 | 5 | 12 |
-| spacenews | 1 | 1 | 6 | 13 |
+| nyt | 0 | 0 | 6 | 13 |
+| spacenews | 1 | 1 | 6 | 12 |
 
 # Shown Order
 
@@ -4451,3 +4451,4 @@
 - **Dec 15, 05:32 PM** - 2026 Wrapped: Space Policy (payload)
 - **Dec 15, 06:07 PM** - From orbit to operations: Turning space intelligence into actionable insights (breaking_defense)
 - **Dec 15, 06:41 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 15, 07:17 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
