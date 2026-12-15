@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 3 | 7 | 14 |
-| payload | 3 | 5 | 7 | 14 |
+| payload | 4 | 6 | 8 | 15 |
 | nyt | 1 | 1 | 6 | 12 |
 | spacenews | 1 | 1 | 6 | 12 |
 
@@ -4457,3 +4457,4 @@
 - **Dec 15, 09:02 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 15, 09:37 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 15, 10:11 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 15, 10:46 PM** - Building at the Extremes: Manufacturing for a New Era of Spaceflight (payload)
