@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 2 | 7 | 14 |
-| payload | 2 | 4 | 7 | 14 |
+| breaking_defense | 2 | 2 | 7 | 13 |
+| payload | 2 | 4 | 6 | 14 |
 | nyt | 0 | 0 | 6 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
@@ -4445,3 +4445,4 @@
 - **Dec 15, 02:02 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 15, 02:37 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 15, 03:12 PM** - Space Force working to speed shift to maneuverable sats: CSO Schiess (breaking_defense)
+- **Dec 15, 03:47 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)

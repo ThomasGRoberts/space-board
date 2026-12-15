@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
-    "trigger_count": 6,
-    "current_item_id": "2df6b1c8b25cc236fa724cc23095fe78",
+    "trigger_count": 0,
+    "current_item_id": "5ff1c7a36cf54114107aaaeffc771fba",
     "data": [
         {
             "id": "70a9cf112c93f686264ba7536380fdf6",
@@ -9960,6 +9960,18 @@
             "fetched_datetime": "2026-12-15T13:26:40.797196Z",
             "shown_at": [
                 "2026-12-15T13:26:41.593035Z"
+            ]
+        },
+        {
+            "id": "5ff1c7a36cf54114107aaaeffc771fba",
+            "source": "spacenews",
+            "text": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
+            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T15:47:15.296904Z",
+            "shown_at": [
+                "2026-12-15T15:47:15.844337Z"
             ]
         }
     ]
