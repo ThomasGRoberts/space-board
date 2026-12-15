@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 2 | 7 | 13 |
 | payload | 2 | 4 | 7 | 14 |
-| nyt | 0 | 0 | 6 | 12 |
-| spacenews | 0 | 0 | 6 | 13 |
+| nyt | 0 | 0 | 6 | 13 |
+| spacenews | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
@@ -4443,3 +4443,4 @@
 - **Dec 15, 12:52 PM** - Golden Dome Caucus Will Lose ⅓ of Members Next Month (payload)
 - **Dec 15, 01:26 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 15, 02:02 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 15, 02:37 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
