@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 2 | 7 | 13 |
 | payload | 2 | 3 | 6 | 14 |
-| nyt | 0 | 0 | 6 | 12 |
-| spacenews | 0 | 0 | 7 | 13 |
+| nyt | 0 | 0 | 7 | 13 |
+| spacenews | 0 | 0 | 6 | 13 |
 
 # Shown Order
 
@@ -4438,3 +4438,4 @@
 - **Dec 15, 01:11 AM** - Building space power together (breaking_defense)
 - **Dec 15, 01:46 AM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
 - **Dec 15, 11:02 AM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
+- **Dec 15, 11:36 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
