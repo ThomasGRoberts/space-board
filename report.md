@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 2 | 7 | 13 |
 | payload | 2 | 2 | 7 | 13 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4434,3 +4434,4 @@
 - **Dec 14, 10:52 PM** - NATO’s DIANA to begin first on-orbit space technology demos in 2027 (breaking_defense)
 - **Dec 14, 11:26 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 15, 12:02 AM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 15, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
