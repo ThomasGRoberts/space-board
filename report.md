@@ -5,7 +5,7 @@
 | breaking_defense | 1 | 3 | 6 | 13 |
 | payload | 4 | 6 | 8 | 15 |
 | nyt | 1 | 1 | 6 | 12 |
-| spacenews | 1 | 1 | 6 | 12 |
+| spacenews | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
@@ -4458,3 +4458,4 @@
 - **Dec 15, 09:37 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 15, 10:11 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 15, 10:46 PM** - Building at the Extremes: Manufacturing for a New Era of Spaceflight (payload)
+- **Dec 15, 11:21 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
