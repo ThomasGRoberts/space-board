@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 2 | 7 | 13 |
+| breaking_defense | 2 | 2 | 7 | 14 |
 | payload | 2 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
@@ -4435,3 +4435,4 @@
 - **Dec 14, 11:26 PM** - European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows (payload)
 - **Dec 15, 12:02 AM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 15, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 15, 01:11 AM** - Building space power together (breaking_defense)
