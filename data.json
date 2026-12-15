@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
-    "trigger_count": 6,
-    "current_item_id": "ecaf586a87ca01bd919a9a897571d52c",
+    "trigger_count": 0,
+    "current_item_id": "d5474fb481b10e4817dc5fb8cd120ca8",
     "data": [
         {
             "id": "70a9cf112c93f686264ba7536380fdf6",
@@ -10003,6 +10003,18 @@
             "fetched_datetime": "2026-12-15T19:52:02.895506Z",
             "shown_at": [
                 "2026-12-15T19:52:03.937626Z"
+            ]
+        },
+        {
+            "id": "d5474fb481b10e4817dc5fb8cd120ca8",
+            "source": "nyt",
+            "text": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+            "source_link": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T21:37:03.750587Z",
+            "shown_at": [
+                "2026-12-15T21:37:04.259028Z"
             ]
         }
     ]

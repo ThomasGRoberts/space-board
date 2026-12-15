@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 3 | 6 | 13 |
 | payload | 3 | 5 | 7 | 14 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 1 | 1 | 7 | 13 |
 | spacenews | 1 | 1 | 6 | 13 |
 
 # Shown Order
@@ -4455,3 +4455,4 @@
 - **Dec 15, 07:52 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 15, 08:27 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
 - **Dec 15, 09:02 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 15, 09:37 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
