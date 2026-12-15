@@ -1,9 +1,57 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-14T00:02:27.895791+00:00",
-    "trigger_count": 6,
-    "current_item_id": "c87551a52e8e2e392ab710cdb0644a5f",
+    "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
+    "trigger_count": 0,
+    "current_item_id": "ecaf586a87ca01bd919a9a897571d52c",
     "data": [
+        {
+            "id": "70a9cf112c93f686264ba7536380fdf6",
+            "source": "breaking_defense",
+            "text": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
+            "source_link": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T20:22:12.548516Z",
+            "shown_at": [
+                "2026-12-14T20:22:13.198881Z"
+            ]
+        },
+        {
+            "id": "b8b1d8cdcecd326ece037318fa7b647b",
+            "source": "breaking_defense",
+            "text": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+            "source_link": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T19:47:11.902553Z",
+            "shown_at": [
+                "2026-12-14T19:47:12.711942Z"
+            ]
+        },
+        {
+            "id": "bba7762ce005220be8c76f0864486e43",
+            "source": "payload",
+            "text": "ILRS Member Kazakhstan Joins the Artemis Accords",
+            "source_link": "https://payloadspace.com/ilrs-member-kazakhstan-joins-the-artemis-accords/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T13:22:22.809271Z",
+            "shown_at": [
+                "2026-12-14T13:22:23.446443Z"
+            ]
+        },
+        {
+            "id": "b5d76932d970d26e5d70d3da9223d743",
+            "source": "payload",
+            "text": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
+            "source_link": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-14T11:02:35.844442Z",
+            "shown_at": [
+                "2026-12-14T11:02:36.451413Z"
+            ]
+        },
         {
             "id": "70cf7b6e98a05eb8ae9aa438686fb969",
             "source": "nyt",
@@ -264,7 +312,8 @@
                 "2026-12-09T14:32:34.718842Z",
                 "2026-12-11T17:32:20.577326Z",
                 "2026-12-13T21:37:20.344491Z",
-                "2026-12-14T21:32:22.052336Z"
+                "2026-12-14T21:32:22.052336Z",
+                "2026-12-15T00:02:45.503551Z"
             ]
         },
         {
@@ -9878,122 +9927,6 @@
                 "2026-07-14T11:40:19.133693Z",
                 "2026-07-15T03:55:02.257418Z",
                 "2026-07-15T15:49:36.775456Z"
-            ]
-        },
-        {
-            "id": "ad4bd42e71dab84f1146b33c72da53de",
-            "source": "breaking_defense",
-            "text": "Help GPS resiliency against Russia with this one simple change",
-            "source_link": "https://breakingdefense.com/2026/07/help-gps-resiliency-against-russia-with-this-one-simple-change/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T16:49:23.313128Z",
-            "shown_at": [
-                "2026-07-08T16:49:23.983192Z",
-                "2026-07-10T06:09:20.566153Z",
-                "2026-07-10T10:29:32.607573Z",
-                "2026-07-10T21:05:14.854150Z",
-                "2026-07-10T22:54:57.111998Z",
-                "2026-07-11T15:59:19.989478Z",
-                "2026-07-11T23:14:59.926152Z",
-                "2026-07-12T04:35:01.041726Z",
-                "2026-07-12T08:29:21.953255Z",
-                "2026-07-12T12:09:10.696641Z",
-                "2026-07-12T15:44:52.329058Z",
-                "2026-07-12T23:19:35.415078Z",
-                "2026-07-13T09:35:49.544259Z",
-                "2026-07-14T04:05:17.160367Z",
-                "2026-07-14T07:45:06.726436Z",
-                "2026-07-14T18:16:01.510818Z",
-                "2026-07-15T00:19:32.408159Z",
-                "2026-07-15T05:44:59.653394Z"
-            ]
-        },
-        {
-            "id": "e39c0e1cc5e4c02c76c701d917d8dbe6",
-            "source": "spacenews",
-            "text": "The satellite industry’s most expensive problem isn’t in orbit",
-            "source_link": "https://spacenews.com/the-satellite-industrys-most-expensive-problem-isnt-in-orbit/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T13:29:38.431554Z",
-            "shown_at": [
-                "2026-07-08T14:15:13.869179Z"
-            ]
-        },
-        {
-            "id": "fc6680f647b8b009e3bb23ac941e3bba",
-            "source": "spacenews",
-            "text": "Fi expands Starlink direct-to-device capability into dog-tracking",
-            "source_link": "https://spacenews.com/fi-expands-starlink-direct-to-device-capability-into-dog-tracking/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T13:29:38.431482Z",
-            "shown_at": [
-                "2026-07-08T13:29:39.486910Z",
-                "2026-07-13T00:29:32.435948Z"
-            ]
-        },
-        {
-            "id": "eaac748b6d884184ea35ed827572faf1",
-            "source": "spacenews",
-            "text": "Venus Aerospace raises $91 million to scale rocket engine technology",
-            "source_link": "https://spacenews.com/venus-aerospace-raises-91-million-to-scale-rocket-engine-technology/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T12:05:19.381051Z",
-            "shown_at": [
-                "2026-07-08T12:05:21.932946Z",
-                "2026-07-12T13:24:40.999411Z",
-                "2026-07-15T06:29:27.606496Z"
-            ]
-        },
-        {
-            "id": "b5d76932d970d26e5d70d3da9223d743",
-            "source": "payload",
-            "text": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
-            "source_link": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-14T11:02:35.844442Z",
-            "shown_at": [
-                "2026-12-14T11:02:36.451413Z"
-            ]
-        },
-        {
-            "id": "bba7762ce005220be8c76f0864486e43",
-            "source": "payload",
-            "text": "ILRS Member Kazakhstan Joins the Artemis Accords",
-            "source_link": "https://payloadspace.com/ilrs-member-kazakhstan-joins-the-artemis-accords/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-14T13:22:22.809271Z",
-            "shown_at": [
-                "2026-12-14T13:22:23.446443Z"
-            ]
-        },
-        {
-            "id": "b8b1d8cdcecd326ece037318fa7b647b",
-            "source": "breaking_defense",
-            "text": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
-            "source_link": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-14T19:47:11.902553Z",
-            "shown_at": [
-                "2026-12-14T19:47:12.711942Z"
-            ]
-        },
-        {
-            "id": "70a9cf112c93f686264ba7536380fdf6",
-            "source": "breaking_defense",
-            "text": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
-            "source_link": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-14T20:22:12.548516Z",
-            "shown_at": [
-                "2026-12-14T20:22:13.198881Z"
             ]
         }
     ]
