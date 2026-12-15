@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 3 | 7 | 14 |
-| payload | 3 | 5 | 7 | 14 |
+| breaking_defense | 1 | 3 | 6 | 13 |
+| payload | 3 | 5 | 8 | 15 |
 | nyt | 0 | 0 | 6 | 12 |
 | spacenews | 1 | 1 | 6 | 12 |
 
@@ -4453,3 +4453,4 @@
 - **Dec 15, 06:41 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 15, 07:17 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 15, 07:52 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 15, 08:27 PM** - True Anomaly Unveils Flight Autonomy Software (payload)
