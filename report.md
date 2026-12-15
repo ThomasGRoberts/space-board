@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 2 | 7 | 14 |
-| payload | 3 | 3 | 7 | 14 |
+| breaking_defense | 2 | 2 | 7 | 13 |
+| payload | 2 | 3 | 6 | 14 |
 | nyt | 0 | 0 | 6 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4437,3 +4437,4 @@
 - **Dec 15, 12:36 AM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 15, 01:11 AM** - Building space power together (breaking_defense)
 - **Dec 15, 01:46 AM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
+- **Dec 15, 11:02 AM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
