@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 2 | 7 | 14 |
-| payload | 2 | 3 | 7 | 14 |
+| payload | 2 | 4 | 7 | 15 |
 | nyt | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
 
@@ -4441,3 +4441,4 @@
 - **Dec 15, 11:36 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 15, 12:17 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 15, 12:52 PM** - Golden Dome Caucus Will Lose ⅓ of Members Next Month (payload)
+- **Dec 15, 01:26 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)

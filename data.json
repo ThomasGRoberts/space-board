@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
-    "trigger_count": 6,
-    "current_item_id": "af93a87af02692f0427b3960f389d274",
+    "trigger_count": 0,
+    "current_item_id": "2ae2efb83e9a4c1b32910ddd7ab2cb84",
     "data": [
         {
             "id": "70a9cf112c93f686264ba7536380fdf6",
@@ -9945,6 +9945,18 @@
             "fetched_datetime": "2026-12-15T01:46:57.898590Z",
             "shown_at": [
                 "2026-12-15T01:46:58.621900Z"
+            ]
+        },
+        {
+            "id": "2ae2efb83e9a4c1b32910ddd7ab2cb84",
+            "source": "payload",
+            "text": "SSC Taps Katalyst to Build Prototype On-Orbit Fueling System",
+            "source_link": "https://payloadspace.com/ssc-taps-katalyst-to-build-prototype-on-orbit-fueling-system/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T13:26:40.797196Z",
+            "shown_at": [
+                "2026-12-15T13:26:41.593035Z"
             ]
         }
     ]
