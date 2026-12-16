@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 6 | 7 | 14 |
-| nyt | 1 | 1 | 7 | 13 |
-| breaking_defense | 1 | 3 | 6 | 13 |
+| nyt | 1 | 1 | 6 | 12 |
+| breaking_defense | 1 | 3 | 7 | 14 |
 | spacenews | 1 | 1 | 6 | 12 |
 
 # Shown Order
@@ -4417,3 +4417,4 @@
 - **Dec 16, 12:46 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 16, 01:22 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
 - **Dec 16, 01:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
+- **Dec 16, 02:37 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
