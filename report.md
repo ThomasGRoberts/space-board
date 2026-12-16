@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 6 | 7 | 14 |
-| nyt | 1 | 1 | 5 | 11 |
-| breaking_defense | 1 | 3 | 6 | 13 |
+| nyt | 1 | 1 | 6 | 12 |
+| breaking_defense | 0 | 2 | 5 | 12 |
 | spacenews | 3 | 4 | 8 | 14 |
 
 # Shown Order
@@ -4426,3 +4426,4 @@
 - **Dec 16, 06:06 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 16, 06:41 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
 - **Dec 16, 07:17 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
+- **Dec 16, 07:52 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
