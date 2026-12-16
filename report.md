@@ -5,7 +5,7 @@
 | payload | 4 | 6 | 8 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 14 |
-| spacenews | 1 | 1 | 6 | 12 |
+| spacenews | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
@@ -4414,3 +4414,4 @@
 - **Dec 16, 11:02 AM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 16, 11:37 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 16, 12:12 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 16, 12:46 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
