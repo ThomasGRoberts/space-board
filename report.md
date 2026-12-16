@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 3 | 6 | 6 | 13 |
+| payload | 3 | 6 | 7 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 13 |
 | spacenews | 2 | 3 | 8 | 13 |
@@ -4424,3 +4424,4 @@
 - **Dec 16, 04:58 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 16, 05:32 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 16, 06:06 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 16, 06:41 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
