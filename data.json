@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-16T00:02:39.476847+00:00",
-    "trigger_count": 6,
-    "current_item_id": "c51c924b2199e6fb4d0f55b020d60708",
+    "trigger_count": 0,
+    "current_item_id": "e1ae862d5a464a39d0b8dfb1d1a9d8df",
     "data": [
         {
             "id": "7605a321005cdda02697bdb329c9eec9",
@@ -9934,6 +9934,27 @@
             "shown_at": [
                 "2026-12-16T13:22:06.195917Z"
             ]
+        },
+        {
+            "id": "e1ae862d5a464a39d0b8dfb1d1a9d8df",
+            "source": "spacenews",
+            "text": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+            "source_link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T15:12:27.834875Z",
+            "shown_at": [
+                "2026-12-16T15:12:28.575349Z"
+            ]
+        },
+        {
+            "id": "1fbc01ccdbe8c61ca2a17537ac0fff57",
+            "source": "spacenews",
+            "text": "The Space Industry’s Next Giant Leap Starts at Purdue",
+            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T15:12:27.834927Z"
         }
     ]
 }

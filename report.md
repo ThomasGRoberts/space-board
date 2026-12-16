@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 6 | 7 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
-| breaking_defense | 1 | 3 | 7 | 14 |
-| spacenews | 1 | 1 | 6 | 12 |
+| breaking_defense | 1 | 3 | 6 | 13 |
+| spacenews | 3 | 3 | 7 | 13 |
 
 # Shown Order
 
@@ -4418,3 +4418,4 @@
 - **Dec 16, 01:22 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
 - **Dec 16, 01:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 16, 02:37 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
+- **Dec 16, 03:12 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
