@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 6 | 7 | 14 |
+| payload | 4 | 6 | 8 | 15 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 7 | 14 |
 | spacenews | 1 | 1 | 6 | 12 |
@@ -4409,3 +4409,4 @@
 - **Dec 15, 11:21 PM** - Space Force targets budget and procurement rules in next phase of reforms (spacenews)
 - **Dec 15, 11:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 16, 12:32 AM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
+- **Dec 16, 01:07 AM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
