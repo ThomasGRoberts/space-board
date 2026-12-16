@@ -1,9 +1,94 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-15T00:02:41.242058+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-16T00:02:39.476847+00:00",
+    "trigger_count": 1,
     "current_item_id": "d2d0d006d3e2b6d4f35f37924fcfa318",
     "data": [
+        {
+            "id": "7605a321005cdda02697bdb329c9eec9",
+            "source": "payload",
+            "text": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
+            "source_link": "https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T22:46:52.190413Z",
+            "shown_at": [
+                "2026-12-15T22:46:52.985011Z"
+            ]
+        },
+        {
+            "id": "d5474fb481b10e4817dc5fb8cd120ca8",
+            "source": "nyt",
+            "text": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+            "source_link": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T21:37:03.750587Z",
+            "shown_at": [
+                "2026-12-15T21:37:04.259028Z"
+            ]
+        },
+        {
+            "id": "4a9848f07d2ec4ca71ea1bb7b172a195",
+            "source": "breaking_defense",
+            "text": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
+            "source_link": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T19:52:02.895506Z",
+            "shown_at": [
+                "2026-12-15T19:52:03.937626Z"
+            ]
+        },
+        {
+            "id": "89e11badb9b939d48cb6ef0218eae766",
+            "source": "payload",
+            "text": "2026 Wrapped: Space Policy",
+            "source_link": "https://payloadspace.com/2026-wrapped-space-policy/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T17:32:37.704808Z",
+            "shown_at": [
+                "2026-12-15T17:32:38.665198Z"
+            ]
+        },
+        {
+            "id": "5ff1c7a36cf54114107aaaeffc771fba",
+            "source": "spacenews",
+            "text": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
+            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T15:47:15.296904Z",
+            "shown_at": [
+                "2026-12-15T15:47:15.844337Z",
+                "2026-12-15T18:41:57.392900Z"
+            ]
+        },
+        {
+            "id": "2ae2efb83e9a4c1b32910ddd7ab2cb84",
+            "source": "payload",
+            "text": "SSC Taps Katalyst to Build Prototype On-Orbit Fueling System",
+            "source_link": "https://payloadspace.com/ssc-taps-katalyst-to-build-prototype-on-orbit-fueling-system/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T13:26:40.797196Z",
+            "shown_at": [
+                "2026-12-15T13:26:41.593035Z"
+            ]
+        },
+        {
+            "id": "320b6fac718716cf944258e182616790",
+            "source": "payload",
+            "text": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
+            "source_link": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-15T01:46:57.898590Z",
+            "shown_at": [
+                "2026-12-15T01:46:58.621900Z"
+            ]
+        },
         {
             "id": "70a9cf112c93f686264ba7536380fdf6",
             "source": "breaking_defense",
@@ -9816,220 +9901,6 @@
             "fetched_datetime": "2026-07-09T12:04:35.552454Z",
             "shown_at": [
                 "2026-07-09T15:55:31.398921Z"
-            ]
-        },
-        {
-            "id": "37bdeccd4c655716f18d33cbc1447aa7",
-            "source": "spacenews",
-            "text": "Blue Origin seeks to raise $10 billion in outside capital",
-            "source_link": "https://spacenews.com/blue-origin-seeks-to-raise-10-billion-in-outside-capital/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T12:04:35.552408Z",
-            "shown_at": [
-                "2026-07-09T13:32:52.984434Z",
-                "2026-07-12T00:29:31.005410Z",
-                "2026-07-14T16:59:35.272734Z"
-            ]
-        },
-        {
-            "id": "ae742961ce21367cf383e39ec54934ab",
-            "source": "spacenews",
-            "text": "Golden Dome and the search for new space markets",
-            "source_link": "https://spacenews.com/golden-dome-and-the-search-for-new-space-markets/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T12:04:35.552338Z",
-            "shown_at": [
-                "2026-07-09T12:04:36.963723Z",
-                "2026-07-12T20:45:16.825684Z",
-                "2026-07-16T10:45:20.197261Z"
-            ]
-        },
-        {
-            "id": "b5bc81955dba9bc8e34f9648ed244ad0",
-            "source": "spacenews",
-            "text": "New Singapore space agency seeks to build up the country’s space industry",
-            "source_link": "https://spacenews.com/new-singapore-space-agency-seeks-to-build-up-the-countrys-space-industry/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T04:06:03.044806Z",
-            "shown_at": [
-                "2026-07-09T04:06:04.465068Z",
-                "2026-07-11T08:49:40.923474Z",
-                "2026-07-11T20:49:35.261367Z",
-                "2026-07-15T08:25:15.958282Z"
-            ]
-        },
-        {
-            "id": "0ee99ea6d900f513dfb82f950aeaa9b6",
-            "source": "spacenews",
-            "text": "ispace to send larger payloads to the moon on SpaceX’s Starship",
-            "source_link": "https://spacenews.com/ispace-to-send-larger-payloads-to-the-moon-on-spacexs-starship/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T21:29:25.972275Z",
-            "shown_at": [
-                "2026-07-08T21:29:28.892075Z",
-                "2026-07-11T15:24:45.247596Z",
-                "2026-07-13T11:06:49.320802Z",
-                "2026-07-14T21:19:21.228327Z",
-                "2026-07-15T16:25:12.204940Z"
-            ]
-        },
-        {
-            "id": "4f5b6194d1ed96128c534af5c8addc7e",
-            "source": "breaking_defense",
-            "text": "Space Force adds two startups to small, medium launch pool",
-            "source_link": "https://breakingdefense.com/2026/07/space-force-adds-two-startups-to-small-medium-launch-pool/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T19:35:00.394600Z",
-            "shown_at": [
-                "2026-07-08T19:35:01.726698Z",
-                "2026-07-09T22:09:22.253317Z",
-                "2026-07-10T00:44:47.427780Z",
-                "2026-07-11T02:39:37.377633Z",
-                "2026-07-11T11:49:38.673000Z",
-                "2026-07-11T17:45:26.894789Z",
-                "2026-07-11T19:35:04.452730Z",
-                "2026-07-11T21:24:56.130421Z",
-                "2026-07-12T13:59:24.399220Z",
-                "2026-07-12T17:29:24.862005Z",
-                "2026-07-12T19:29:15.786647Z",
-                "2026-07-12T21:19:48.201448Z",
-                "2026-07-13T02:59:21.089726Z",
-                "2026-07-13T04:55:01.359460Z",
-                "2026-07-14T20:45:06.654473Z",
-                "2026-07-15T02:05:42.363801Z"
-            ]
-        },
-        {
-            "id": "85b12f103c89998ea08059578d01e125",
-            "source": "spacenews",
-            "text": "Is this the year for a NASA authorization bill?",
-            "source_link": "https://spacenews.com/is-this-the-year-for-a-nasa-authorization-bill/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T18:19:43.088346Z",
-            "shown_at": [
-                "2026-07-08T18:19:45.269908Z",
-                "2026-07-14T23:09:29.318485Z",
-                "2026-07-15T04:29:30.088850Z"
-            ]
-        },
-        {
-            "id": "c41bb9f446b35e3c45e51d377393565d",
-            "source": "breaking_defense",
-            "text": "Eight NATO allies to create new satellite mega-constellation",
-            "source_link": "https://breakingdefense.com/2026/07/eight-nato-allies-to-create-new-satellite-mega-constellation/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-08T17:36:01.244322Z",
-            "shown_at": [
-                "2026-07-08T17:36:03.624881Z",
-                "2026-07-08T22:05:21.217228Z",
-                "2026-07-08T23:49:36.254852Z",
-                "2026-07-09T01:45:07.053385Z",
-                "2026-07-09T10:25:24.445083Z",
-                "2026-07-10T04:19:39.792857Z",
-                "2026-07-10T08:29:23.361562Z",
-                "2026-07-10T16:55:01.175498Z",
-                "2026-07-10T19:19:44.744908Z",
-                "2026-07-12T01:05:10.976553Z",
-                "2026-07-12T06:25:03.368664Z",
-                "2026-07-12T10:24:59.638278Z",
-                "2026-07-13T11:49:38.808166Z",
-                "2026-07-13T20:28:37.240512Z",
-                "2026-07-14T00:59:11.061698Z",
-                "2026-07-14T11:40:19.133693Z",
-                "2026-07-15T03:55:02.257418Z",
-                "2026-07-15T15:49:36.775456Z"
-            ]
-        },
-        {
-            "id": "320b6fac718716cf944258e182616790",
-            "source": "payload",
-            "text": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
-            "source_link": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T01:46:57.898590Z",
-            "shown_at": [
-                "2026-12-15T01:46:58.621900Z"
-            ]
-        },
-        {
-            "id": "2ae2efb83e9a4c1b32910ddd7ab2cb84",
-            "source": "payload",
-            "text": "SSC Taps Katalyst to Build Prototype On-Orbit Fueling System",
-            "source_link": "https://payloadspace.com/ssc-taps-katalyst-to-build-prototype-on-orbit-fueling-system/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T13:26:40.797196Z",
-            "shown_at": [
-                "2026-12-15T13:26:41.593035Z"
-            ]
-        },
-        {
-            "id": "5ff1c7a36cf54114107aaaeffc771fba",
-            "source": "spacenews",
-            "text": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T15:47:15.296904Z",
-            "shown_at": [
-                "2026-12-15T15:47:15.844337Z",
-                "2026-12-15T18:41:57.392900Z"
-            ]
-        },
-        {
-            "id": "89e11badb9b939d48cb6ef0218eae766",
-            "source": "payload",
-            "text": "2026 Wrapped: Space Policy",
-            "source_link": "https://payloadspace.com/2026-wrapped-space-policy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T17:32:37.704808Z",
-            "shown_at": [
-                "2026-12-15T17:32:38.665198Z"
-            ]
-        },
-        {
-            "id": "4a9848f07d2ec4ca71ea1bb7b172a195",
-            "source": "breaking_defense",
-            "text": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
-            "source_link": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T19:52:02.895506Z",
-            "shown_at": [
-                "2026-12-15T19:52:03.937626Z"
-            ]
-        },
-        {
-            "id": "d5474fb481b10e4817dc5fb8cd120ca8",
-            "source": "nyt",
-            "text": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
-            "source_link": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T21:37:03.750587Z",
-            "shown_at": [
-                "2026-12-15T21:37:04.259028Z"
-            ]
-        },
-        {
-            "id": "7605a321005cdda02697bdb329c9eec9",
-            "source": "payload",
-            "text": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
-            "source_link": "https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-15T22:46:52.190413Z",
-            "shown_at": [
-                "2026-12-15T22:46:52.985011Z"
             ]
         }
     ]
