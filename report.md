@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 6 | 7 | 14 |
-| nyt | 0 | 1 | 5 | 12 |
-| breaking_defense | 0 | 1 | 6 | 12 |
+| nyt | 0 | 1 | 6 | 12 |
+| breaking_defense | 0 | 1 | 5 | 12 |
 | spacenews | 3 | 4 | 8 | 14 |
 
 # Shown Order
@@ -4430,3 +4430,4 @@
 - **Dec 16, 08:26 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 16, 09:02 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
 - **Dec 16, 09:36 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 16, 10:11 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
