@@ -5,7 +5,7 @@
 | payload | 2 | 6 | 7 | 14 |
 | nyt | 0 | 1 | 6 | 12 |
 | breaking_defense | 0 | 1 | 6 | 12 |
-| spacenews | 3 | 4 | 7 | 14 |
+| spacenews | 3 | 4 | 8 | 15 |
 
 # Shown Order
 
@@ -4433,3 +4433,4 @@
 - **Dec 16, 10:11 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 16, 10:49 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 16, 11:22 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
+- **Dec 16, 11:56 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
