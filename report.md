@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 6 | 8 | 14 |
-| nyt | 1 | 1 | 6 | 13 |
-| breaking_defense | 1 | 3 | 6 | 13 |
+| nyt | 1 | 1 | 6 | 12 |
+| breaking_defense | 1 | 3 | 7 | 14 |
 | spacenews | 1 | 1 | 6 | 12 |
 
 # Shown Order
@@ -4413,3 +4413,4 @@
 - **Dec 16, 01:41 AM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
 - **Dec 16, 11:02 AM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 16, 11:37 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 16, 12:12 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
