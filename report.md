@@ -5,7 +5,7 @@
 | payload | 4 | 6 | 8 | 15 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 13 |
-| spacenews | 1 | 1 | 6 | 12 |
+| spacenews | 1 | 1 | 7 | 13 |
 
 # Shown Order
 
@@ -4410,3 +4410,4 @@
 - **Dec 15, 11:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 16, 12:32 AM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
 - **Dec 16, 01:07 AM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
+- **Dec 16, 01:41 AM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
