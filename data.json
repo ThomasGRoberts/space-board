@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-16T00:02:39.476847+00:00",
-    "trigger_count": 6,
-    "current_item_id": "ecaf586a87ca01bd919a9a897571d52c",
+    "trigger_count": 0,
+    "current_item_id": "2f127a76ab8644fa81b04be782377dd5",
     "data": [
         {
             "id": "7605a321005cdda02697bdb329c9eec9",
@@ -9919,6 +9919,18 @@
             "fetched_datetime": "2026-12-16T11:02:37.456059Z",
             "shown_at": [
                 "2026-12-16T11:02:38.282179Z"
+            ]
+        },
+        {
+            "id": "2f127a76ab8644fa81b04be782377dd5",
+            "source": "payload",
+            "text": "Skynopy and Airbus Partner to Expand Ground Network",
+            "source_link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T13:22:05.619192Z",
+            "shown_at": [
+                "2026-12-16T13:22:06.195917Z"
             ]
         }
     ]

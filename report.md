@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 6 | 7 | 14 |
+| payload | 5 | 7 | 8 | 15 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 13 |
 | spacenews | 1 | 1 | 7 | 13 |
@@ -4415,3 +4415,4 @@
 - **Dec 16, 11:37 AM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 16, 12:12 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 16, 12:46 PM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 16, 01:22 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
