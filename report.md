@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 6 | 7 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
-| breaking_defense | 0 | 2 | 5 | 12 |
+| breaking_defense | 0 | 1 | 6 | 12 |
 | spacenews | 3 | 4 | 8 | 14 |
 
 # Shown Order
@@ -4427,3 +4427,4 @@
 - **Dec 16, 06:41 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
 - **Dec 16, 07:17 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 16, 07:52 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 16, 08:26 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
