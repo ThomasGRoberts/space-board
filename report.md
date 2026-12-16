@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 3 | 6 | 7 | 14 |
+| payload | 4 | 6 | 8 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 13 |
 | spacenews | 1 | 1 | 7 | 13 |
@@ -4411,3 +4411,4 @@
 - **Dec 16, 12:32 AM** - Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil (breaking_defense)
 - **Dec 16, 01:07 AM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 16, 01:41 AM** - AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale (spacenews)
+- **Dec 16, 11:02 AM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
