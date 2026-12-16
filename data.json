@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-16T00:02:39.476847+00:00",
-    "trigger_count": 6,
-    "current_item_id": "2f127a76ab8644fa81b04be782377dd5",
+    "trigger_count": 0,
+    "current_item_id": "cbb9384fb865abd157510a619c49597b",
     "data": [
         {
             "id": "7605a321005cdda02697bdb329c9eec9",
@@ -9962,6 +9962,18 @@
             "shown_at": [
                 "2026-12-16T15:46:52.990715Z",
                 "2026-12-16T18:06:53.805485Z"
+            ]
+        },
+        {
+            "id": "cbb9384fb865abd157510a619c49597b",
+            "source": "spacenews",
+            "text": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+            "source_link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T19:17:01.945602Z",
+            "shown_at": [
+                "2026-12-16T19:17:02.844468Z"
             ]
         }
     ]

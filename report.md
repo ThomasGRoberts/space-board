@@ -5,7 +5,7 @@
 | payload | 3 | 6 | 7 | 14 |
 | nyt | 1 | 1 | 6 | 11 |
 | breaking_defense | 1 | 3 | 6 | 13 |
-| spacenews | 2 | 3 | 7 | 13 |
+| spacenews | 3 | 4 | 8 | 14 |
 
 # Shown Order
 
@@ -4425,3 +4425,4 @@
 - **Dec 16, 05:32 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 16, 06:06 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 16, 06:41 PM** - Skynopy and Airbus Partner to Expand Ground Network (payload)
+- **Dec 16, 07:17 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
