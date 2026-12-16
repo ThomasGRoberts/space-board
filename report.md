@@ -5,7 +5,7 @@
 | payload | 3 | 6 | 7 | 14 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 0 | 1 | 6 | 12 |
-| spacenews | 3 | 4 | 7 | 13 |
+| spacenews | 3 | 4 | 8 | 14 |
 
 # Shown Order
 
@@ -4429,3 +4429,4 @@
 - **Dec 16, 07:52 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 16, 08:26 PM** - Space Force developing new plan to expand US launch capacity (breaking_defense)
 - **Dec 16, 09:02 PM** - Space Force Lays Out War Plans as Budget Fight Drags On (payload)
+- **Dec 16, 09:36 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
