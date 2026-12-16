@@ -4421,3 +4421,4 @@
 - **Dec 16, 03:12 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 16, 03:46 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 16, 04:22 PM** - NASA Picks Rocket Lab, Impulse Space for Space Weather Mission (payload)
+- **Dec 16, 04:58 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
