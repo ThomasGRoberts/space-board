@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 4 | 6 | 7 | 14 |
+| payload | 4 | 6 | 7 | 13 |
 | nyt | 1 | 1 | 6 | 12 |
 | breaking_defense | 1 | 3 | 6 | 13 |
-| spacenews | 3 | 3 | 7 | 13 |
+| spacenews | 3 | 3 | 8 | 14 |
 
 # Shown Order
 
@@ -4419,3 +4419,4 @@
 - **Dec 16, 01:56 PM** - More Than 6,000 Newfound Objects Are Cruising Through the Solar System (nyt)
 - **Dec 16, 02:37 PM** - SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan (breaking_defense)
 - **Dec 16, 03:12 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
+- **Dec 16, 03:46 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
