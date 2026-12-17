@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "5ff1c7a36cf54114107aaaeffc771fba",
+    "trigger_count": 0,
+    "current_item_id": "cb5946bfce66348ffa7a4b0a3d03d03e",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9903,6 +9903,18 @@
             "shown_at": [
                 "2026-07-09T18:24:59.527249Z",
                 "2026-07-11T17:09:29.949530Z"
+            ]
+        },
+        {
+            "id": "cb5946bfce66348ffa7a4b0a3d03d03e",
+            "source": "breaking_defense",
+            "text": "Today at 2pm ET: How can space-based intelligence better inform decisions on the ground?",
+            "source_link": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T00:32:24.587537Z",
+            "shown_at": [
+                "2026-12-17T00:32:25.326568Z"
             ]
         }
     ]
