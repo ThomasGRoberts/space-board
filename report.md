@@ -5,7 +5,7 @@
 | spacenews | 2 | 5 | 5 | 13 |
 | payload | 2 | 5 | 6 | 13 |
 | nyt | 0 | 1 | 5 | 10 |
-| breaking_defense | 3 | 4 | 7 | 13 |
+| breaking_defense | 4 | 5 | 8 | 14 |
 
 # Shown Order
 
@@ -4425,3 +4425,4 @@
 - **Dec 17, 05:57 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
 - **Dec 17, 06:32 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 17, 07:06 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 17, 07:42 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)

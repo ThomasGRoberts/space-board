@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "70cf7b6e98a05eb8ae9aa438686fb969",
+    "trigger_count": 0,
+    "current_item_id": "31865ee4722ceb89675620ee8f52ed04",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9995,6 +9995,18 @@
             "fetched_datetime": "2026-12-17T18:32:54.512961Z",
             "shown_at": [
                 "2026-12-17T18:32:55.302850Z"
+            ]
+        },
+        {
+            "id": "31865ee4722ceb89675620ee8f52ed04",
+            "source": "breaking_defense",
+            "text": "Cerberus finalizes buy of Airbus US space business",
+            "source_link": "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T19:42:39.335145Z",
+            "shown_at": [
+                "2026-12-17T19:42:40.052970Z"
             ]
         }
     ]
