@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 2 | 5 | 6 | 13 |
 | payload | 2 | 4 | 6 | 13 |
-| nyt | 0 | 0 | 4 | 10 |
+| nyt | 0 | 0 | 5 | 11 |
 | breaking_defense | 4 | 4 | 7 | 13 |
 
 # Shown Order
@@ -4432,3 +4432,4 @@
 - **Dec 17, 10:06 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 17, 10:42 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 17, 11:22 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
+- **Dec 17, 11:56 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
