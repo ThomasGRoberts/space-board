@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "c690f8b80f86daacbe8e4886ee664bae",
+    "trigger_count": 0,
+    "current_item_id": "a59f84cd150d2a1aca033ac5138b2dcc",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9943,6 +9943,18 @@
             "fetched_datetime": "2026-12-17T14:26:59.026550Z",
             "shown_at": [
                 "2026-12-17T14:26:59.872969Z"
+            ]
+        },
+        {
+            "id": "a59f84cd150d2a1aca033ac5138b2dcc",
+            "source": "breaking_defense",
+            "text": "Russia’s refusal to register military satellites raises concerns over space law",
+            "source_link": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T15:02:47.639682Z",
+            "shown_at": [
+                "2026-12-17T15:02:48.428699Z"
             ]
         }
     ]

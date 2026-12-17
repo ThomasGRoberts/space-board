@@ -5,7 +5,7 @@
 | spacenews | 3 | 4 | 7 | 13 |
 | payload | 2 | 6 | 7 | 14 |
 | nyt | 0 | 1 | 4 | 10 |
-| breaking_defense | 1 | 2 | 5 | 12 |
+| breaking_defense | 2 | 3 | 6 | 13 |
 
 # Shown Order
 
@@ -4417,3 +4417,4 @@
 - **Dec 17, 01:00 PM** - FCC Watchdog Urges Congressional Oversight of ODC Approvals (payload)
 - **Dec 17, 01:52 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
 - **Dec 17, 02:26 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
+- **Dec 17, 03:02 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
