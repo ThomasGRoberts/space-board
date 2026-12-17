@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "cbb9384fb865abd157510a619c49597b",
+    "trigger_count": 0,
+    "current_item_id": "2ae2efb83e9a4c1b32910ddd7ab2cb84",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -149,7 +149,8 @@
             "fetched_datetime": "2026-12-15T13:26:40.797196Z",
             "shown_at": [
                 "2026-12-15T13:26:41.593035Z",
-                "2026-12-16T01:07:17.230670Z"
+                "2026-12-16T01:07:17.230670Z",
+                "2026-12-17T23:22:05.018196Z"
             ]
         },
         {
