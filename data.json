@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "90b01547ebb2bd15632ef6c79791b9a8",
+    "trigger_count": 0,
+    "current_item_id": "33dea34dd9bdab159d51c232fce17550",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9982,6 +9982,18 @@
             "fetched_datetime": "2026-12-17T16:12:04.699636Z",
             "shown_at": [
                 "2026-12-17T16:46:58.788365Z"
+            ]
+        },
+        {
+            "id": "33dea34dd9bdab159d51c232fce17550",
+            "source": "breaking_defense",
+            "text": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
+            "source_link": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T18:32:54.512961Z",
+            "shown_at": [
+                "2026-12-17T18:32:55.302850Z"
             ]
         }
     ]

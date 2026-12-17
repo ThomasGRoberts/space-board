@@ -5,7 +5,7 @@
 | spacenews | 3 | 5 | 6 | 14 |
 | payload | 2 | 5 | 7 | 13 |
 | nyt | 0 | 1 | 4 | 10 |
-| breaking_defense | 2 | 3 | 6 | 12 |
+| breaking_defense | 3 | 4 | 7 | 13 |
 
 # Shown Order
 
@@ -4423,3 +4423,4 @@
 - **Dec 17, 04:46 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
 - **Dec 17, 05:22 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 17, 05:57 PM** - Space Force standing up new acquisition shop for global orbital cargo delivery network (breaking_defense)
+- **Dec 17, 06:32 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
