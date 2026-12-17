@@ -1,9 +1,72 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-16T00:02:39.476847+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
+    "trigger_count": 1,
     "current_item_id": "5ff1c7a36cf54114107aaaeffc771fba",
     "data": [
+        {
+            "id": "cbb9384fb865abd157510a619c49597b",
+            "source": "spacenews",
+            "text": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+            "source_link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T19:17:01.945602Z",
+            "shown_at": [
+                "2026-12-16T19:17:02.844468Z"
+            ]
+        },
+        {
+            "id": "1fbc01ccdbe8c61ca2a17537ac0fff57",
+            "source": "spacenews",
+            "text": "The Space Industry’s Next Giant Leap Starts at Purdue",
+            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T15:12:27.834927Z",
+            "shown_at": [
+                "2026-12-16T15:46:52.990715Z",
+                "2026-12-16T18:06:53.805485Z"
+            ]
+        },
+        {
+            "id": "e1ae862d5a464a39d0b8dfb1d1a9d8df",
+            "source": "spacenews",
+            "text": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+            "source_link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T15:12:27.834875Z",
+            "shown_at": [
+                "2026-12-16T15:12:28.575349Z"
+            ]
+        },
+        {
+            "id": "2f127a76ab8644fa81b04be782377dd5",
+            "source": "payload",
+            "text": "Skynopy and Airbus Partner to Expand Ground Network",
+            "source_link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T13:22:05.619192Z",
+            "shown_at": [
+                "2026-12-16T13:22:06.195917Z",
+                "2026-12-16T18:41:54.985274Z"
+            ]
+        },
+        {
+            "id": "79953508201fcd3245dd18557b8211e2",
+            "source": "payload",
+            "text": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
+            "source_link": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-16T11:02:37.456059Z",
+            "shown_at": [
+                "2026-12-16T11:02:38.282179Z",
+                "2026-12-16T23:22:01.293074Z"
+            ]
+        },
         {
             "id": "7605a321005cdda02697bdb329c9eec9",
             "source": "payload",
@@ -9840,148 +9903,6 @@
             "shown_at": [
                 "2026-07-09T18:24:59.527249Z",
                 "2026-07-11T17:09:29.949530Z"
-            ]
-        },
-        {
-            "id": "7a77874eb0b6cd203ddb7775b0e89d09",
-            "source": "spacenews",
-            "text": "Space Force awards Pulse Space $40 million to advance laser power technology",
-            "source_link": "https://spacenews.com/space-force-awards-pulse-space-40-million-to-advance-laser-power-technology/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T16:39:32.371069Z",
-            "shown_at": [
-                "2026-07-09T17:49:33.963615Z"
-            ]
-        },
-        {
-            "id": "df7bbbadb6ca0df297149be0c80c0d77",
-            "source": "spacenews",
-            "text": "Space Force completes procurement reorganization, creating nine acquisition portfolios",
-            "source_link": "https://spacenews.com/space-force-completes-procurement-reorganization-creating-nine-acquisition-portfolios/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T16:39:32.371024Z",
-            "shown_at": [
-                "2026-07-09T17:14:59.897978Z",
-                "2026-07-15T02:44:58.558901Z",
-                "2026-07-15T23:44:56.055724Z"
-            ]
-        },
-        {
-            "id": "ba34917bc5a4c8583c3816c13e80bcd2",
-            "source": "spacenews",
-            "text": "Volatility is often the price of ambition",
-            "source_link": "https://spacenews.com/volatility-is-often-the-price-of-ambition/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T16:39:32.370961Z",
-            "shown_at": [
-                "2026-07-09T16:39:33.122017Z",
-                "2026-07-10T03:05:15.122068Z",
-                "2026-07-10T16:15:14.595211Z"
-            ]
-        },
-        {
-            "id": "d5598271dd234eecf23e71151be6ff7e",
-            "source": "breaking_defense",
-            "text": "Why DoD, Silicon Valley now are betting on solar power beaming sats",
-            "source_link": "https://breakingdefense.com/2026/07/why-dod-silicon-valley-now-are-betting-on-solar-power-beaming-sats/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T15:19:40.707564Z",
-            "shown_at": [
-                "2026-07-09T15:19:41.358627Z",
-                "2026-07-09T19:35:00.903292Z",
-                "2026-07-10T02:29:22.638814Z",
-                "2026-07-10T14:59:44.712695Z",
-                "2026-07-11T04:28:53.130657Z",
-                "2026-07-11T06:19:42.772762Z",
-                "2026-07-11T08:09:15.640025Z",
-                "2026-07-11T09:59:21.230176Z",
-                "2026-07-11T14:15:01.053802Z",
-                "2026-07-12T02:49:14.795146Z",
-                "2026-07-13T01:05:38.695646Z",
-                "2026-07-13T06:45:12.348810Z",
-                "2026-07-14T05:49:41.220080Z",
-                "2026-07-14T09:44:55.561951Z",
-                "2026-07-14T14:25:09.280803Z",
-                "2026-07-15T10:09:36.601411Z"
-            ]
-        },
-        {
-            "id": "3ee8e583751f5c94dfee8d6a7cfcbe15",
-            "source": "spacenews",
-            "text": "MDA Space buys French Earth data analytics company CLS",
-            "source_link": "https://spacenews.com/mda-space-buys-french-earth-data-analytics-company-cls/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-09T12:04:35.552454Z",
-            "shown_at": [
-                "2026-07-09T15:55:31.398921Z"
-            ]
-        },
-        {
-            "id": "79953508201fcd3245dd18557b8211e2",
-            "source": "payload",
-            "text": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
-            "source_link": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-16T11:02:37.456059Z",
-            "shown_at": [
-                "2026-12-16T11:02:38.282179Z",
-                "2026-12-16T23:22:01.293074Z"
-            ]
-        },
-        {
-            "id": "2f127a76ab8644fa81b04be782377dd5",
-            "source": "payload",
-            "text": "Skynopy and Airbus Partner to Expand Ground Network",
-            "source_link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-16T13:22:05.619192Z",
-            "shown_at": [
-                "2026-12-16T13:22:06.195917Z",
-                "2026-12-16T18:41:54.985274Z"
-            ]
-        },
-        {
-            "id": "e1ae862d5a464a39d0b8dfb1d1a9d8df",
-            "source": "spacenews",
-            "text": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-            "source_link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-16T15:12:27.834875Z",
-            "shown_at": [
-                "2026-12-16T15:12:28.575349Z"
-            ]
-        },
-        {
-            "id": "1fbc01ccdbe8c61ca2a17537ac0fff57",
-            "source": "spacenews",
-            "text": "The Space Industry’s Next Giant Leap Starts at Purdue",
-            "source_link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-16T15:12:27.834927Z",
-            "shown_at": [
-                "2026-12-16T15:46:52.990715Z",
-                "2026-12-16T18:06:53.805485Z"
-            ]
-        },
-        {
-            "id": "cbb9384fb865abd157510a619c49597b",
-            "source": "spacenews",
-            "text": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-            "source_link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-16T19:17:01.945602Z",
-            "shown_at": [
-                "2026-12-16T19:17:02.844468Z"
             ]
         }
     ]
