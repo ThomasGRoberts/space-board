@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d5474fb481b10e4817dc5fb8cd120ca8",
+    "trigger_count": 0,
+    "current_item_id": "d2b5cab122b93fd2154b5d7653f2f18f",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9957,6 +9957,27 @@
             "shown_at": [
                 "2026-12-17T15:02:48.428699Z"
             ]
+        },
+        {
+            "id": "d2b5cab122b93fd2154b5d7653f2f18f",
+            "source": "spacenews",
+            "text": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+            "source_link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T16:12:04.699584Z",
+            "shown_at": [
+                "2026-12-17T16:12:05.523671Z"
+            ]
+        },
+        {
+            "id": "21a236248d23100939abee432234a978",
+            "source": "spacenews",
+            "text": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+            "source_link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+            "shown": false,
+            "type": "news",
+            "fetched_datetime": "2026-12-17T16:12:04.699636Z"
         }
     ]
 }

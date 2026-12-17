@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 1 | 3 | 5 | 12 |
+| spacenews | 3 | 5 | 6 | 13 |
 | payload | 2 | 6 | 7 | 14 |
 | nyt | 0 | 1 | 5 | 11 |
 | breaking_defense | 2 | 3 | 6 | 12 |
@@ -4419,3 +4419,4 @@
 - **Dec 17, 02:26 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
 - **Dec 17, 03:02 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 17, 03:36 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 17, 04:12 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
