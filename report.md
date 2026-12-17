@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 3 | 4 | 7 | 14 |
-| payload | 2 | 5 | 7 | 14 |
+| spacenews | 3 | 4 | 8 | 14 |
+| payload | 1 | 5 | 6 | 14 |
 | nyt | 0 | 1 | 6 | 12 |
 | breaking_defense | 1 | 2 | 6 | 12 |
 
@@ -4413,3 +4413,4 @@
 - **Dec 17, 12:32 AM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
 - **Dec 17, 01:06 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 17, 01:42 AM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
+- **Dec 17, 11:05 AM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
