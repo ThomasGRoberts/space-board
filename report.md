@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 3 | 4 | 8 | 14 |
 | payload | 2 | 6 | 7 | 14 |
-| nyt | 0 | 1 | 5 | 11 |
+| nyt | 0 | 1 | 6 | 12 |
 | breaking_defense | 1 | 2 | 6 | 13 |
 
 # Shown Order
@@ -4411,3 +4411,4 @@
 - **Dec 16, 11:22 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 16, 11:56 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 17, 12:32 AM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
+- **Dec 17, 01:06 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
