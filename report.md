@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 2 | 5 | 5 | 13 |
+| spacenews | 2 | 5 | 6 | 14 |
 | payload | 2 | 5 | 6 | 13 |
 | nyt | 0 | 0 | 4 | 10 |
 | breaking_defense | 4 | 4 | 8 | 13 |
@@ -4430,3 +4430,4 @@
 - **Dec 17, 08:52 PM** - Amazon Leo Signs Launch Deal with Relativity Space (payload)
 - **Dec 17, 09:27 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 17, 10:06 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 17, 10:42 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
