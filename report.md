@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 2 | 5 | 5 | 13 |
+| spacenews | 2 | 5 | 6 | 14 |
 | payload | 2 | 5 | 6 | 13 |
 | nyt | 0 | 1 | 4 | 10 |
 | breaking_defense | 4 | 4 | 8 | 13 |
@@ -4426,3 +4426,4 @@
 - **Dec 17, 06:32 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 17, 07:06 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 17, 07:42 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
+- **Dec 17, 08:17 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
