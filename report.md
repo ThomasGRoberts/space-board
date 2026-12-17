@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 2 | 5 | 6 | 13 |
 | payload | 2 | 5 | 6 | 13 |
-| nyt | 0 | 1 | 4 | 10 |
+| nyt | 0 | 1 | 5 | 11 |
 | breaking_defense | 4 | 4 | 7 | 13 |
 
 # Shown Order
@@ -4428,3 +4428,4 @@
 - **Dec 17, 07:42 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 17, 08:17 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 17, 08:52 PM** - Amazon Leo Signs Launch Deal with Relativity Space (payload)
+- **Dec 17, 09:27 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
