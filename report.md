@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 2 | 5 | 6 | 14 |
-| payload | 2 | 5 | 6 | 12 |
+| payload | 2 | 5 | 7 | 13 |
 | nyt | 0 | 1 | 4 | 10 |
 | breaking_defense | 4 | 4 | 7 | 13 |
 
@@ -4427,3 +4427,4 @@
 - **Dec 17, 07:06 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 17, 07:42 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 17, 08:17 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
+- **Dec 17, 08:52 PM** - Amazon Leo Signs Launch Deal with Relativity Space (payload)
