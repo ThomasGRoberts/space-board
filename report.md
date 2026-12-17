@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | spacenews | 3 | 4 | 7 | 13 |
-| payload | 1 | 5 | 6 | 13 |
+| payload | 2 | 6 | 7 | 14 |
 | nyt | 0 | 1 | 4 | 11 |
 | breaking_defense | 1 | 2 | 6 | 12 |
 
@@ -4416,3 +4416,4 @@
 - **Dec 17, 11:05 AM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 17, 01:00 PM** - FCC Watchdog Urges Congressional Oversight of ODC Approvals (payload)
 - **Dec 17, 01:52 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
+- **Dec 17, 02:26 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
