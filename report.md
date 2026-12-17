@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| spacenews | 3 | 5 | 6 | 13 |
+| spacenews | 3 | 5 | 7 | 14 |
 | payload | 2 | 6 | 6 | 13 |
 | nyt | 0 | 1 | 5 | 11 |
 | breaking_defense | 2 | 3 | 6 | 12 |
@@ -4420,3 +4420,4 @@
 - **Dec 17, 03:02 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 17, 03:36 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 17, 04:12 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
+- **Dec 17, 04:46 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)

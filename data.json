@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-17T00:03:17.499986+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d2b5cab122b93fd2154b5d7653f2f18f",
+    "trigger_count": 0,
+    "current_item_id": "21a236248d23100939abee432234a978",
     "data": [
         {
             "id": "cbb9384fb865abd157510a619c49597b",
@@ -9975,9 +9975,12 @@
             "source": "spacenews",
             "text": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
             "source_link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-            "shown": false,
+            "shown": true,
             "type": "news",
-            "fetched_datetime": "2026-12-17T16:12:04.699636Z"
+            "fetched_datetime": "2026-12-17T16:12:04.699636Z",
+            "shown_at": [
+                "2026-12-17T16:46:58.788365Z"
+            ]
         }
     ]
 }
