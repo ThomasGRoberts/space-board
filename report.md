@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 4 | 5 | 13 |
+| breaking_defense | 0 | 4 | 6 | 14 |
 | spacenews | 0 | 2 | 6 | 11 |
 | payload | 4 | 6 | 8 | 14 |
 | nyt | 0 | 0 | 6 | 10 |
@@ -4414,3 +4414,4 @@
 - **Dec 18, 06:12 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 18, 06:47 PM** - FCC Watchdog Urges Congressional Oversight of ODC Approvals (payload)
 - **Dec 18, 07:27 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 18, 08:06 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
