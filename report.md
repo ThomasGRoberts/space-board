@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 4 | 7 | 13 |
+| breaking_defense | 3 | 4 | 8 | 14 |
 | spacenews | 2 | 5 | 6 | 13 |
 | payload | 3 | 5 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 10 |
@@ -4405,3 +4405,4 @@
 - **Dec 18, 12:52 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 18, 01:26 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
 - **Dec 18, 02:03 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 18, 02:36 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
