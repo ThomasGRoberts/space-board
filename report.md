@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 4 | 5 | 13 |
+| breaking_defense | 0 | 4 | 6 | 14 |
 | spacenews | 0 | 2 | 6 | 11 |
 | payload | 4 | 6 | 8 | 14 |
 | nyt | 0 | 0 | 6 | 10 |
@@ -4418,3 +4418,4 @@
 - **Dec 18, 08:42 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 18, 09:17 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
 - **Dec 18, 09:52 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
+- **Dec 18, 10:26 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
