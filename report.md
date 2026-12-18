@@ -5,7 +5,7 @@
 | breaking_defense | 1 | 4 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 11 |
 | payload | 4 | 6 | 8 | 14 |
-| nyt | 0 | 0 | 5 | 10 |
+| nyt | 0 | 0 | 6 | 11 |
 
 # Shown Order
 
@@ -4413,3 +4413,4 @@
 - **Dec 18, 05:33 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 18, 06:12 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 18, 06:47 PM** - FCC Watchdog Urges Congressional Oversight of ODC Approvals (payload)
+- **Dec 18, 07:27 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
