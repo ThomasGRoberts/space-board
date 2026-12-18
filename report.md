@@ -5,7 +5,7 @@
 | breaking_defense | 2 | 4 | 7 | 13 |
 | spacenews | 0 | 3 | 5 | 12 |
 | payload | 4 | 6 | 8 | 14 |
-| nyt | 0 | 0 | 5 | 10 |
+| nyt | 0 | 0 | 6 | 11 |
 
 # Shown Order
 
@@ -4409,3 +4409,4 @@
 - **Dec 18, 03:13 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 18, 03:47 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
 - **Dec 18, 04:22 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
+- **Dec 18, 04:56 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
