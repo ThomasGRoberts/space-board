@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-18T00:03:02.219562+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9892550befd226145e71af5b79182218",
+    "trigger_count": 0,
+    "current_item_id": "07f0d824a5950d9012fb6f4d5e698f61",
     "data": [
         {
             "id": "31865ee4722ceb89675620ee8f52ed04",
@@ -9934,6 +9934,18 @@
             "shown_at": [
                 "2026-12-18T13:26:54.290720Z",
                 "2026-12-18T15:47:40.189839Z"
+            ]
+        },
+        {
+            "id": "07f0d824a5950d9012fb6f4d5e698f61",
+            "source": "payload",
+            "text": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
+            "source_link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-18T16:22:14.647967Z",
+            "shown_at": [
+                "2026-12-18T16:22:15.204516Z"
             ]
         }
     ]
