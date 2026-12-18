@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 8 | 13 |
 | spacenews | 2 | 5 | 6 | 13 |
-| payload | 3 | 4 | 6 | 12 |
+| payload | 4 | 5 | 7 | 13 |
 | nyt | 0 | 0 | 5 | 10 |
 
 # Shown Order
@@ -4403,3 +4403,4 @@
 - **Dec 18, 11:37 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 18, 12:19 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 18, 12:52 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
+- **Dec 18, 01:26 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)

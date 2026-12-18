@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-18T00:03:02.219562+00:00",
-    "trigger_count": 6,
-    "current_item_id": "cbb9384fb865abd157510a619c49597b",
+    "trigger_count": 0,
+    "current_item_id": "9892550befd226145e71af5b79182218",
     "data": [
         {
             "id": "31865ee4722ceb89675620ee8f52ed04",
@@ -9918,6 +9918,18 @@
             "fetched_datetime": "2026-12-18T11:02:44.624779Z",
             "shown_at": [
                 "2026-12-18T11:02:45.512550Z"
+            ]
+        },
+        {
+            "id": "9892550befd226145e71af5b79182218",
+            "source": "payload",
+            "text": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
+            "source_link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-18T13:26:53.535691Z",
+            "shown_at": [
+                "2026-12-18T13:26:54.290720Z"
             ]
         }
     ]
