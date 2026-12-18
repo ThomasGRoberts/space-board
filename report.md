@@ -5,7 +5,7 @@
 | breaking_defense | 3 | 4 | 7 | 13 |
 | spacenews | 2 | 5 | 5 | 13 |
 | payload | 4 | 5 | 7 | 13 |
-| nyt | 0 | 0 | 4 | 10 |
+| nyt | 0 | 0 | 5 | 11 |
 
 # Shown Order
 
@@ -4400,3 +4400,4 @@
 - **Dec 18, 01:06 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 18, 01:42 AM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
 - **Dec 18, 11:02 AM** - ESA Ends 2026 on a Path to Independence (payload)
+- **Dec 18, 11:37 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
