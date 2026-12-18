@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 7 | 13 |
 | spacenews | 2 | 5 | 6 | 13 |
-| payload | 3 | 5 | 6 | 13 |
+| payload | 4 | 5 | 7 | 13 |
 | nyt | 0 | 0 | 4 | 10 |
 
 # Shown Order
@@ -4399,3 +4399,4 @@
 - **Dec 18, 12:32 AM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 18, 01:06 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 18, 01:42 AM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
+- **Dec 18, 11:02 AM** - ESA Ends 2026 on a Path to Independence (payload)
