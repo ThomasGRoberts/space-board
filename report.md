@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 7 | 13 |
-| spacenews | 2 | 5 | 5 | 13 |
+| spacenews | 2 | 5 | 6 | 14 |
 | payload | 2 | 4 | 6 | 13 |
-| nyt | 0 | 0 | 5 | 10 |
+| nyt | 0 | 0 | 4 | 10 |
 
 # Shown Order
 
@@ -4397,3 +4397,4 @@
 - **Dec 17, 11:22 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 17, 11:56 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 18, 12:32 AM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 18, 01:06 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
