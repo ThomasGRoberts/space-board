@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 4 | 7 | 12 |
+| breaking_defense | 3 | 4 | 8 | 13 |
 | spacenews | 2 | 5 | 5 | 13 |
 | payload | 4 | 5 | 7 | 13 |
 | nyt | 0 | 0 | 5 | 10 |
@@ -4401,3 +4401,4 @@
 - **Dec 18, 01:42 AM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
 - **Dec 18, 11:02 AM** - ESA Ends 2026 on a Path to Independence (payload)
 - **Dec 18, 11:37 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 18, 12:19 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
