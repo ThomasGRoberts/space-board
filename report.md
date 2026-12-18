@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 7 | 13 |
-| spacenews | 0 | 3 | 5 | 11 |
+| spacenews | 0 | 3 | 6 | 12 |
 | payload | 4 | 6 | 7 | 14 |
 | nyt | 0 | 0 | 6 | 10 |
 
@@ -4411,3 +4411,4 @@
 - **Dec 18, 04:22 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 18, 04:56 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 18, 05:33 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
+- **Dec 18, 06:12 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
