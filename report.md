@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 7 | 13 |
-| spacenews | 2 | 3 | 7 | 13 |
-| payload | 3 | 5 | 6 | 13 |
+| spacenews | 2 | 3 | 7 | 12 |
+| payload | 3 | 5 | 7 | 14 |
 | nyt | 0 | 0 | 5 | 10 |
 
 # Shown Order
@@ -4407,3 +4407,4 @@
 - **Dec 18, 02:03 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 18, 02:36 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 18, 03:13 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
+- **Dec 18, 03:47 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
