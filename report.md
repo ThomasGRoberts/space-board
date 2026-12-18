@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 4 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 12 |
-| payload | 4 | 6 | 7 | 13 |
+| payload | 4 | 6 | 8 | 14 |
 | nyt | 0 | 0 | 6 | 10 |
 
 # Shown Order
@@ -4416,3 +4416,4 @@
 - **Dec 18, 07:27 PM** - This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists (nyt)
 - **Dec 18, 08:06 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 18, 08:42 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 18, 09:17 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
