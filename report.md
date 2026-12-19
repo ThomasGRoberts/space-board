@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 4 | 6 | 13 |
+| payload | 0 | 4 | 7 | 14 |
 | breaking_defense | 0 | 2 | 6 | 13 |
 | spacenews | 0 | 0 | 7 | 12 |
 | nyt | 0 | 0 | 6 | 12 |
@@ -4428,3 +4428,4 @@
 - **Dec 19, 04:22 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 04:57 PM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
 - **Dec 19, 05:32 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
+- **Dec 19, 06:06 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
