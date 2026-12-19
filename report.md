@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 4 | 7 | 13 |
 | breaking_defense | 0 | 2 | 6 | 13 |
-| spacenews | 0 | 2 | 6 | 12 |
+| spacenews | 0 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4423,3 +4423,4 @@
 - **Dec 19, 01:26 PM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
 - **Dec 19, 02:02 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 02:37 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 19, 03:12 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
