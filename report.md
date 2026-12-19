@@ -2,17 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
+| payload | 4 | 6 | 8 | 14 |
 | breaking_defense | 0 | 4 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 11 |
-| payload | 4 | 6 | 8 | 14 |
 | nyt | 0 | 0 | 5 | 10 |
 
 # Shown Order
 
-- **Jul 10, 11:44 AM** - ElevationSpace advances work on commercial reentry vehicle (spacenews)
-- **Jul 10, 01:05 PM** - Startup testing nuclear battery technology in orbit (spacenews)
-- **Jul 10, 01:39 PM** - Space capitalism needs more than a bull market (spacenews)
-- **Jul 10, 02:24 PM** - The space industry is weighing ambitious hiring against heritage (spacenews)
 - **Jul 10, 05:35 PM** - China unveils members of state-backed commercial space consortium (spacenews)
 - **Jul 10, 06:45 PM** - Earth observation satellites pass telecom in European space industry sales (spacenews)
 - **Jul 11, 12:49 AM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
@@ -28,11 +24,9 @@
 - **Jul 12, 10:59 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
 - **Jul 12, 12:44 PM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
 - **Jul 12, 06:15 PM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
-- **Jul 12, 06:49 PM** - The space industry is weighing ambitious hiring against heritage (spacenews)
 - **Jul 12, 08:05 PM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
 - **Jul 13, 01:45 AM** - SpaceX gears up for Starship Flight 13 (spacenews)
 - **Jul 13, 02:24 AM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
-- **Jul 13, 03:35 AM** - ElevationSpace advances work on commercial reentry vehicle (spacenews)
 - **Jul 13, 04:15 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
 - **Jul 13, 07:19 AM** - Earth observation satellites pass telecom in European space industry sales (spacenews)
 - **Jul 13, 08:35 AM** - China lines up methalox Long March 10C as commercial workhorse after first booster recovery (spacenews)
@@ -52,10 +46,8 @@
 - **Jul 13, 11:05 PM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 13, 11:44 PM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
 - **Jul 14, 12:25 AM** - Flexell Space raises $20 Million in Series A round (spacenews)
-- **Jul 14, 02:28 AM** - Space capitalism needs more than a bull market (spacenews)
 - **Jul 14, 04:39 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
 - **Jul 14, 08:59 AM** - Poland to host new ESA center as government boosts investments in space (spacenews)
-- **Jul 14, 10:59 AM** - Space capitalism needs more than a bull market (spacenews)
 - **Jul 14, 12:24 PM** - U.K. government preparing to release new space strategy (spacenews)
 - **Jul 14, 01:15 PM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
 - **Jul 14, 01:49 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
