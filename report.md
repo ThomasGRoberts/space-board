@@ -5,7 +5,7 @@
 | payload | 1 | 5 | 7 | 14 |
 | breaking_defense | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 12 |
-| nyt | 0 | 0 | 6 | 11 |
+| nyt | 0 | 0 | 7 | 12 |
 
 # Shown Order
 
@@ -4421,3 +4421,4 @@
 - **Dec 19, 12:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 19, 12:52 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 19, 01:26 PM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
+- **Dec 19, 02:02 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
