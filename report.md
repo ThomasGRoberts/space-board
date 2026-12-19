@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 4 | 6 | 8 | 14 |
-| breaking_defense | 0 | 3 | 5 | 12 |
+| breaking_defense | 0 | 3 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 11 |
 | nyt | 0 | 0 | 6 | 11 |
 
@@ -4414,3 +4414,4 @@
 - **Dec 18, 11:02 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 18, 11:36 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
 - **Dec 19, 12:12 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 19, 12:47 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
