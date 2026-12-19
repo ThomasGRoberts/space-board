@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 2 | 6 | 7 | 14 |
-| breaking_defense | 0 | 3 | 6 | 13 |
+| breaking_defense | 0 | 3 | 7 | 14 |
 | spacenews | 0 | 2 | 6 | 11 |
 | nyt | 0 | 0 | 6 | 11 |
 
@@ -4418,3 +4418,4 @@
 - **Dec 19, 01:22 AM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 19, 11:03 AM** - 2026 Wrapped: Space Policy (payload)
 - **Dec 19, 11:37 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 19, 12:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
