@@ -5,7 +5,7 @@
 | payload | 0 | 4 | 7 | 14 |
 | breaking_defense | 0 | 1 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4429,3 +4429,4 @@
 - **Dec 19, 04:57 PM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
 - **Dec 19, 05:32 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 19, 06:06 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
+- **Dec 19, 06:42 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
