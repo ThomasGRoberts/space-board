@@ -5,7 +5,7 @@
 | payload | 4 | 6 | 8 | 14 |
 | breaking_defense | 0 | 4 | 6 | 13 |
 | spacenews | 0 | 2 | 6 | 11 |
-| nyt | 0 | 0 | 5 | 10 |
+| nyt | 0 | 0 | 6 | 11 |
 
 # Shown Order
 
@@ -4413,3 +4413,4 @@
 - **Dec 18, 10:26 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 18, 11:02 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 18, 11:36 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
+- **Dec 19, 12:12 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
