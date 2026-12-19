@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 4 | 6 | 14 |
 | breaking_defense | 0 | 0 | 7 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4431,3 +4431,4 @@
 - **Dec 19, 06:06 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 19, 06:42 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 07:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 19, 07:51 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
