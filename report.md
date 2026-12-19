@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 2 | 6 | 7 | 14 |
 | breaking_defense | 0 | 3 | 6 | 14 |
-| spacenews | 0 | 2 | 6 | 11 |
+| spacenews | 0 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 6 | 11 |
 
 # Shown Order
@@ -4419,3 +4419,4 @@
 - **Dec 19, 11:03 AM** - 2026 Wrapped: Space Policy (payload)
 - **Dec 19, 11:37 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 12:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 19, 12:52 PM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
