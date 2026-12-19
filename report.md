@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 4 | 6 | 14 |
 | breaking_defense | 0 | 0 | 7 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4435,3 +4435,4 @@
 - **Dec 19, 08:32 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 19, 09:06 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 09:42 PM** - Space firm Katalyst to demo on-orbit fuel depot for Space Force (breaking_defense)
+- **Dec 19, 10:17 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
