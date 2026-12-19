@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 4 | 6 | 14 |
+| payload | 0 | 4 | 7 | 15 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 7 | 12 |
 | nyt | 0 | 0 | 6 | 12 |
@@ -4432,3 +4432,4 @@
 - **Dec 19, 06:42 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 19, 07:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 19, 07:51 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
+- **Dec 19, 08:32 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
