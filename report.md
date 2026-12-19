@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 4 | 6 | 14 |
-| breaking_defense | 0 | 2 | 6 | 13 |
+| breaking_defense | 0 | 2 | 7 | 14 |
 | spacenews | 0 | 0 | 6 | 11 |
-| nyt | 0 | 0 | 7 | 12 |
+| nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
@@ -4426,3 +4426,4 @@
 - **Dec 19, 03:12 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 19, 03:47 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
 - **Dec 19, 04:22 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 19, 04:57 PM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
