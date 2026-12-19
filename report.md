@@ -5,7 +5,7 @@
 | payload | 0 | 4 | 7 | 14 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4433,3 +4433,4 @@
 - **Dec 19, 07:17 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 19, 07:51 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 19, 08:32 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
+- **Dec 19, 09:06 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
