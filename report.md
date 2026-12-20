@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 6 | 12 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4463,3 +4463,4 @@
 - **Dec 20, 09:57 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 20, 10:32 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 20, 11:12 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 20, 11:47 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
