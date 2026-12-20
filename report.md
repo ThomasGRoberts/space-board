@@ -5,7 +5,7 @@
 | payload | 0 | 0 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 13 |
 | spacenews | 0 | 0 | 7 | 13 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4453,3 +4453,4 @@
 - **Dec 20, 03:46 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 20, 04:22 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 20, 04:56 PM** - Building at the Extremes: Manufacturing for a New Era of Spaceflight (payload)
+- **Dec 20, 05:32 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
