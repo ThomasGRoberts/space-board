@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 2 | 6 | 13 |
+| payload | 0 | 2 | 7 | 14 |
 | breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
@@ -4444,3 +4444,4 @@
 - **Dec 20, 01:46 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 20, 11:02 AM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 20, 11:36 AM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
+- **Dec 20, 12:12 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
