@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 7 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 7 | 13 |
 
@@ -4450,3 +4450,4 @@
 - **Dec 20, 01:56 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 20, 02:37 PM** - NASA Eyes Northrop Kick Stage for Artemis Moon Landings (payload)
 - **Dec 20, 03:12 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 20, 03:46 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
