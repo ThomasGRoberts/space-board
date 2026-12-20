@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 6 | 13 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
@@ -4447,3 +4447,4 @@
 - **Dec 20, 12:12 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 20, 12:47 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 20, 01:22 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
+- **Dec 20, 01:56 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
