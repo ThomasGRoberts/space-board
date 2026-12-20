@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 0 | 6 | 12 |
+| payload | 0 | 0 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 13 |
 | spacenews | 0 | 0 | 7 | 13 |
-| nyt | 0 | 0 | 6 | 13 |
+| nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
@@ -4460,3 +4460,4 @@
 - **Dec 20, 08:06 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 20, 08:41 PM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
 - **Dec 20, 09:16 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
+- **Dec 20, 09:57 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
