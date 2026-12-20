@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 4 | 7 | 15 |
+| payload | 0 | 3 | 7 | 14 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 12 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4441,3 +4441,4 @@
 - **Dec 20, 12:02 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 20, 12:36 AM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 20, 01:12 AM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
+- **Dec 20, 01:46 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
