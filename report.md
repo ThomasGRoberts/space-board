@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 6 | 13 |
 | breaking_defense | 0 | 0 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4459,3 +4459,4 @@
 - **Dec 20, 07:22 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
 - **Dec 20, 08:06 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 20, 08:41 PM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
+- **Dec 20, 09:16 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
