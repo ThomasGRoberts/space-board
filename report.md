@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 2 | 7 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 7 | 13 |
 
@@ -4446,3 +4446,4 @@
 - **Dec 20, 11:36 AM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 20, 12:12 PM** - SSC Taps Katalyst to Build Prototype On-Orbit Fueling System (payload)
 - **Dec 20, 12:47 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 20, 01:22 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
