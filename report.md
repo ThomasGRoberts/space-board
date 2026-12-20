@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 6 | 13 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 7 | 13 |
 
@@ -4462,3 +4462,4 @@
 - **Dec 20, 09:16 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 20, 09:57 PM** - iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites (payload)
 - **Dec 20, 10:32 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 20, 11:12 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
