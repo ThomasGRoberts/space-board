@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 7 | 13 |
-| breaking_defense | 0 | 0 | 6 | 13 |
+| breaking_defense | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 13 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4457,3 +4457,4 @@
 - **Dec 20, 06:07 PM** - The missing ingredient in AI-powered military intelligence is persistent satellite coverage (breaking_defense)
 - **Dec 20, 06:41 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 20, 07:22 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
+- **Dec 20, 08:06 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
