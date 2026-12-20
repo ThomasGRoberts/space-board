@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 4 | 6 | 14 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 7 | 12 |
 
@@ -4438,3 +4438,4 @@
 - **Dec 19, 10:17 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 19, 10:51 PM** - Rocket Lab Wins $591M Viasat Order for 160 Flatellites (payload)
 - **Dec 19, 11:26 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 20, 12:02 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
