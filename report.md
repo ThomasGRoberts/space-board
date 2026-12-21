@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 6 | 13 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 7 | 13 |
 
@@ -4470,3 +4470,4 @@
 - **Dec 21, 11:02 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 21, 11:37 AM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
 - **Dec 21, 12:12 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 21, 12:47 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
