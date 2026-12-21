@@ -4,8 +4,8 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 6 | 13 |
 | breaking_defense | 1 | 1 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 13 |
-| nyt | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4482,3 +4482,4 @@
 - **Dec 21, 06:07 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 21, 06:42 PM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
 - **Dec 21, 07:17 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
+- **Dec 21, 07:52 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
