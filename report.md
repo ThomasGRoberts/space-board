@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 7 | 13 |
-| breaking_defense | 1 | 1 | 6 | 13 |
+| breaking_defense | 1 | 1 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
@@ -4485,3 +4485,4 @@
 - **Dec 21, 07:52 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 21, 08:26 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 21, 09:11 PM** - 2026 Wrapped: Space Policy (payload)
+- **Dec 21, 09:47 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
