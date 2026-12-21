@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 7 | 13 |
-| breaking_defense | 0 | 0 | 6 | 13 |
+| breaking_defense | 1 | 1 | 7 | 14 |
 | spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
@@ -4473,3 +4473,4 @@
 - **Dec 21, 12:47 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 21, 01:22 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 21, 01:57 PM** - 2026 Wrapped: Orbital Data Centers (payload)
+- **Dec 21, 02:36 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
