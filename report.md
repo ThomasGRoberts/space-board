@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 1 | 6 | 13 |
-| breaking_defense | 1 | 1 | 7 | 13 |
-| spacenews | 0 | 0 | 6 | 12 |
+| payload | 1 | 1 | 6 | 12 |
+| breaking_defense | 1 | 1 | 6 | 13 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4475,3 +4475,4 @@
 - **Dec 21, 01:57 PM** - 2026 Wrapped: Orbital Data Centers (payload)
 - **Dec 21, 02:36 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 21, 03:12 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 21, 03:48 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
