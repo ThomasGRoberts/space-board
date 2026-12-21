@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 0 | 6 | 12 |
+| payload | 1 | 1 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 13 |
-| spacenews | 0 | 0 | 7 | 13 |
+| spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4472,3 +4472,4 @@
 - **Dec 21, 12:12 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 21, 12:47 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 21, 01:22 PM** - Protected: The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 21, 01:57 PM** - 2026 Wrapped: Orbital Data Centers (payload)

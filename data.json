@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-21T00:02:28.699015+00:00",
-    "trigger_count": 6,
-    "current_item_id": "5ff1c7a36cf54114107aaaeffc771fba",
+    "trigger_count": 0,
+    "current_item_id": "abbffd5e9e1892268d893cae7e60ee55",
     "data": [
         {
             "id": "07f0d824a5950d9012fb6f4d5e698f61",
@@ -9965,6 +9965,18 @@
             "fetched_datetime": "2026-07-10T17:35:00.097153Z",
             "shown_at": [
                 "2026-07-10T17:35:02.024174Z"
+            ]
+        },
+        {
+            "id": "abbffd5e9e1892268d893cae7e60ee55",
+            "source": "payload",
+            "text": "2026 Wrapped: Orbital Data Centers",
+            "source_link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-21T13:57:00.351606Z",
+            "shown_at": [
+                "2026-12-21T13:57:01.069926Z"
             ]
         }
     ]
