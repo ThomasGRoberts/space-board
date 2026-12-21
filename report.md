@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 6 | 13 |
-| breaking_defense | 0 | 0 | 6 | 12 |
+| breaking_defense | 0 | 0 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 7 | 13 |
 
@@ -4466,3 +4466,4 @@
 - **Dec 20, 11:47 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 21, 12:22 AM** - ESA Ends 2026 on a Path to Independence (payload)
 - **Dec 21, 12:57 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 21, 01:32 AM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
