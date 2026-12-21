@@ -5,7 +5,7 @@
 | payload | 0 | 0 | 7 | 13 |
 | breaking_defense | 0 | 0 | 6 | 12 |
 | spacenews | 0 | 0 | 6 | 13 |
-| nyt | 0 | 0 | 6 | 12 |
+| nyt | 0 | 0 | 7 | 13 |
 
 # Shown Order
 
@@ -4465,3 +4465,4 @@
 - **Dec 20, 11:12 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 20, 11:47 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 21, 12:22 AM** - ESA Ends 2026 on a Path to Independence (payload)
+- **Dec 21, 12:57 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
