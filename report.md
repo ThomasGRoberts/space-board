@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 1 | 5 | 12 |
+| breaking_defense | 0 | 1 | 6 | 13 |
 | payload | 2 | 3 | 8 | 14 |
 | spacenews | 2 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 5 | 11 |
@@ -4501,3 +4501,4 @@
 - **Dec 22, 04:18 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 04:52 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 22, 05:28 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 22, 06:03 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
