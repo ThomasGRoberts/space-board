@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-22T00:02:41.570513+00:00",
-    "trigger_count": 6,
-    "current_item_id": "588161788bc412210d40829608ddf528",
+    "trigger_count": 0,
+    "current_item_id": "db5b7900f5a4f37bddc20825c4a5ce26",
     "data": [
         {
             "id": "1fa06bb3807ac8605a9a263965f58b83",
@@ -10053,6 +10053,18 @@
             "fetched_datetime": "2026-12-22T19:47:08.761289Z",
             "shown_at": [
                 "2026-12-22T19:47:09.460021Z"
+            ]
+        },
+        {
+            "id": "db5b7900f5a4f37bddc20825c4a5ce26",
+            "source": "payload",
+            "text": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+            "source_link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T20:22:08.444454Z",
+            "shown_at": [
+                "2026-12-22T20:22:09.441778Z"
             ]
         }
     ]

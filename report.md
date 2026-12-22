@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 2 | 6 | 13 |
-| payload | 2 | 3 | 8 | 14 |
+| payload | 3 | 4 | 9 | 15 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 5 | 11 |
 
@@ -4505,3 +4505,4 @@
 - **Dec 22, 06:39 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 07:12 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 22, 07:47 PM** - The changing landscape of military space (breaking_defense)
+- **Dec 22, 08:22 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
