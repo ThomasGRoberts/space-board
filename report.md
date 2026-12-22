@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 2 | 6 | 12 |
 | payload | 3 | 4 | 9 | 15 |
-| spacenews | 2 | 2 | 5 | 12 |
+| spacenews | 2 | 2 | 6 | 13 |
 | nyt | 0 | 0 | 5 | 11 |
 
 # Shown Order
@@ -4510,3 +4510,4 @@
 - **Dec 22, 09:36 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 10:12 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 22, 10:47 PM** - ESA Ends 2026 on a Path to Independence (payload)
+- **Dec 22, 11:22 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
