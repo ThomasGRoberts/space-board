@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 1 | 6 | 13 |
-| payload | 1 | 1 | 6 | 12 |
-| spacenews | 0 | 0 | 7 | 13 |
+| breaking_defense | 1 | 1 | 6 | 12 |
+| payload | 1 | 1 | 7 | 13 |
+| spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4493,3 +4493,4 @@
 - **Dec 22, 11:38 AM** - Today at 2pm ET: How can space-based intelligence better inform decisions on the ground? (breaking_defense)
 - **Dec 22, 12:12 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 12:47 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
+- **Dec 22, 01:22 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
