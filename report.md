@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 2 | 6 | 12 |
+| breaking_defense | 1 | 2 | 7 | 13 |
 | payload | 3 | 4 | 8 | 15 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 5 | 11 |
@@ -4511,3 +4511,4 @@
 - **Dec 22, 10:12 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
 - **Dec 22, 10:47 PM** - ESA Ends 2026 on a Path to Independence (payload)
 - **Dec 22, 11:22 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 22, 11:56 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
