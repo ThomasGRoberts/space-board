@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 1 | 5 | 12 |
+| breaking_defense | 0 | 1 | 6 | 13 |
 | payload | 2 | 3 | 8 | 14 |
 | spacenews | 1 | 1 | 7 | 13 |
 | nyt | 0 | 0 | 5 | 11 |
@@ -4497,3 +4497,4 @@
 - **Dec 22, 01:59 PM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 22, 02:33 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 22, 03:06 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 22, 03:42 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
