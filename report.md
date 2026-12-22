@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 1 | 7 | 13 |
 | payload | 1 | 1 | 6 | 12 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 0 | 0 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 13 |
 
 # Shown Order
@@ -4488,3 +4488,4 @@
 - **Dec 21, 11:36 PM** - Building at the Extremes: Manufacturing for a New Era of Spaceflight (payload)
 - **Dec 22, 12:12 AM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 22, 12:52 AM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 22, 01:26 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
