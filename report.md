@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 2 | 6 | 12 |
 | payload | 3 | 4 | 9 | 15 |
-| spacenews | 2 | 2 | 5 | 12 |
+| spacenews | 2 | 2 | 6 | 13 |
 | nyt | 0 | 0 | 5 | 11 |
 
 # Shown Order
@@ -4506,3 +4506,4 @@
 - **Dec 22, 07:12 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 22, 07:47 PM** - The changing landscape of military space (breaking_defense)
 - **Dec 22, 08:22 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
+- **Dec 22, 08:56 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
