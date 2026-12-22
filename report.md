@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 1 | 5 | 12 |
 | payload | 2 | 3 | 8 | 14 |
-| spacenews | 1 | 1 | 6 | 12 |
+| spacenews | 2 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4500,3 +4500,4 @@
 - **Dec 22, 03:42 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
 - **Dec 22, 04:18 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 04:52 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
+- **Dec 22, 05:28 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
