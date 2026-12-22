@@ -1,9 +1,35 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-21T00:02:28.699015+00:00",
-    "trigger_count": 4,
+    "last_run_datetime": "2026-12-22T00:02:41.570513+00:00",
+    "trigger_count": 5,
     "current_item_id": "7605a321005cdda02697bdb329c9eec9",
     "data": [
+        {
+            "id": "1fa06bb3807ac8605a9a263965f58b83",
+            "source": "breaking_defense",
+            "text": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
+            "source_link": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-21T14:36:54.892946Z",
+            "shown_at": [
+                "2026-12-21T14:36:55.602684Z",
+                "2026-12-21T16:56:56.524929Z",
+                "2026-12-21T19:17:22.251811Z"
+            ]
+        },
+        {
+            "id": "abbffd5e9e1892268d893cae7e60ee55",
+            "source": "payload",
+            "text": "2026 Wrapped: Orbital Data Centers",
+            "source_link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-21T13:57:00.351606Z",
+            "shown_at": [
+                "2026-12-21T13:57:01.069926Z"
+            ]
+        },
         {
             "id": "07f0d824a5950d9012fb6f4d5e698f61",
             "source": "payload",
@@ -9953,57 +9979,6 @@
                 "2026-07-16T22:24:21.167178Z",
                 "2026-07-17T00:19:36.155047Z",
                 "2026-07-17T14:04:41.304369Z"
-            ]
-        },
-        {
-            "id": "63faa8fe62097d25a91d076673ba4537",
-            "source": "spacenews",
-            "text": "Earth observation satellites pass telecom in European space industry sales",
-            "source_link": "https://spacenews.com/earth-observation-satellites-pass-telecom-in-european-space-industry-sales/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-10T18:45:00.787478Z",
-            "shown_at": [
-                "2026-07-10T18:45:01.859969Z",
-                "2026-07-13T07:19:41.762910Z"
-            ]
-        },
-        {
-            "id": "d209a85f992051f20e5f766528e09282",
-            "source": "spacenews",
-            "text": "China unveils members of state-backed commercial space consortium",
-            "source_link": "https://spacenews.com/china-unveils-members-of-state-backed-commercial-space-consortium/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-10T17:35:00.097153Z",
-            "shown_at": [
-                "2026-07-10T17:35:02.024174Z"
-            ]
-        },
-        {
-            "id": "abbffd5e9e1892268d893cae7e60ee55",
-            "source": "payload",
-            "text": "2026 Wrapped: Orbital Data Centers",
-            "source_link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-21T13:57:00.351606Z",
-            "shown_at": [
-                "2026-12-21T13:57:01.069926Z"
-            ]
-        },
-        {
-            "id": "1fa06bb3807ac8605a9a263965f58b83",
-            "source": "breaking_defense",
-            "text": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
-            "source_link": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-21T14:36:54.892946Z",
-            "shown_at": [
-                "2026-12-21T14:36:55.602684Z",
-                "2026-12-21T16:56:56.524929Z",
-                "2026-12-21T19:17:22.251811Z"
             ]
         }
     ]

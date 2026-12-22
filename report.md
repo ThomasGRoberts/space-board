@@ -2,15 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 1 | 7 | 13 |
 | breaking_defense | 1 | 1 | 6 | 13 |
+| payload | 1 | 1 | 7 | 13 |
 | spacenews | 0 | 0 | 6 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
-- **Jul 10, 05:35 PM** - China unveils members of state-backed commercial space consortium (spacenews)
-- **Jul 10, 06:45 PM** - Earth observation satellites pass telecom in European space industry sales (spacenews)
 - **Jul 11, 12:49 AM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
 - **Jul 11, 01:29 AM** - FCC approves first Reflect Orbital satellite (spacenews)
 - **Jul 11, 02:05 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
@@ -28,7 +26,6 @@
 - **Jul 13, 01:45 AM** - SpaceX gears up for Starship Flight 13 (spacenews)
 - **Jul 13, 02:24 AM** - What China’s Successful Rocket Launch Means for the Future of the Space Race (nyt)
 - **Jul 13, 04:15 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
-- **Jul 13, 07:19 AM** - Earth observation satellites pass telecom in European space industry sales (spacenews)
 - **Jul 13, 08:35 AM** - China lines up methalox Long March 10C as commercial workhorse after first booster recovery (spacenews)
 - **Jul 13, 10:19 AM** - F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry (nyt)
 - **Jul 13, 01:19 PM** - Reditus Space completes first reentry vehicle (spacenews)
