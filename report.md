@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 1 | 6 | 12 |
-| payload | 1 | 2 | 7 | 14 |
+| payload | 2 | 3 | 8 | 15 |
 | spacenews | 0 | 0 | 6 | 12 |
 | nyt | 0 | 0 | 6 | 12 |
 
@@ -4495,3 +4495,4 @@
 - **Dec 22, 12:47 PM** - Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities (spacenews)
 - **Dec 22, 01:22 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
 - **Dec 22, 01:59 PM** - 2026 Wrapped: Launch Crunch (payload)
+- **Dec 22, 02:33 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
