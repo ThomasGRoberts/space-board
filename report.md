@@ -5,7 +5,7 @@
 | breaking_defense | 0 | 1 | 6 | 12 |
 | payload | 2 | 3 | 8 | 14 |
 | spacenews | 1 | 1 | 6 | 13 |
-| nyt | 0 | 0 | 5 | 11 |
+| nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
@@ -4498,3 +4498,4 @@
 - **Dec 22, 02:33 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 22, 03:06 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 22, 03:42 PM** - SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting (breaking_defense)
+- **Dec 22, 04:18 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
