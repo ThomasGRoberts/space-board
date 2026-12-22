@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 1 | 6 | 12 |
-| payload | 2 | 3 | 7 | 14 |
+| payload | 2 | 3 | 8 | 15 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 6 | 12 |
 
@@ -4503,3 +4503,4 @@
 - **Dec 22, 05:28 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 22, 06:03 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 22, 06:39 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
+- **Dec 22, 07:12 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
