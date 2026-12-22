@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-22T00:02:41.570513+00:00",
-    "trigger_count": 6,
-    "current_item_id": "c53ccfcf34c715b7c0cd4dc454fed31f",
+    "trigger_count": 0,
+    "current_item_id": "71780a74f98ea371fcfe4f1328731c0d",
     "data": [
         {
             "id": "1fa06bb3807ac8605a9a263965f58b83",
@@ -10011,6 +10011,18 @@
             "fetched_datetime": "2026-12-22T14:33:23.883734Z",
             "shown_at": [
                 "2026-12-22T14:33:24.626940Z"
+            ]
+        },
+        {
+            "id": "71780a74f98ea371fcfe4f1328731c0d",
+            "source": "spacenews",
+            "text": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+            "source_link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T15:06:52.918279Z",
+            "shown_at": [
+                "2026-12-22T15:06:53.653859Z"
             ]
         }
     ]

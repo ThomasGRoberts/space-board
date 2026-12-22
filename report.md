@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 1 | 5 | 12 |
 | payload | 2 | 3 | 8 | 14 |
-| spacenews | 0 | 0 | 6 | 12 |
+| spacenews | 1 | 1 | 7 | 13 |
 | nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
@@ -4496,3 +4496,4 @@
 - **Dec 22, 01:22 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
 - **Dec 22, 01:59 PM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 22, 02:33 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
+- **Dec 22, 03:06 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
