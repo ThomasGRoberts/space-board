@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 2 | 6 | 13 |
-| payload | 3 | 4 | 8 | 14 |
+| payload | 3 | 4 | 9 | 15 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 5 | 11 |
 
@@ -4509,3 +4509,4 @@
 - **Dec 22, 08:56 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
 - **Dec 22, 09:36 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
 - **Dec 22, 10:12 PM** - Cerberus finalizes buy of Airbus US space business (breaking_defense)
+- **Dec 22, 10:47 PM** - ESA Ends 2026 on a Path to Independence (payload)
