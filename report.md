@@ -5,7 +5,7 @@
 | breaking_defense | 1 | 2 | 6 | 12 |
 | payload | 3 | 4 | 8 | 15 |
 | spacenews | 2 | 2 | 6 | 12 |
-| nyt | 0 | 0 | 5 | 11 |
+| nyt | 0 | 0 | 6 | 12 |
 
 # Shown Order
 
@@ -4507,3 +4507,4 @@
 - **Dec 22, 07:47 PM** - The changing landscape of military space (breaking_defense)
 - **Dec 22, 08:22 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
 - **Dec 22, 08:56 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
+- **Dec 22, 09:36 PM** - Broadway’s ‘Galileo’ Musical Will Close After Brief Run (nyt)
