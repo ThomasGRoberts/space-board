@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 4 | 9 | 15 |
-| breaking_defense | 1 | 2 | 6 | 12 |
+| breaking_defense | 1 | 2 | 7 | 13 |
 | spacenews | 2 | 2 | 6 | 13 |
 | nyt | 0 | 0 | 4 | 10 |
 
@@ -4473,3 +4473,4 @@
 - **Dec 22, 11:56 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 23, 12:32 AM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 23, 01:07 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
+- **Dec 23, 01:41 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
