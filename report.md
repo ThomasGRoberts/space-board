@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 3 | 4 | 9 | 16 |
-| breaking_defense | 1 | 2 | 7 | 13 |
+| payload | 2 | 4 | 8 | 16 |
+| breaking_defense | 1 | 1 | 8 | 13 |
 | spacenews | 2 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 3 | 9 |
 
@@ -4480,3 +4480,4 @@
 - **Dec 23, 12:47 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 23, 01:26 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 23, 02:02 PM** - 2026 Wrapped: Funding Boom (payload)
+- **Dec 23, 02:37 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
