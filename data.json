@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-23T00:02:40.224880+00:00",
-    "trigger_count": 6,
-    "current_item_id": "33dea34dd9bdab159d51c232fce17550",
+    "trigger_count": 0,
+    "current_item_id": "9db57554423e09a63181ba5a3a67315c",
     "data": [
         {
             "id": "db5b7900f5a4f37bddc20825c4a5ce26",
@@ -9985,6 +9985,18 @@
             "fetched_datetime": "2026-12-23T14:02:38.830538Z",
             "shown_at": [
                 "2026-12-23T14:02:39.862898Z"
+            ]
+        },
+        {
+            "id": "9db57554423e09a63181ba5a3a67315c",
+            "source": "breaking_defense",
+            "text": "In space, riding the (solar) storm: 2026 in review",
+            "source_link": "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-23T15:12:03.239378Z",
+            "shown_at": [
+                "2026-12-23T15:12:04.010148Z"
             ]
         }
     ]

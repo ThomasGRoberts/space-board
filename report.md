@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 2 | 4 | 8 | 16 |
-| breaking_defense | 1 | 1 | 8 | 13 |
+| breaking_defense | 2 | 2 | 9 | 14 |
 | spacenews | 1 | 2 | 6 | 13 |
 | nyt | 0 | 0 | 3 | 9 |
 
@@ -4481,3 +4481,4 @@
 - **Dec 23, 01:26 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
 - **Dec 23, 02:02 PM** - 2026 Wrapped: Funding Boom (payload)
 - **Dec 23, 02:37 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
+- **Dec 23, 03:12 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
