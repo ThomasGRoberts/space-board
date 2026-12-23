@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 2 | 4 | 8 | 16 |
-| breaking_defense | 2 | 2 | 8 | 14 |
+| breaking_defense | 2 | 2 | 9 | 14 |
 | spacenews | 1 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 2 | 8 |
 
@@ -4484,3 +4484,4 @@
 - **Dec 23, 03:12 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 23, 03:47 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 23, 04:22 PM** - 2026 Wrapped: Orbital Data Centers (payload)
+- **Dec 23, 04:57 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)

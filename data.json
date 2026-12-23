@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-23T00:02:40.224880+00:00",
-    "trigger_count": 6,
-    "current_item_id": "abbffd5e9e1892268d893cae7e60ee55",
+    "trigger_count": 0,
+    "current_item_id": "9db57554423e09a63181ba5a3a67315c",
     "data": [
         {
             "id": "db5b7900f5a4f37bddc20825c4a5ce26",
@@ -9998,7 +9998,8 @@
             "type": "news",
             "fetched_datetime": "2026-12-23T15:12:03.239378Z",
             "shown_at": [
-                "2026-12-23T15:12:04.010148Z"
+                "2026-12-23T15:12:04.010148Z",
+                "2026-12-23T16:57:17.035453Z"
             ]
         }
     ]
