@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 4 | 9 | 15 |
-| breaking_defense | 1 | 2 | 6 | 13 |
+| breaking_defense | 1 | 2 | 7 | 14 |
 | spacenews | 2 | 2 | 7 | 13 |
-| nyt | 0 | 0 | 4 | 10 |
+| nyt | 0 | 0 | 3 | 10 |
 
 # Shown Order
 
@@ -4476,3 +4476,4 @@
 - **Dec 23, 01:41 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 23, 11:02 AM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
 - **Dec 23, 11:36 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 23, 12:12 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
