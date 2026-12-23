@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 3 | 4 | 9 | 16 |
 | breaking_defense | 1 | 2 | 7 | 13 |
-| spacenews | 2 | 2 | 6 | 12 |
+| spacenews | 2 | 2 | 7 | 13 |
 | nyt | 0 | 0 | 4 | 10 |
 
 # Shown Order
@@ -4475,3 +4475,4 @@
 - **Dec 23, 01:07 AM** - The Space Industry’s Next Giant Leap Starts at Purdue (spacenews)
 - **Dec 23, 01:41 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 23, 11:02 AM** - Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (payload)
+- **Dec 23, 11:36 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
