@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 4 | 9 | 17 |
-| breaking_defense | 1 | 2 | 9 | 15 |
+| payload | 1 | 4 | 8 | 17 |
+| breaking_defense | 2 | 3 | 10 | 16 |
 | spacenews | 0 | 2 | 8 | 14 |
 | nyt | 0 | 0 | 0 | 5 |
 
@@ -4494,3 +4494,4 @@
 - **Dec 23, 09:02 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 23, 09:36 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
 - **Dec 23, 10:12 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
+- **Dec 23, 10:51 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
