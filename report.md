@@ -2,10 +2,10 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 4 | 8 | 16 |
+| payload | 1 | 4 | 9 | 17 |
 | breaking_defense | 1 | 2 | 9 | 15 |
 | spacenews | 0 | 2 | 8 | 14 |
-| nyt | 0 | 0 | 1 | 6 |
+| nyt | 0 | 0 | 0 | 6 |
 
 # Shown Order
 
@@ -4492,3 +4492,4 @@
 - **Dec 23, 07:52 PM** - 2026 Wrapped: Funding Boom (payload)
 - **Dec 23, 08:26 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 23, 09:02 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
+- **Dec 23, 09:36 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
