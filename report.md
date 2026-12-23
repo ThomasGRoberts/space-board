@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 3 | 4 | 8 | 14 |
+| payload | 3 | 4 | 9 | 15 |
 | breaking_defense | 1 | 2 | 6 | 13 |
 | spacenews | 2 | 2 | 6 | 12 |
 | nyt | 0 | 0 | 5 | 11 |
@@ -4471,3 +4471,4 @@
 - **Dec 22, 10:47 PM** - ESA Ends 2026 on a Path to Independence (payload)
 - **Dec 22, 11:22 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 22, 11:56 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
+- **Dec 23, 12:32 AM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
