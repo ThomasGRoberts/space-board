@@ -1,9 +1,83 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-22T00:02:41.570513+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-23T00:02:40.224880+00:00",
+    "trigger_count": 1,
     "current_item_id": "33dea34dd9bdab159d51c232fce17550",
     "data": [
+        {
+            "id": "db5b7900f5a4f37bddc20825c4a5ce26",
+            "source": "payload",
+            "text": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+            "source_link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T20:22:08.444454Z",
+            "shown_at": [
+                "2026-12-22T20:22:09.441778Z"
+            ]
+        },
+        {
+            "id": "588161788bc412210d40829608ddf528",
+            "source": "breaking_defense",
+            "text": "The changing landscape of military space",
+            "source_link": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T19:47:08.761289Z",
+            "shown_at": [
+                "2026-12-22T19:47:09.460021Z"
+            ]
+        },
+        {
+            "id": "d66be3205284e2dec0995fee3dfa601f",
+            "source": "spacenews",
+            "text": "Italian startup Space Industries maps growth plans for new factory",
+            "source_link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T17:28:48.479709Z",
+            "shown_at": [
+                "2026-12-22T17:28:49.423204Z"
+            ]
+        },
+        {
+            "id": "71780a74f98ea371fcfe4f1328731c0d",
+            "source": "spacenews",
+            "text": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+            "source_link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T15:06:52.918279Z",
+            "shown_at": [
+                "2026-12-22T15:06:53.653859Z",
+                "2026-12-22T23:22:01.068996Z"
+            ]
+        },
+        {
+            "id": "c53ccfcf34c715b7c0cd4dc454fed31f",
+            "source": "payload",
+            "text": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
+            "source_link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T14:33:23.883734Z",
+            "shown_at": [
+                "2026-12-22T14:33:24.626940Z",
+                "2026-12-22T19:12:06.158718Z"
+            ]
+        },
+        {
+            "id": "02aeae9bf84a5dca70dbfa860b47f8c5",
+            "source": "payload",
+            "text": "2026 Wrapped: Launch Crunch",
+            "source_link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-22T13:59:19.556920Z",
+            "shown_at": [
+                "2026-12-22T13:59:20.175831Z"
+            ]
+        },
         {
             "id": "1fa06bb3807ac8605a9a263965f58b83",
             "source": "breaking_defense",
@@ -9890,187 +9964,6 @@
             "shown_at": [
                 "2026-07-13T13:19:33.599417Z",
                 "2026-07-18T22:19:12.944805Z"
-            ]
-        },
-        {
-            "id": "c93c3209ca1b156c8c7b3cbc6e3070f1",
-            "source": "spacenews",
-            "text": "China lines up methalox Long March 10C as commercial workhorse after first booster recovery",
-            "source_link": "https://spacenews.com/china-lines-up-methalox-long-march-10c-as-commercial-workhorse-after-first-booster-recovery/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T08:35:15.785935Z",
-            "shown_at": [
-                "2026-07-13T08:35:17.572949Z",
-                "2026-07-13T19:09:31.036365Z",
-                "2026-07-18T20:34:57.354894Z"
-            ]
-        },
-        {
-            "id": "b4056fb6cf047459d38ebb82f9a7d6be",
-            "source": "spacenews",
-            "text": "SpaceX gears up for Starship Flight 13",
-            "source_link": "https://spacenews.com/spacex-gears-up-for-starship-flight-13/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T01:45:13.749471Z",
-            "shown_at": [
-                "2026-07-13T01:45:14.354224Z",
-                "2026-07-19T14:14:31.318811Z"
-            ]
-        },
-        {
-            "id": "4b5eadcc7c6dfc36d66c5293c60082cc",
-            "source": "spacenews",
-            "text": "Parabilis tests propulsion system for maneuverable cubesats",
-            "source_link": "https://spacenews.com/parabilis-tests-propulsion-system-for-maneuverable-cubesats/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-11T13:39:54.581488Z",
-            "shown_at": [
-                "2026-07-11T13:39:57.222633Z",
-                "2026-07-17T17:05:04.803489Z"
-            ]
-        },
-        {
-            "id": "65db498ecaca2ea23aa3e476cd4dc1d9",
-            "source": "spacenews",
-            "text": "FCC approves first Reflect Orbital satellite",
-            "source_link": "https://spacenews.com/fcc-approves-first-reflect-orbital-satellite/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-11T01:29:24.398711Z",
-            "shown_at": [
-                "2026-07-11T01:29:25.233521Z",
-                "2026-07-16T03:24:59.009397Z",
-                "2026-07-17T18:49:46.881788Z"
-            ]
-        },
-        {
-            "id": "748cc6f29f7d0d9780f95a703259f0f6",
-            "source": "nyt",
-            "text": "F.C.C. Approves Test of Space Mirror to Light Night Sky Despite Outcry",
-            "source_link": "https://www.nytimes.com/2026/07/10/climate/fcc-space-mirror.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-11T00:49:23.968296Z",
-            "shown_at": [
-                "2026-07-11T02:05:17.820091Z",
-                "2026-07-11T03:54:58.124462Z",
-                "2026-07-11T09:24:47.709220Z",
-                "2026-07-11T23:49:29.263476Z",
-                "2026-07-12T10:59:38.625392Z",
-                "2026-07-13T04:15:11.483395Z",
-                "2026-07-13T10:19:36.796035Z",
-                "2026-07-14T04:39:33.910654Z",
-                "2026-07-14T20:05:32.094471Z",
-                "2026-07-14T21:55:01.945842Z",
-                "2026-07-15T05:09:24.603702Z",
-                "2026-07-15T15:15:16.123756Z",
-                "2026-07-16T09:28:49.943273Z",
-                "2026-07-17T02:09:23.661542Z",
-                "2026-07-17T07:34:56.608852Z",
-                "2026-07-17T18:14:07.841463Z",
-                "2026-07-17T21:44:59.620797Z"
-            ]
-        },
-        {
-            "id": "29a07036680aeed78df0f5b32bbccdf2",
-            "source": "nyt",
-            "text": "What China’s Successful Rocket Launch Means for the Future of the Space Race",
-            "source_link": "https://www.nytimes.com/2026/07/10/science/china-space-race.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-11T00:49:23.968257Z",
-            "shown_at": [
-                "2026-07-11T00:49:25.911400Z",
-                "2026-07-11T05:45:03.252900Z",
-                "2026-07-11T07:35:05.816668Z",
-                "2026-07-12T01:39:27.836144Z",
-                "2026-07-12T12:44:57.879767Z",
-                "2026-07-12T18:15:04.340019Z",
-                "2026-07-12T20:05:29.639599Z",
-                "2026-07-13T02:24:56.285560Z",
-                "2026-07-13T23:44:58.036568Z",
-                "2026-07-16T11:25:08.659870Z",
-                "2026-07-16T19:54:42.689343Z",
-                "2026-07-16T22:24:21.167178Z",
-                "2026-07-17T00:19:36.155047Z",
-                "2026-07-17T14:04:41.304369Z"
-            ]
-        },
-        {
-            "id": "02aeae9bf84a5dca70dbfa860b47f8c5",
-            "source": "payload",
-            "text": "2026 Wrapped: Launch Crunch",
-            "source_link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T13:59:19.556920Z",
-            "shown_at": [
-                "2026-12-22T13:59:20.175831Z"
-            ]
-        },
-        {
-            "id": "c53ccfcf34c715b7c0cd4dc454fed31f",
-            "source": "payload",
-            "text": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-            "source_link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T14:33:23.883734Z",
-            "shown_at": [
-                "2026-12-22T14:33:24.626940Z",
-                "2026-12-22T19:12:06.158718Z"
-            ]
-        },
-        {
-            "id": "71780a74f98ea371fcfe4f1328731c0d",
-            "source": "spacenews",
-            "text": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
-            "source_link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T15:06:52.918279Z",
-            "shown_at": [
-                "2026-12-22T15:06:53.653859Z",
-                "2026-12-22T23:22:01.068996Z"
-            ]
-        },
-        {
-            "id": "d66be3205284e2dec0995fee3dfa601f",
-            "source": "spacenews",
-            "text": "Italian startup Space Industries maps growth plans for new factory",
-            "source_link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T17:28:48.479709Z",
-            "shown_at": [
-                "2026-12-22T17:28:49.423204Z"
-            ]
-        },
-        {
-            "id": "588161788bc412210d40829608ddf528",
-            "source": "breaking_defense",
-            "text": "The changing landscape of military space",
-            "source_link": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T19:47:08.761289Z",
-            "shown_at": [
-                "2026-12-22T19:47:09.460021Z"
-            ]
-        },
-        {
-            "id": "db5b7900f5a4f37bddc20825c4a5ce26",
-            "source": "payload",
-            "text": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
-            "source_link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-22T20:22:08.444454Z",
-            "shown_at": [
-                "2026-12-22T20:22:09.441778Z"
             ]
         }
     ]
