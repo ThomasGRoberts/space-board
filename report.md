@@ -3,9 +3,9 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 2 | 4 | 9 | 17 |
-| breaking_defense | 2 | 2 | 8 | 14 |
+| breaking_defense | 2 | 2 | 9 | 15 |
 | spacenews | 0 | 2 | 7 | 13 |
-| nyt | 0 | 0 | 2 | 7 |
+| nyt | 0 | 0 | 1 | 7 |
 
 # Shown Order
 
@@ -4487,3 +4487,4 @@
 - **Dec 23, 04:57 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 23, 05:32 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 23, 06:06 PM** - 2026 Wrapped: Launch Crunch (payload)
+- **Dec 23, 06:41 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
