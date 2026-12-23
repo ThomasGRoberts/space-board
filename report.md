@@ -4479,3 +4479,4 @@
 - **Dec 23, 12:12 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 23, 12:47 PM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 23, 01:26 PM** - MVPCU: The Game-Changing Centralized Power Conditioning Unit (spacenews)
+- **Dec 23, 02:02 PM** - 2026 Wrapped: Funding Boom (payload)
