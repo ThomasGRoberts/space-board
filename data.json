@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-24T00:02:29.331645+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d2b5cab122b93fd2154b5d7653f2f18f",
+    "trigger_count": 0,
+    "current_item_id": "6a0aa58a7762a4f98adecc8376e8856b",
     "data": [
         {
             "id": "b5906004caf174b4c2693d9b242818b3",
@@ -10002,6 +10002,18 @@
             "fetched_datetime": "2026-12-24T01:46:57.840408Z",
             "shown_at": [
                 "2026-12-24T01:46:58.552863Z"
+            ]
+        },
+        {
+            "id": "6a0aa58a7762a4f98adecc8376e8856b",
+            "source": "payload",
+            "text": "Top 5 of 2026: National Security",
+            "source_link": "https://payloadspace.com/top-5-of-2026-national-security/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-24T13:57:11.689929Z",
+            "shown_at": [
+                "2026-12-24T13:57:12.387879Z"
             ]
         }
     ]
