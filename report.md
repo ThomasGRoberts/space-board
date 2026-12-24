@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 3 | 10 | 16 |
 | payload | 1 | 4 | 8 | 17 |
-| spacenews | 0 | 2 | 8 | 14 |
+| spacenews | 0 | 2 | 8 | 15 |
 | nyt | 0 | 0 | 0 | 4 |
 
 # Shown Order
@@ -4491,3 +4491,4 @@
 - **Dec 23, 11:26 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 24, 12:02 AM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 24, 12:37 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
+- **Dec 24, 01:12 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
