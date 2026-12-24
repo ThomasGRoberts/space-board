@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 3 | 4 | 10 | 19 |
+| breaking_defense | 3 | 4 | 9 | 18 |
 | payload | 1 | 2 | 8 | 17 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4512,3 +4512,4 @@
 - **Dec 24, 08:26 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 24, 09:02 PM** - 2026 Wrapped: Funding Boom (payload)
 - **Dec 24, 09:36 PM** - The changing landscape of military space (breaking_defense)
+- **Dec 24, 10:12 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
