@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 4 | 9 | 17 |
+| breaking_defense | 3 | 5 | 10 | 18 |
 | payload | 1 | 3 | 9 | 17 |
 | spacenews | 0 | 1 | 8 | 15 |
 | nyt | 0 | 0 | 0 | 3 |
@@ -4502,3 +4502,4 @@
 - **Dec 24, 02:32 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 24, 03:07 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
 - **Dec 24, 03:41 PM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
+- **Dec 24, 04:17 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)

@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-24T00:02:29.331645+00:00",
-    "trigger_count": 6,
-    "current_item_id": "5a06d50a9d23a892554ad100b327fef8",
+    "trigger_count": 0,
+    "current_item_id": "d28e41bc0165f66b1afe96a9476f93de",
     "data": [
         {
             "id": "b5906004caf174b4c2693d9b242818b3",
@@ -10017,6 +10017,18 @@
             "fetched_datetime": "2026-12-24T13:57:11.689929Z",
             "shown_at": [
                 "2026-12-24T13:57:12.387879Z"
+            ]
+        },
+        {
+            "id": "d28e41bc0165f66b1afe96a9476f93de",
+            "source": "breaking_defense",
+            "text": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
+            "source_link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-24T16:17:15.134125Z",
+            "shown_at": [
+                "2026-12-24T16:17:15.839403Z"
             ]
         }
     ]
