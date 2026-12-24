@@ -2,16 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 4 | 8 | 16 |
 | breaking_defense | 2 | 3 | 9 | 16 |
+| payload | 1 | 4 | 9 | 17 |
 | spacenews | 0 | 2 | 8 | 14 |
 | nyt | 0 | 0 | 0 | 5 |
 
 # Shown Order
 
-- **Jul 13, 01:19 PM** - Reditus Space completes first reentry vehicle (spacenews)
-- **Jul 13, 02:06 PM** - Voyager completes acquisition of Astrobotic (spacenews)
-- **Jul 13, 02:50 PM** - Getting ready for lunar planetary defense (spacenews)
 - **Jul 13, 03:29 PM** - Accel and Prosus backed QOSMIC raises $3.33 Million to Build Optical Ground Stations for the Orbital Data Economy (spacenews)
 - **Jul 13, 04:05 PM** - Space tag: Jackal, Puma spacecraft to chase each other Victus Haze demo (breaking_defense)
 - **Jul 13, 04:45 PM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
@@ -60,7 +57,6 @@
 - **Jul 16, 01:29 AM** - Space acquisition and NRO picks face SASC (spacenews)
 - **Jul 16, 02:45 AM** - Space tag: Jackal, Puma spacecraft to chase each other Victus Haze demo (breaking_defense)
 - **Jul 16, 04:39 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
-- **Jul 16, 05:15 AM** - Voyager completes acquisition of Astrobotic (spacenews)
 - **Jul 16, 06:29 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 16, 07:05 AM** - Swissto12 raises $70 million to accelerate small GEO satellite production (spacenews)
 - **Jul 16, 08:19 AM** - Space tag: Jackal, Puma spacecraft to chase each other Victus Haze demo (breaking_defense)
@@ -149,13 +145,11 @@
 - **Jul 18, 07:59 PM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
 - **Jul 18, 09:09 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 18, 09:44 PM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
-- **Jul 18, 10:19 PM** - Reditus Space completes first reentry vehicle (spacenews)
 - **Jul 18, 10:54 PM** - Schiess likely to sail through Space Force chief confirmation (breaking_defense)
 - **Jul 18, 11:28 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 19, 12:05 AM** - Office of Space Commerce makes its case for mission authorization (spacenews)
 - **Jul 19, 12:39 AM** - The Space Force faces growing pains. Here’s how the next chief can help. (breaking_defense)
 - **Jul 19, 01:14 AM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
-- **Jul 19, 01:49 AM** - Getting ready for lunar planetary defense (spacenews)
 - **Jul 19, 02:24 AM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 19, 02:59 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 19, 03:34 AM** - SpaceX’s only problem is finding more space to work with (spacenews)
@@ -164,7 +158,6 @@
 - **Jul 19, 05:19 AM** - Trump’s pick to lead Space Force defends plan to more than double budget (spacenews)
 - **Jul 19, 05:54 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 19, 06:29 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
-- **Jul 19, 07:04 AM** - Voyager completes acquisition of Astrobotic (spacenews)
 - **Jul 19, 07:39 AM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 19, 08:14 AM** - A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy (nyt)
 - **Jul 19, 08:49 AM** - Space acquisition and NRO picks face SASC (spacenews)
@@ -4496,3 +4489,4 @@
 - **Dec 23, 10:12 PM** - Rocket Lab wraps up Iridium buy, solidifying vertical integration push (breaking_defense)
 - **Dec 23, 10:51 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 23, 11:26 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 24, 12:02 AM** - 2026 Wrapped: Launch Crunch (payload)
