@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 5 | 9 | 18 |
-| payload | 1 | 3 | 8 | 17 |
-| spacenews | 0 | 0 | 9 | 16 |
+| payload | 1 | 3 | 9 | 17 |
+| spacenews | 0 | 0 | 8 | 16 |
 | nyt | 0 | 0 | 0 | 1 |
 
 # Shown Order
@@ -4507,3 +4507,4 @@
 - **Dec 24, 05:26 PM** - Top 5 of 2026: National Security (payload)
 - **Dec 24, 06:02 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 24, 06:37 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 24, 07:17 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
