@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 5 | 10 | 18 |
 | payload | 1 | 3 | 8 | 17 |
-| spacenews | 0 | 1 | 8 | 15 |
+| spacenews | 0 | 1 | 9 | 16 |
 | nyt | 0 | 0 | 0 | 2 |
 
 # Shown Order
@@ -4503,3 +4503,4 @@
 - **Dec 24, 03:07 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
 - **Dec 24, 03:41 PM** - NASA Shares Details of its Moon Base Buildout Plan (payload)
 - **Dec 24, 04:17 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 24, 04:51 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
