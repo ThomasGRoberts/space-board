@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 10 | 18 |
 | payload | 1 | 3 | 8 | 16 |
-| spacenews | 0 | 2 | 8 | 15 |
+| spacenews | 0 | 1 | 9 | 15 |
 | nyt | 0 | 0 | 0 | 3 |
 
 # Shown Order
@@ -4500,3 +4500,4 @@
 - **Dec 24, 01:22 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
 - **Dec 24, 01:57 PM** - Top 5 of 2026: National Security (payload)
 - **Dec 24, 02:32 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
+- **Dec 24, 03:07 PM** - Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission (spacenews)
