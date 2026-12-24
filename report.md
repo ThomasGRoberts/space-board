@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 3 | 9 | 16 |
+| breaking_defense | 3 | 4 | 10 | 17 |
 | payload | 1 | 4 | 8 | 17 |
 | spacenews | 0 | 2 | 8 | 14 |
 | nyt | 0 | 0 | 0 | 4 |
@@ -4492,3 +4492,4 @@
 - **Dec 24, 12:02 AM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 24, 12:37 AM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 24, 01:12 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 24, 01:46 AM** - SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
