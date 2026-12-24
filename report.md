@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 10 | 18 |
 | payload | 1 | 2 | 8 | 16 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 1 |
 
 # Shown Order
@@ -4509,3 +4509,4 @@
 - **Dec 24, 06:37 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 24, 07:17 PM** - Democrats Question SpaceX Favoritism in Rural Broadband Program (payload)
 - **Dec 24, 07:51 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 24, 08:26 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
