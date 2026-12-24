@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 10 | 17 |
 | payload | 1 | 4 | 8 | 17 |
-| spacenews | 0 | 2 | 8 | 14 |
+| spacenews | 0 | 2 | 9 | 15 |
 | nyt | 0 | 0 | 0 | 4 |
 
 # Shown Order
@@ -4494,3 +4494,4 @@
 - **Dec 24, 01:12 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 24, 01:46 AM** - SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 24, 11:02 AM** - 2026 Wrapped: Orbital Data Centers (payload)
+- **Dec 24, 11:36 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
