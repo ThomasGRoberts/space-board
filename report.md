@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 2 | 4 | 9 | 19 |
 | payload | 1 | 2 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4515,3 +4515,4 @@
 - **Dec 24, 10:12 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 24, 10:46 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 24, 11:22 PM** - SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
+- **Dec 24, 11:56 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
