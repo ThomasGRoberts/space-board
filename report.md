@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 3 | 4 | 10 | 17 |
 | payload | 1 | 4 | 8 | 18 |
-| spacenews | 0 | 2 | 8 | 14 |
+| spacenews | 0 | 2 | 9 | 15 |
 | nyt | 0 | 0 | 0 | 3 |
 
 # Shown Order
@@ -4497,3 +4497,4 @@
 - **Dec 24, 11:36 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 24, 12:12 PM** - Russia’s refusal to register military satellites raises concerns over space law (breaking_defense)
 - **Dec 24, 12:47 PM** - 2026 Wrapped: Orbital Data Centers (payload)
+- **Dec 24, 01:22 PM** - Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem (spacenews)
