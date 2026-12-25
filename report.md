@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 3 | 9 | 18 |
-| payload | 1 | 2 | 9 | 17 |
+| payload | 1 | 2 | 9 | 18 |
 | spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4489,3 +4489,4 @@
 - **Dec 25, 03:42 PM** - 2026 Wrapped: Orbital Data Centers (payload)
 - **Dec 25, 04:17 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 25, 04:51 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 25, 05:26 PM** - 2026 Wrapped: Launch Crunch (payload)
