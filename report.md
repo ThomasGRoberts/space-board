@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 3 | 8 | 18 |
+| breaking_defense | 0 | 3 | 9 | 19 |
 | payload | 1 | 2 | 9 | 17 |
 | spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4488,3 +4488,4 @@
 - **Dec 25, 03:07 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 25, 03:42 PM** - 2026 Wrapped: Orbital Data Centers (payload)
 - **Dec 25, 04:17 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 25, 04:51 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
