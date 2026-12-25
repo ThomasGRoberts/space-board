@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 2 | 4 | 9 | 19 |
+| breaking_defense | 2 | 4 | 9 | 18 |
 | payload | 1 | 2 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4477,3 +4477,4 @@
 - **Dec 24, 11:56 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 25, 12:32 AM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 25, 01:07 AM** - The changing landscape of military space (breaking_defense)
+- **Dec 25, 01:42 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
