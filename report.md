@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 3 | 9 | 18 |
 | payload | 1 | 2 | 9 | 18 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4493,3 +4493,4 @@
 - **Dec 25, 06:02 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 25, 06:36 PM** - The changing landscape of military space (breaking_defense)
 - **Dec 25, 07:12 PM** - Top 5 of 2026: National Security (payload)
+- **Dec 25, 07:47 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
