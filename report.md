@@ -4478,3 +4478,4 @@
 - **Dec 25, 12:32 AM** - LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ (payload)
 - **Dec 25, 01:07 AM** - The changing landscape of military space (breaking_defense)
 - **Dec 25, 01:42 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 25, 11:02 AM** - 2026 Wrapped: Orbital Data Centers (payload)
