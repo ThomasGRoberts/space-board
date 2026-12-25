@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 3 | 9 | 18 |
 | payload | 1 | 2 | 9 | 18 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4496,3 +4496,4 @@
 - **Dec 25, 07:47 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 25, 08:21 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 25, 08:56 PM** - 2026 Wrapped: Launch Crunch (payload)
+- **Dec 25, 09:32 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
