@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-25T00:02:45.840829+00:00",
-    "trigger_count": 6,
-    "current_item_id": "d28e41bc0165f66b1afe96a9476f93de",
+    "trigger_count": 0,
+    "current_item_id": "ca58f915dff9073bc61096bc6e14c8c8",
     "data": [
         {
             "id": "d28e41bc0165f66b1afe96a9476f93de",
@@ -9976,6 +9976,18 @@
             "shown_at": [
                 "2026-07-13T19:49:33.052891Z",
                 "2026-07-14T08:59:29.199226Z"
+            ]
+        },
+        {
+            "id": "ca58f915dff9073bc61096bc6e14c8c8",
+            "source": "payload",
+            "text": "Top 5 of 2026: Lunar",
+            "source_link": "https://payloadspace.com/top-5-of-2026-lunar/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-25T13:56:51.554642Z",
+            "shown_at": [
+                "2026-12-25T13:56:52.370608Z"
             ]
         }
     ]
