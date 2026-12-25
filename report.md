@@ -4481,3 +4481,4 @@
 - **Dec 25, 11:02 AM** - 2026 Wrapped: Orbital Data Centers (payload)
 - **Dec 25, 11:37 AM** - The changing landscape of military space (breaking_defense)
 - **Dec 25, 12:12 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 25, 12:47 PM** - 2026 Wrapped: Launch Crunch (payload)
