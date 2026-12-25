@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 3 | 9 | 18 |
-| payload | 1 | 2 | 9 | 17 |
+| payload | 1 | 2 | 9 | 18 |
 | spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4486,3 +4486,4 @@
 - **Dec 25, 01:56 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 25, 02:32 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 25, 03:07 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
+- **Dec 25, 03:42 PM** - 2026 Wrapped: Orbital Data Centers (payload)
