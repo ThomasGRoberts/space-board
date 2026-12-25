@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 2 | 9 | 17 |
 | payload | 1 | 2 | 9 | 18 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4499,3 +4499,4 @@
 - **Dec 25, 09:32 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 25, 10:06 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 25, 10:42 PM** - 2026 Wrapped: Launch Crunch (payload)
+- **Dec 25, 11:18 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
