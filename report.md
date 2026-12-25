@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 4 | 9 | 19 |
+| breaking_defense | 1 | 4 | 8 | 19 |
 | payload | 1 | 2 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4480,3 +4480,4 @@
 - **Dec 25, 01:42 AM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 25, 11:02 AM** - 2026 Wrapped: Orbital Data Centers (payload)
 - **Dec 25, 11:37 AM** - The changing landscape of military space (breaking_defense)
+- **Dec 25, 12:12 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
