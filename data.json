@@ -1,9 +1,48 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-24T00:02:29.331645+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-25T00:02:45.840829+00:00",
+    "trigger_count": 1,
     "current_item_id": "d66be3205284e2dec0995fee3dfa601f",
     "data": [
+        {
+            "id": "d28e41bc0165f66b1afe96a9476f93de",
+            "source": "breaking_defense",
+            "text": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
+            "source_link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-24T16:17:15.134125Z",
+            "shown_at": [
+                "2026-12-24T16:17:15.839403Z",
+                "2026-12-24T19:51:55.821186Z"
+            ]
+        },
+        {
+            "id": "6a0aa58a7762a4f98adecc8376e8856b",
+            "source": "payload",
+            "text": "Top 5 of 2026: National Security",
+            "source_link": "https://payloadspace.com/top-5-of-2026-national-security/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-24T13:57:11.689929Z",
+            "shown_at": [
+                "2026-12-24T13:57:12.387879Z",
+                "2026-12-24T17:26:36.100282Z"
+            ]
+        },
+        {
+            "id": "325079392360de5b74c583fc7ab9e30d",
+            "source": "breaking_defense",
+            "text": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+            "source_link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-24T01:46:57.840408Z",
+            "shown_at": [
+                "2026-12-24T01:46:58.552863Z",
+                "2026-12-24T23:22:04.693627Z"
+            ]
+        },
         {
             "id": "b5906004caf174b4c2693d9b242818b3",
             "source": "breaking_defense",
@@ -9929,119 +9968,6 @@
             "shown_at": [
                 "2026-07-13T19:49:33.052891Z",
                 "2026-07-14T08:59:29.199226Z"
-            ]
-        },
-        {
-            "id": "02c161e1ed288fa9d0416928f9c5d780",
-            "source": "nyt",
-            "text": "A Sweet Surprise: Scientists Find Sugar Deep in Our Galaxy",
-            "source_link": "https://www.nytimes.com/2026/07/13/science/space/sugar-milky-way.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T16:45:17.851873Z",
-            "shown_at": [
-                "2026-07-13T16:45:18.725647Z",
-                "2026-07-13T21:05:34.114759Z",
-                "2026-07-14T13:15:13.716621Z",
-                "2026-07-14T15:44:32.103167Z",
-                "2026-07-15T03:19:29.569392Z",
-                "2026-07-15T16:59:27.718313Z",
-                "2026-07-15T20:45:17.587070Z",
-                "2026-07-15T22:35:19.124291Z",
-                "2026-07-16T16:19:14.246846Z",
-                "2026-07-17T05:44:44.076130Z",
-                "2026-07-17T15:54:48.190011Z",
-                "2026-07-18T17:39:23.095895Z",
-                "2026-07-18T19:59:18.002687Z",
-                "2026-07-18T21:44:30.758885Z",
-                "2026-07-19T01:14:37.713216Z",
-                "2026-07-19T08:14:41.754729Z",
-                "2026-07-19T11:49:30.111589Z",
-                "2026-07-19T18:59:31.073433Z",
-                "2026-07-19T22:29:34.126048Z",
-                "2026-07-20T04:24:31.566532Z",
-                "2026-07-20T06:13:49.774845Z",
-                "2026-07-20T08:04:55.732168Z",
-                "2026-07-20T09:54:39.308373Z"
-            ]
-        },
-        {
-            "id": "6c2f984a8850b83a49c00531a6f9b4c2",
-            "source": "breaking_defense",
-            "text": "Space tag: Jackal, Puma spacecraft to chase each other Victus Haze demo",
-            "source_link": "https://breakingdefense.com/2026/07/space-tag-jackal-puma-spacecraft-to-chase-each-other-victus-haze-demo/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T16:05:32.717629Z",
-            "shown_at": [
-                "2026-07-13T16:05:35.310480Z",
-                "2026-07-13T17:59:12.523860Z",
-                "2026-07-14T16:19:29.511485Z",
-                "2026-07-16T02:45:17.096638Z",
-                "2026-07-16T08:19:22.981107Z",
-                "2026-07-16T18:39:31.383814Z",
-                "2026-07-17T01:34:42.545982Z",
-                "2026-07-17T03:19:32.148317Z",
-                "2026-07-17T12:54:50.284512Z",
-                "2026-07-18T02:29:19.480157Z",
-                "2026-07-18T19:24:40.405218Z",
-                "2026-07-19T21:54:27.622379Z",
-                "2026-07-19T23:39:09.633493Z",
-                "2026-07-20T03:49:23.622832Z",
-                "2026-07-20T12:49:33.325837Z",
-                "2026-07-20T14:34:40.360630Z"
-            ]
-        },
-        {
-            "id": "d5f2fd212ffa59582c58d2bdb53186e3",
-            "source": "spacenews",
-            "text": "Accel and Prosus backed QOSMIC raises $3.33 Million to Build Optical Ground Stations for the Orbital Data Economy",
-            "source_link": "https://spacenews.com/accel-and-prosus-backed-qosmic-raises-3-33-million-to-build-optical-ground-stations-for-the-orbital-data-economy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T15:29:27.211066Z",
-            "shown_at": [
-                "2026-07-13T15:29:28.349006Z",
-                "2026-07-20T15:09:20.458076Z"
-            ]
-        },
-        {
-            "id": "325079392360de5b74c583fc7ab9e30d",
-            "source": "breaking_defense",
-            "text": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
-            "source_link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-24T01:46:57.840408Z",
-            "shown_at": [
-                "2026-12-24T01:46:58.552863Z",
-                "2026-12-24T23:22:04.693627Z"
-            ]
-        },
-        {
-            "id": "6a0aa58a7762a4f98adecc8376e8856b",
-            "source": "payload",
-            "text": "Top 5 of 2026: National Security",
-            "source_link": "https://payloadspace.com/top-5-of-2026-national-security/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-24T13:57:11.689929Z",
-            "shown_at": [
-                "2026-12-24T13:57:12.387879Z",
-                "2026-12-24T17:26:36.100282Z"
-            ]
-        },
-        {
-            "id": "d28e41bc0165f66b1afe96a9476f93de",
-            "source": "breaking_defense",
-            "text": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
-            "source_link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-24T16:17:15.134125Z",
-            "shown_at": [
-                "2026-12-24T16:17:15.839403Z",
-                "2026-12-24T19:51:55.821186Z"
             ]
         }
     ]
