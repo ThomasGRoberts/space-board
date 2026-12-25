@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 4 | 8 | 18 |
+| breaking_defense | 1 | 4 | 9 | 19 |
 | payload | 1 | 2 | 9 | 17 |
 | spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4485,3 +4485,4 @@
 - **Dec 25, 01:22 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 25, 01:56 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 25, 02:32 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 25, 03:07 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
