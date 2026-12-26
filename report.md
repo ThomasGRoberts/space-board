@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 2 | 9 | 18 |
 | breaking_defense | 0 | 1 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4506,3 +4506,4 @@
 - **Dec 26, 11:36 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 12:12 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 26, 12:46 PM** - 2026 Wrapped: Funding Boom (payload)
+- **Dec 26, 01:21 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
