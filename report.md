@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 9 | 18 |
+| payload | 1 | 2 | 10 | 19 |
 | breaking_defense | 0 | 1 | 9 | 17 |
 | spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4505,3 +4505,4 @@
 - **Dec 26, 11:02 AM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
 - **Dec 26, 11:36 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 12:12 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
+- **Dec 26, 12:46 PM** - 2026 Wrapped: Funding Boom (payload)
