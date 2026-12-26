@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 9 | 18 |
 | breaking_defense | 0 | 0 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4512,3 +4512,4 @@
 - **Dec 26, 03:07 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 03:42 PM** - The changing landscape of military space (breaking_defense)
 - **Dec 26, 04:17 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
+- **Dec 26, 04:51 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
