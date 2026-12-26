@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 1 | 8 | 17 |
+| payload | 0 | 1 | 9 | 18 |
 | breaking_defense | 0 | 1 | 9 | 18 |
 | spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4511,3 +4511,4 @@
 - **Dec 26, 02:32 PM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 26, 03:07 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 03:42 PM** - The changing landscape of military space (breaking_defense)
+- **Dec 26, 04:17 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
