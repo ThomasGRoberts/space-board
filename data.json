@@ -1,9 +1,21 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-25T00:02:45.840829+00:00",
-    "trigger_count": 1,
+    "last_run_datetime": "2026-12-26T00:02:10.902902+00:00",
+    "trigger_count": 2,
     "current_item_id": "9db57554423e09a63181ba5a3a67315c",
     "data": [
+        {
+            "id": "ca58f915dff9073bc61096bc6e14c8c8",
+            "source": "payload",
+            "text": "Top 5 of 2026: Lunar",
+            "source_link": "https://payloadspace.com/top-5-of-2026-lunar/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-25T13:56:51.554642Z",
+            "shown_at": [
+                "2026-12-25T13:56:52.370608Z"
+            ]
+        },
         {
             "id": "d28e41bc0165f66b1afe96a9476f93de",
             "source": "breaking_defense",
@@ -9980,31 +9992,6 @@
                 "2026-07-17T04:29:20.811118Z",
                 "2026-07-17T12:14:41.821910Z",
                 "2026-07-17T15:14:52.435032Z"
-            ]
-        },
-        {
-            "id": "37477ed356bf27f09760ea244612dffb",
-            "source": "spacenews",
-            "text": "Poland to host new ESA center as government boosts investments in space",
-            "source_link": "https://spacenews.com/poland-to-host-new-esa-center-as-government-boosts-investments-in-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T19:49:31.957724Z",
-            "shown_at": [
-                "2026-07-13T19:49:33.052891Z",
-                "2026-07-14T08:59:29.199226Z"
-            ]
-        },
-        {
-            "id": "ca58f915dff9073bc61096bc6e14c8c8",
-            "source": "payload",
-            "text": "Top 5 of 2026: Lunar",
-            "source_link": "https://payloadspace.com/top-5-of-2026-lunar/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-25T13:56:51.554642Z",
-            "shown_at": [
-                "2026-12-25T13:56:52.370608Z"
             ]
         }
     ]

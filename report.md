@@ -2,19 +2,17 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 2 | 9 | 18 |
 | payload | 1 | 2 | 9 | 18 |
-| spacenews | 0 | 0 | 9 | 17 |
+| breaking_defense | 0 | 2 | 9 | 18 |
+| spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
 
-- **Jul 13, 07:49 PM** - Poland to host new ESA center as government boosts investments in space (spacenews)
 - **Jul 13, 09:45 PM** - L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network (spacenews)
 - **Jul 13, 10:24 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 13, 11:05 PM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 14, 12:25 AM** - Flexell Space raises $20 Million in Series A round (spacenews)
-- **Jul 14, 08:59 AM** - Poland to host new ESA center as government boosts investments in space (spacenews)
 - **Jul 14, 12:24 PM** - U.K. government preparing to release new space strategy (spacenews)
 - **Jul 14, 01:49 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 14, 03:05 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
