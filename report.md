@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 2 | 9 | 18 |
 | breaking_defense | 0 | 1 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4503,3 +4503,4 @@
 - **Dec 26, 01:02 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 01:36 AM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 26, 11:02 AM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
+- **Dec 26, 11:36 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
