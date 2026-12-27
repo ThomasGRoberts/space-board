@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 0 | 9 | 18 |
-| breaking_defense | 0 | 0 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| payload | 0 | 0 | 9 | 17 |
+| breaking_defense | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4536,3 +4536,4 @@
 - **Dec 27, 01:56 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 27, 02:32 PM** - SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 27, 03:07 PM** - Top 5 of 2026: National Security (payload)
+- **Dec 27, 03:42 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
