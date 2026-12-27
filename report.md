@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 1 | 9 | 18 |
-| breaking_defense | 0 | 0 | 8 | 17 |
+| payload | 0 | 1 | 8 | 18 |
+| breaking_defense | 0 | 0 | 9 | 18 |
 | spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4528,3 +4528,4 @@
 - **Dec 27, 12:36 AM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 27, 01:11 AM** - Top 5 of 2026: Lunar (payload)
 - **Dec 27, 01:46 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 27, 11:02 AM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
