@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 0 | 9 | 17 |
-| breaking_defense | 0 | 0 | 8 | 17 |
+| breaking_defense | 0 | 0 | 9 | 18 |
 | spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4534,3 +4534,4 @@
 - **Dec 27, 12:46 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 27, 01:22 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
 - **Dec 27, 01:56 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
+- **Dec 27, 02:32 PM** - SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
