@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 9 | 18 |
 | breaking_defense | 0 | 0 | 8 | 17 |
-| spacenews | 0 | 0 | 8 | 16 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4524,3 +4524,4 @@
 - **Dec 26, 10:16 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 26, 10:52 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 26, 11:26 PM** - Top 5 of 2026: Lunar (payload)
+- **Dec 27, 12:02 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
