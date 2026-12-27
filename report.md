@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 9 | 18 |
 | breaking_defense | 0 | 0 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4533,3 +4533,4 @@
 - **Dec 27, 12:11 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 27, 12:46 PM** - Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (breaking_defense)
 - **Dec 27, 01:22 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
+- **Dec 27, 01:56 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
