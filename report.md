@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 0 | 0 | 8 | 17 |
-| breaking_defense | 0 | 0 | 9 | 18 |
-| spacenews | 0 | 0 | 9 | 17 |
+| payload | 1 | 1 | 9 | 18 |
+| breaking_defense | 0 | 0 | 9 | 17 |
+| spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4559,3 +4559,4 @@
 - **Dec 28, 12:12 PM** - Exclusive: Xona Loses Test Sat, Says Service Still on Track (payload)
 - **Dec 28, 12:47 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
 - **Dec 28, 01:22 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
+- **Dec 28, 01:57 PM** - Top 5 of 2026: Nuclear (payload)

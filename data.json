@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-28T00:03:05.486449+00:00",
-    "trigger_count": 6,
-    "current_item_id": "b5906004caf174b4c2693d9b242818b3",
+    "trigger_count": 0,
+    "current_item_id": "61f6e1ce6012dad971ef2d2f8dd8b9bd",
     "data": [
         {
             "id": "ca58f915dff9073bc61096bc6e14c8c8",
@@ -10052,6 +10052,18 @@
                 "2026-07-17T04:29:20.811118Z",
                 "2026-07-17T12:14:41.821910Z",
                 "2026-07-17T15:14:52.435032Z"
+            ]
+        },
+        {
+            "id": "61f6e1ce6012dad971ef2d2f8dd8b9bd",
+            "source": "payload",
+            "text": "Top 5 of 2026: Nuclear",
+            "source_link": "https://payloadspace.com/top-5-of-2026-nuclear/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-28T13:57:03.160099Z",
+            "shown_at": [
+                "2026-12-28T13:57:04.041728Z"
             ]
         }
     ]
