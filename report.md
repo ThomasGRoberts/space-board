@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 1 | 9 | 17 |
-| breaking_defense | 0 | 0 | 8 | 17 |
-| spacenews | 0 | 0 | 9 | 18 |
+| payload | 1 | 1 | 8 | 17 |
+| breaking_defense | 0 | 0 | 9 | 18 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4564,3 +4564,4 @@
 - **Dec 28, 03:06 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 28, 03:42 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 28, 04:17 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 28, 04:52 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
