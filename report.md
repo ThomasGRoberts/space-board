@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 8 | 17 |
-| breaking_defense | 0 | 0 | 8 | 17 |
+| breaking_defense | 0 | 0 | 9 | 18 |
 | spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4573,3 +4573,4 @@
 - **Dec 28, 08:29 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 28, 09:02 PM** - Top 5 of 2026: Nuclear (payload)
 - **Dec 28, 09:36 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 28, 10:12 PM** - The changing landscape of military space (breaking_defense)
