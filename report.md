@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 8 | 17 |
-| breaking_defense | 0 | 0 | 8 | 17 |
-| spacenews | 0 | 0 | 9 | 18 |
+| breaking_defense | 0 | 0 | 9 | 18 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4570,3 +4570,4 @@
 - **Dec 28, 06:36 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 28, 07:17 PM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 28, 07:52 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 28, 08:29 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
