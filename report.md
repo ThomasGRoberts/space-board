@@ -2,14 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 1 | 9 | 17 |
+| payload | 1 | 1 | 8 | 17 |
 | breaking_defense | 0 | 0 | 9 | 18 |
-| spacenews | 0 | 0 | 9 | 18 |
+| spacenews | 0 | 0 | 9 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
 
-- **Jul 13, 09:45 PM** - L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network (spacenews)
 - **Jul 13, 10:24 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 13, 11:05 PM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 14, 12:25 AM** - Flexell Space raises $20 Million in Series A round (spacenews)
@@ -62,7 +61,6 @@
 - **Jul 16, 11:44 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 17, 12:59 AM** - SpaceX aborts Starship Flight 13 launch attempt (spacenews)
 - **Jul 17, 03:54 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
-- **Jul 17, 04:29 AM** - L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network (spacenews)
 - **Jul 17, 05:09 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 17, 06:54 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 17, 08:09 AM** - Space acquisition and NRO picks face SASC (spacenews)
@@ -72,10 +70,8 @@
 - **Jul 17, 10:29 AM** - Serbia signs the Artemis Accords (spacenews)
 - **Jul 17, 11:04 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 17, 11:39 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
-- **Jul 17, 12:14 PM** - L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network (spacenews)
 - **Jul 17, 01:29 PM** - SpaceX’s only problem is finding more space to work with (spacenews)
 - **Jul 17, 02:39 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
-- **Jul 17, 03:14 PM** - L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network (spacenews)
 - **Jul 17, 04:29 PM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 17, 05:39 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 17, 07:24 PM** - Schiess likely to sail through Space Force chief confirmation (breaking_defense)

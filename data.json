@@ -1,9 +1,22 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-28T00:03:05.486449+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-29T00:02:53.107458+00:00",
+    "trigger_count": 1,
     "current_item_id": "588161788bc412210d40829608ddf528",
     "data": [
+        {
+            "id": "61f6e1ce6012dad971ef2d2f8dd8b9bd",
+            "source": "payload",
+            "text": "Top 5 of 2026: Nuclear",
+            "source_link": "https://payloadspace.com/top-5-of-2026-nuclear/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-28T13:57:03.160099Z",
+            "shown_at": [
+                "2026-12-28T13:57:04.041728Z",
+                "2026-12-28T21:02:33.813092Z"
+            ]
+        },
         {
             "id": "ca58f915dff9073bc61096bc6e14c8c8",
             "source": "payload",
@@ -10053,34 +10066,6 @@
                 "2026-07-19T14:49:40.443132Z",
                 "2026-07-19T18:24:46.609838Z",
                 "2026-07-20T11:04:55.186917Z"
-            ]
-        },
-        {
-            "id": "b9a531d052149079304b9790a01df8af",
-            "source": "spacenews",
-            "text": "L3Harris, Sierra Space to build 36 satellites to expand U.S. missile-tracking network",
-            "source_link": "https://spacenews.com/l3harris-sierra-space-to-build-36-satellites-to-expand-u-s-missile-tracking-network/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T21:44:59.194255Z",
-            "shown_at": [
-                "2026-07-13T21:45:00.150578Z",
-                "2026-07-17T04:29:20.811118Z",
-                "2026-07-17T12:14:41.821910Z",
-                "2026-07-17T15:14:52.435032Z"
-            ]
-        },
-        {
-            "id": "61f6e1ce6012dad971ef2d2f8dd8b9bd",
-            "source": "payload",
-            "text": "Top 5 of 2026: Nuclear",
-            "source_link": "https://payloadspace.com/top-5-of-2026-nuclear/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-28T13:57:03.160099Z",
-            "shown_at": [
-                "2026-12-28T13:57:04.041728Z",
-                "2026-12-28T21:02:33.813092Z"
             ]
         }
     ]
