@@ -4,7 +4,7 @@
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 1 | 9 | 18 |
 | breaking_defense | 0 | 0 | 9 | 17 |
-| spacenews | 0 | 0 | 8 | 17 |
+| spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4574,3 +4574,4 @@
 - **Dec 28, 11:22 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 28, 11:56 PM** - The changing landscape of military space (breaking_defense)
 - **Dec 29, 12:32 AM** - Top 5 of 2026: Lunar (payload)
+- **Dec 29, 01:07 AM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
