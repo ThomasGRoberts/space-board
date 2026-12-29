@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 1 | 8 | 17 |
+| payload | 1 | 1 | 9 | 18 |
 | breaking_defense | 0 | 0 | 9 | 18 |
-| spacenews | 0 | 0 | 9 | 17 |
+| spacenews | 0 | 0 | 8 | 17 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4573,3 +4573,4 @@
 - **Dec 28, 10:47 PM** - 2026 Wrapped: Launch Crunch (payload)
 - **Dec 28, 11:22 PM** - Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat (spacenews)
 - **Dec 28, 11:56 PM** - The changing landscape of military space (breaking_defense)
+- **Dec 29, 12:32 AM** - Top 5 of 2026: Lunar (payload)
