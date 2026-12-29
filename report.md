@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 2 | 11 | 19 |
-| breaking_defense | 0 | 0 | 9 | 18 |
+| breaking_defense | 0 | 0 | 10 | 19 |
 | spacenews | 0 | 0 | 6 | 15 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4596,3 +4596,4 @@
 - **Dec 29, 08:56 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 29, 09:32 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 29, 10:06 PM** - Top 5 of 2026: National Security (payload)
+- **Dec 29, 10:42 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
