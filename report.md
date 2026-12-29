@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 9 | 17 |
+| payload | 1 | 2 | 10 | 18 |
 | breaking_defense | 0 | 0 | 8 | 17 |
 | spacenews | 0 | 0 | 9 | 18 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4584,3 +4584,4 @@
 - **Dec 29, 01:57 PM** - Top 5 of 2026: Satcom (payload)
 - **Dec 29, 02:32 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 29, 03:06 PM** - Italian startup Space Industries maps growth plans for new factory (spacenews)
+- **Dec 29, 03:41 PM** - SpaceX Starship’s First Double Catch Marks Start of Full Reusability (payload)
