@@ -2,9 +2,9 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 12 | 20 |
-| breaking_defense | 0 | 0 | 10 | 19 |
-| spacenews | 0 | 0 | 4 | 13 |
+| payload | 1 | 2 | 11 | 20 |
+| breaking_defense | 0 | 0 | 11 | 20 |
+| spacenews | 0 | 0 | 4 | 12 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4589,3 +4589,4 @@
 - **Dec 30, 12:27 AM** - Top 5 of 2026: National Security (payload)
 - **Dec 30, 01:03 AM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 30, 01:37 AM** - 2026 Wrapped: Funding Boom (payload)
+- **Dec 30, 11:03 AM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
