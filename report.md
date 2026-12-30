@@ -2,8 +2,8 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 12 | 21 |
-| breaking_defense | 0 | 0 | 13 | 21 |
+| payload | 1 | 2 | 13 | 22 |
+| breaking_defense | 0 | 0 | 12 | 21 |
 | spacenews | 0 | 0 | 1 | 9 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4598,3 +4598,4 @@
 - **Dec 30, 02:37 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 30, 03:12 PM** - Top 5 of 2026: Satcom (payload)
 - **Dec 30, 03:47 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
+- **Dec 30, 04:22 PM** - Top 5 of 2026: Satcom (payload)
