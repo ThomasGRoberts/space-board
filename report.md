@@ -3,8 +3,8 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 2 | 13 | 23 |
-| breaking_defense | 0 | 0 | 12 | 22 |
-| spacenews | 0 | 0 | 0 | 7 |
+| breaking_defense | 1 | 1 | 13 | 23 |
+| spacenews | 0 | 0 | 0 | 6 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
@@ -4607,3 +4607,4 @@
 - **Dec 30, 07:52 PM** - Top 5 of 2026: Commercial Deep Space (payload)
 - **Dec 30, 08:26 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 30, 09:02 PM** - Top 5 of 2026: Commercial Deep Space (payload)
+- **Dec 30, 09:37 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
