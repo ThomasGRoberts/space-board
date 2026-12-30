@@ -2,14 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 11 | 20 |
+| payload | 1 | 2 | 11 | 19 |
 | breaking_defense | 0 | 0 | 10 | 19 |
 | spacenews | 0 | 0 | 5 | 14 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
 
-- **Jul 13, 10:24 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 13, 11:05 PM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 14, 12:25 AM** - Flexell Space raises $20 Million in Series A round (spacenews)
 - **Jul 14, 12:24 PM** - U.K. government preparing to release new space strategy (spacenews)
@@ -20,7 +19,6 @@
 - **Jul 14, 07:29 PM** - Space acquisition and NRO picks face SASC (spacenews)
 - **Jul 14, 10:35 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 14, 11:45 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
-- **Jul 15, 07:45 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 15, 08:59 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 15, 09:35 AM** - Isaacman attends Soyuz launch of ISS crew (spacenews)
 - **Jul 15, 10:45 AM** - Japan seeks to ramp up launch activity (spacenews)
@@ -29,7 +27,6 @@
 - **Jul 15, 01:15 PM** - Icarus Robotics taps KULR to provide batteries for Space Station robots (spacenews)
 - **Jul 15, 01:55 PM** - Laying the groundwork for the first human mission to Mars (spacenews)
 - **Jul 15, 02:35 PM** - Startup working with University of Texas focuses on trapping small debris (spacenews)
-- **Jul 15, 05:39 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 15, 06:20 PM** - Saltzman’s farewell warning: Prepare for war in space to preserve peace (spacenews)
 - **Jul 15, 06:54 PM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 15, 07:35 PM** - Commercial Space Federation Launches State and Local Council to Align States on National Space Capacity and Strengthen the U.S. Industrial Base (spacenews)
@@ -38,13 +35,11 @@
 - **Jul 15, 09:59 PM** - Isaacman attends Soyuz launch of ISS crew (spacenews)
 - **Jul 15, 11:09 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 16, 12:19 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
-- **Jul 16, 12:54 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 16, 01:29 AM** - Space acquisition and NRO picks face SASC (spacenews)
 - **Jul 16, 04:39 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 16, 06:29 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 16, 07:05 AM** - Swissto12 raises $70 million to accelerate small GEO satellite production (spacenews)
 - **Jul 16, 08:55 AM** - Isaacman attends Soyuz launch of ISS crew (spacenews)
-- **Jul 16, 10:05 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 16, 11:59 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 16, 12:35 PM** - Office of Space Commerce makes its case for mission authorization (spacenews)
 - **Jul 16, 01:14 PM** - Bluestaq Launches BLUESTAQ / ARQ Defense-Grade Data Infrastructure Now Available for Commercial, Government, and Enterprise Organizations (spacenews)
@@ -62,7 +57,6 @@
 - **Jul 17, 12:59 AM** - SpaceX aborts Starship Flight 13 launch attempt (spacenews)
 - **Jul 17, 03:54 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 17, 05:09 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
-- **Jul 17, 06:54 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 17, 08:09 AM** - Space acquisition and NRO picks face SASC (spacenews)
 - **Jul 17, 08:44 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 17, 09:19 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
@@ -79,10 +73,8 @@
 - **Jul 17, 08:34 PM** - Swissto12 raises $70 million to accelerate small GEO satellite production (spacenews)
 - **Jul 17, 09:09 PM** - Schiess likely to sail through Space Force chief confirmation (breaking_defense)
 - **Jul 17, 10:19 PM** - Icarus Robotics taps KULR to provide batteries for Space Station robots (spacenews)
-- **Jul 17, 10:54 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 17, 11:29 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 12:05 AM** - NASA terminates Draper lunar lander mission (spacenews)
-- **Jul 18, 12:44 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 18, 01:19 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 01:53 AM** - U.K. government preparing to release new space strategy (spacenews)
 - **Jul 18, 03:04 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
@@ -90,7 +82,6 @@
 - **Jul 18, 04:14 AM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 18, 04:49 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 18, 05:24 AM** - SpaceX’s only problem is finding more space to work with (spacenews)
-- **Jul 18, 05:59 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 18, 06:34 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 07:09 AM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 18, 07:44 AM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
@@ -102,7 +93,6 @@
 - **Jul 18, 11:14 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 18, 11:49 AM** - U.K. government preparing to release new space strategy (spacenews)
 - **Jul 18, 12:24 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
-- **Jul 18, 12:59 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 18, 01:34 PM** - Japan seeks to ramp up launch activity (spacenews)
 - **Jul 18, 02:09 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 02:44 PM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
@@ -134,13 +124,11 @@
 - **Jul 19, 12:29 PM** - Satellite investment sets annual record halfway through 2026 (spacenews)
 - **Jul 19, 01:05 PM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 19, 01:39 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
-- **Jul 19, 02:49 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 19, 03:24 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 19, 03:59 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 19, 04:34 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 19, 05:14 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 19, 05:49 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
-- **Jul 19, 06:24 PM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 19, 07:34 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 19, 08:09 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 19, 08:44 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
@@ -158,7 +146,6 @@
 - **Jul 20, 08:39 AM** - SpaceX launches 21 satellites for military data network  (spacenews)
 - **Jul 20, 09:19 AM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
 - **Jul 20, 10:29 AM** - Isaacman attends Soyuz launch of ISS crew (spacenews)
-- **Jul 20, 11:04 AM** - Reditus readies first launch of its re-entry vehicle/hypersonic target (breaking_defense)
 - **Jul 20, 11:39 AM** - AI rocket engine startup LegendSpace raises $29.5 million angel round (spacenews)
 - **Jul 20, 12:14 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 20, 01:24 PM** - Pipelines to payloads: risk management lessons for the space economy (spacenews)
