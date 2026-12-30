@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 13 | 24 |
+| payload | 1 | 2 | 13 | 23 |
 | breaking_defense | 1 | 1 | 13 | 23 |
 | spacenews | 0 | 0 | 0 | 6 |
 | nyt | 0 | 0 | 0 | 0 |
