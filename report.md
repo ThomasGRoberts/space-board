@@ -4600,3 +4600,4 @@
 - **Dec 30, 03:47 PM** - SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations (breaking_defense)
 - **Dec 30, 04:22 PM** - Top 5 of 2026: Satcom (payload)
 - **Dec 30, 04:56 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 30, 05:32 PM** - Top 5 of 2026: Satcom (payload)
