@@ -1,8 +1,8 @@
 {
     "version": "2",
     "last_run_datetime": "2026-12-30T00:02:32.197991+00:00",
-    "trigger_count": 6,
-    "current_item_id": "9db57554423e09a63181ba5a3a67315c",
+    "trigger_count": 0,
+    "current_item_id": "583b98d6ef8be32ae12594fece22902f",
     "data": [
         {
             "id": "076d9272bf5c457a92cb3860437f1c58",
@@ -10087,6 +10087,18 @@
                 "2026-07-13T23:05:31.282962Z",
                 "2026-07-16T19:19:41.665886Z",
                 "2026-07-18T07:09:12.789727Z"
+            ]
+        },
+        {
+            "id": "583b98d6ef8be32ae12594fece22902f",
+            "source": "payload",
+            "text": "Top 5 of 2026: Commercial Deep Space",
+            "source_link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-30T13:56:57.766248Z",
+            "shown_at": [
+                "2026-12-30T13:56:58.397661Z"
             ]
         }
     ]
