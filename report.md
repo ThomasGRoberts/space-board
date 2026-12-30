@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 1 | 2 | 11 | 20 |
-| breaking_defense | 0 | 0 | 10 | 19 |
+| breaking_defense | 0 | 0 | 11 | 20 |
 | spacenews | 0 | 0 | 5 | 13 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4587,3 +4587,4 @@
 - **Dec 29, 11:17 PM** - Top 5 of 2026: Satcom (payload)
 - **Dec 29, 11:52 PM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
 - **Dec 30, 12:27 AM** - Top 5 of 2026: National Security (payload)
+- **Dec 30, 01:03 AM** - In space, riding the (solar) storm: 2026 in review (breaking_defense)
