@@ -2,15 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| payload | 1 | 2 | 13 | 24 |
 | breaking_defense | 1 | 1 | 13 | 23 |
+| payload | 1 | 2 | 13 | 24 |
 | spacenews | 0 | 0 | 0 | 5 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
 
-- **Jul 13, 11:05 PM** - Defense spending lifts Europe’s space economy (spacenews)
-- **Jul 14, 12:25 AM** - Flexell Space raises $20 Million in Series A round (spacenews)
 - **Jul 14, 12:24 PM** - U.K. government preparing to release new space strategy (spacenews)
 - **Jul 14, 01:49 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 14, 03:05 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
@@ -48,7 +46,6 @@
 - **Jul 16, 03:44 PM** - Defense Innovation Unit seeks commercial path to deliver electrical power from orbit (spacenews)
 - **Jul 16, 04:54 PM** - Schiess likely to sail through Space Force chief confirmation (breaking_defense)
 - **Jul 16, 05:29 PM** - Defense Innovation Unit seeks commercial path to deliver electrical power from orbit (spacenews)
-- **Jul 16, 07:19 PM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 16, 08:29 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 16, 09:09 PM** - SpaceX launches 21 satellites for military data network  (spacenews)
 - **Jul 16, 09:45 PM** - Nature study identifies a new way to spot nuclear weapons in orbit (spacenews)
@@ -83,7 +80,6 @@
 - **Jul 18, 04:49 AM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 18, 05:24 AM** - SpaceX’s only problem is finding more space to work with (spacenews)
 - **Jul 18, 06:34 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
-- **Jul 18, 07:09 AM** - Defense spending lifts Europe’s space economy (spacenews)
 - **Jul 18, 07:44 AM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 18, 08:19 AM** - Skyroot Aerospace reaches orbit on first Vikram-1 launch (spacenews)
 - **Jul 18, 08:54 AM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
@@ -155,7 +151,6 @@
 - **Jul 20, 04:54 PM** - Space Force awards Slingshot $69 million for AI-enabled training technology (spacenews)
 - **Jul 20, 05:29 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 20, 06:04 PM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
-- **Jul 20, 06:39 PM** - Flexell Space raises $20 Million in Series A round (spacenews)
 - **Jul 20, 07:14 PM** - Dark Sky Defenders Raise Alarm Along the Border of West Texas (nyt)
 - **Jul 20, 07:49 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 20, 08:24 PM** - SpaceX launches 21 satellites for military data network  (spacenews)

@@ -1,9 +1,37 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-30T00:02:32.197991+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2026-12-31T00:02:45.310291+00:00",
+    "trigger_count": 1,
     "current_item_id": "e1dd78c71ba19d9d505033e6cc7a32b5",
     "data": [
+        {
+            "id": "e1dd78c71ba19d9d505033e6cc7a32b5",
+            "source": "breaking_defense",
+            "text": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+            "source_link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-30T21:37:00.615013Z",
+            "shown_at": [
+                "2026-12-30T21:37:01.328702Z",
+                "2026-12-30T22:47:04.634799Z",
+                "2026-12-30T23:58:51.931954Z"
+            ]
+        },
+        {
+            "id": "583b98d6ef8be32ae12594fece22902f",
+            "source": "payload",
+            "text": "Top 5 of 2026: Commercial Deep Space",
+            "source_link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-30T13:56:57.766248Z",
+            "shown_at": [
+                "2026-12-30T13:56:58.397661Z",
+                "2026-12-30T19:52:04.633777Z",
+                "2026-12-30T21:02:37.912868Z"
+            ]
+        },
         {
             "id": "076d9272bf5c457a92cb3860437f1c58",
             "source": "payload",
@@ -10072,61 +10100,6 @@
                 "2026-07-18T01:53:56.431661Z",
                 "2026-07-18T10:04:51.495649Z",
                 "2026-07-18T11:49:33.671797Z"
-            ]
-        },
-        {
-            "id": "586eb0827b96364aa9bec80363ac1a22",
-            "source": "spacenews",
-            "text": "Flexell Space raises $20 Million in Series A round",
-            "source_link": "https://spacenews.com/flexell-space-raises-20-million-in-series-a-round/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-14T00:25:05.836465Z",
-            "shown_at": [
-                "2026-07-14T00:25:06.954465Z",
-                "2026-07-20T18:39:29.979838Z"
-            ]
-        },
-        {
-            "id": "2cb5c4e3d8f185059fc7744a5c0d68e3",
-            "source": "spacenews",
-            "text": "Defense spending lifts Europe’s space economy",
-            "source_link": "https://spacenews.com/defense-spending-lifts-europes-space-economy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-13T23:05:29.824473Z",
-            "shown_at": [
-                "2026-07-13T23:05:31.282962Z",
-                "2026-07-16T19:19:41.665886Z",
-                "2026-07-18T07:09:12.789727Z"
-            ]
-        },
-        {
-            "id": "583b98d6ef8be32ae12594fece22902f",
-            "source": "payload",
-            "text": "Top 5 of 2026: Commercial Deep Space",
-            "source_link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-30T13:56:57.766248Z",
-            "shown_at": [
-                "2026-12-30T13:56:58.397661Z",
-                "2026-12-30T19:52:04.633777Z",
-                "2026-12-30T21:02:37.912868Z"
-            ]
-        },
-        {
-            "id": "e1dd78c71ba19d9d505033e6cc7a32b5",
-            "source": "breaking_defense",
-            "text": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
-            "source_link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-30T21:37:00.615013Z",
-            "shown_at": [
-                "2026-12-30T21:37:01.328702Z",
-                "2026-12-30T22:47:04.634799Z",
-                "2026-12-30T23:58:51.931954Z"
             ]
         }
     ]
