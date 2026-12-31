@@ -4612,3 +4612,4 @@
 - **Dec 31, 01:41 AM** - Top 5 of 2026: Lunar (payload)
 - **Dec 31, 11:02 AM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 31, 11:37 AM** - Top 5 of 2026: Commercial Deep Space (payload)
+- **Dec 31, 12:12 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
