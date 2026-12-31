@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 1 | 13 | 24 |
-| payload | 1 | 2 | 12 | 24 |
+| payload | 1 | 2 | 13 | 25 |
 | spacenews | 0 | 0 | 0 | 3 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4613,3 +4613,4 @@
 - **Dec 31, 11:02 AM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 31, 11:37 AM** - Top 5 of 2026: Commercial Deep Space (payload)
 - **Dec 31, 12:12 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 31, 12:51 PM** - Top 5 of 2026: Nuclear (payload)
