@@ -4630,3 +4630,4 @@
 - **Dec 31, 09:02 PM** - Top 5 of 2026: ISAM (payload)
 - **Dec 31, 09:36 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
 - **Dec 31, 10:11 PM** - Top 5 of 2026: Nuclear (payload)
+- **Dec 31, 10:48 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
