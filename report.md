@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 1 | 1 | 13 | 25 |
+| breaking_defense | 2 | 2 | 14 | 25 |
 | payload | 1 | 2 | 13 | 25 |
 | spacenews | 0 | 0 | 0 | 2 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4616,3 +4616,4 @@
 - **Dec 31, 12:51 PM** - Top 5 of 2026: Nuclear (payload)
 - **Dec 31, 01:26 PM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
 - **Dec 31, 02:02 PM** - Top 5 of 2026: ISAM (payload)
+- **Dec 31, 02:37 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
