@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 1 | 13 | 24 |
-| payload | 1 | 2 | 13 | 24 |
+| payload | 1 | 2 | 13 | 25 |
 | spacenews | 0 | 0 | 0 | 4 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4609,3 +4609,4 @@
 - **Dec 30, 11:58 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
 - **Dec 31, 12:32 AM** - Top 5 of 2026: Satcom (payload)
 - **Dec 31, 01:07 AM** - SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations (breaking_defense)
+- **Dec 31, 01:41 AM** - Top 5 of 2026: Lunar (payload)
