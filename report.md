@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 1 | 2 | 13 | 26 |
-| payload | 1 | 2 | 13 | 26 |
+| payload | 1 | 2 | 14 | 26 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4607,3 +4607,4 @@
 - **Dec 31, 10:48 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
 - **Dec 31, 11:21 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 31, 11:57 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
+- **Jan 01, 12:32 AM** - Top 5 of 2026: Lunar (payload)
