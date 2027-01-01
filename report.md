@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 2 | 13 | 26 |
-| payload | 1 | 2 | 13 | 26 |
+| payload | 1 | 2 | 14 | 27 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4621,3 +4621,4 @@
 - **Jan 01, 03:41 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
 - **Jan 01, 04:17 PM** - Top 5 of 2026: ISAM (payload)
 - **Jan 01, 04:51 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
+- **Jan 01, 05:27 PM** - Top 5 of 2026: Commercial Deep Space (payload)
