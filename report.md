@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | breaking_defense | 0 | 2 | 13 | 26 |
-| payload | 1 | 2 | 13 | 26 |
+| payload | 1 | 2 | 14 | 27 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4617,3 +4617,4 @@
 - **Jan 01, 01:21 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
 - **Jan 01, 01:56 PM** - Top 5 of 2026: Reentry (payload)
 - **Jan 01, 02:33 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
+- **Jan 01, 03:06 PM** - Top 5 of 2026: Commercial Deep Space (payload)
