@@ -1,9 +1,41 @@
 {
     "version": "2",
-    "last_run_datetime": "2026-12-31T00:02:45.310291+00:00",
-    "trigger_count": 0,
+    "last_run_datetime": "2027-01-01T00:02:37.992332+00:00",
+    "trigger_count": 1,
     "current_item_id": "38484ca06957f00592cec8f8d5ab6d37",
     "data": [
+        {
+            "id": "38484ca06957f00592cec8f8d5ab6d37",
+            "source": "breaking_defense",
+            "text": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+            "source_link": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-31T14:36:59.393018Z",
+            "shown_at": [
+                "2026-12-31T14:37:00.130699Z",
+                "2026-12-31T16:56:55.768536Z",
+                "2026-12-31T18:06:51.437850Z",
+                "2026-12-31T19:17:04.371316Z",
+                "2026-12-31T20:26:52.838460Z",
+                "2026-12-31T21:36:49.574855Z",
+                "2026-12-31T23:57:02.098080Z"
+            ]
+        },
+        {
+            "id": "580fc8146293eed09ab6dceb01cc5f87",
+            "source": "payload",
+            "text": "Top 5 of 2026: ISAM",
+            "source_link": "https://payloadspace.com/2026-top-5-isam/",
+            "shown": true,
+            "type": "news",
+            "fetched_datetime": "2026-12-31T14:02:32.457180Z",
+            "shown_at": [
+                "2026-12-31T14:02:33.032863Z",
+                "2026-12-31T16:22:00.779143Z",
+                "2026-12-31T21:02:33.637190Z"
+            ]
+        },
         {
             "id": "e1dd78c71ba19d9d505033e6cc7a32b5",
             "source": "breaking_defense",
@@ -10068,86 +10100,6 @@
                 "2026-07-19T15:59:32.147363Z",
                 "2026-07-19T17:49:36.269912Z",
                 "2026-07-19T19:34:53.410663Z"
-            ]
-        },
-        {
-            "id": "f5bea184ddfa012df4200bca0ee33a5c",
-            "source": "nyt",
-            "text": "Dark Sky Defenders Raise Alarm Along the Border of West Texas",
-            "source_link": "https://www.nytimes.com/2026/07/14/science/texas-astronomy-dark-sky-border.html",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-14T13:49:25.647354Z",
-            "shown_at": [
-                "2026-07-14T13:49:29.914786Z",
-                "2026-07-14T17:35:25.154241Z",
-                "2026-07-14T23:45:04.656224Z",
-                "2026-07-15T08:59:36.221966Z",
-                "2026-07-16T00:19:46.899477Z",
-                "2026-07-17T03:54:31.919951Z",
-                "2026-07-18T03:04:59.105785Z",
-                "2026-07-18T04:49:11.194555Z",
-                "2026-07-18T10:39:23.703830Z",
-                "2026-07-18T12:24:30.721281Z",
-                "2026-07-18T23:28:55.245835Z",
-                "2026-07-19T02:59:11.197104Z",
-                "2026-07-19T09:59:28.079043Z",
-                "2026-07-19T13:39:21.761384Z",
-                "2026-07-19T20:44:30.670714Z",
-                "2026-07-20T17:29:12.131664Z",
-                "2026-07-20T19:14:23.038320Z",
-                "2026-07-20T22:44:38.489668Z",
-                "2026-07-21T02:19:23.733654Z",
-                "2026-07-21T04:49:52.356748Z",
-                "2026-07-21T08:19:39.787529Z",
-                "2026-07-21T10:39:16.911164Z"
-            ]
-        },
-        {
-            "id": "07375351b12fbd67cd03c4aef519ae1c",
-            "source": "spacenews",
-            "text": "U.K. government preparing to release new space strategy",
-            "source_link": "https://spacenews.com/u-k-government-preparing-to-release-new-space-strategy/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-07-14T12:24:49.720440Z",
-            "shown_at": [
-                "2026-07-14T12:24:50.479808Z",
-                "2026-07-18T01:53:56.431661Z",
-                "2026-07-18T10:04:51.495649Z",
-                "2026-07-18T11:49:33.671797Z"
-            ]
-        },
-        {
-            "id": "580fc8146293eed09ab6dceb01cc5f87",
-            "source": "payload",
-            "text": "Top 5 of 2026: ISAM",
-            "source_link": "https://payloadspace.com/2026-top-5-isam/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-31T14:02:32.457180Z",
-            "shown_at": [
-                "2026-12-31T14:02:33.032863Z",
-                "2026-12-31T16:22:00.779143Z",
-                "2026-12-31T21:02:33.637190Z"
-            ]
-        },
-        {
-            "id": "38484ca06957f00592cec8f8d5ab6d37",
-            "source": "breaking_defense",
-            "text": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
-            "source_link": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
-            "shown": true,
-            "type": "news",
-            "fetched_datetime": "2026-12-31T14:36:59.393018Z",
-            "shown_at": [
-                "2026-12-31T14:37:00.130699Z",
-                "2026-12-31T16:56:55.768536Z",
-                "2026-12-31T18:06:51.437850Z",
-                "2026-12-31T19:17:04.371316Z",
-                "2026-12-31T20:26:52.838460Z",
-                "2026-12-31T21:36:49.574855Z",
-                "2026-12-31T23:57:02.098080Z"
             ]
         }
     ]
