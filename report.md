@@ -2,7 +2,7 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 2 | 13 | 26 |
+| breaking_defense | 0 | 2 | 14 | 27 |
 | payload | 1 | 2 | 13 | 26 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
@@ -4628,3 +4628,4 @@
 - **Jan 01, 07:47 PM** - Top 5 of 2026: Nuclear (payload)
 - **Jan 01, 08:22 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
 - **Jan 01, 08:56 PM** - Top 5 of 2026: Nuclear (payload)
+- **Jan 01, 09:32 PM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
