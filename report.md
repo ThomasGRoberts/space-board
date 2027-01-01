@@ -4608,3 +4608,4 @@
 - **Dec 31, 11:21 PM** - Top 5 of 2026: Lunar (payload)
 - **Dec 31, 11:57 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
 - **Jan 01, 12:32 AM** - Top 5 of 2026: Lunar (payload)
+- **Jan 01, 01:07 AM** - Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond (breaking_defense)
