@@ -2,14 +2,13 @@
 
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
-| breaking_defense | 0 | 1 | 14 | 27 |
 | payload | 1 | 2 | 13 | 26 |
+| breaking_defense | 0 | 1 | 13 | 26 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
 
 # Shown Order
 
-- **Jul 14, 03:05 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 14, 06:55 PM** - The Space Force faces growing pains. Here’s how the next chief can help. (breaking_defense)
 - **Jul 14, 07:29 PM** - Space acquisition and NRO picks face SASC (spacenews)
 - **Jul 14, 10:35 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
@@ -44,7 +43,6 @@
 - **Jul 16, 09:09 PM** - SpaceX launches 21 satellites for military data network  (spacenews)
 - **Jul 16, 09:45 PM** - Nature study identifies a new way to spot nuclear weapons in orbit (spacenews)
 - **Jul 16, 11:09 PM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
-- **Jul 16, 11:44 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 17, 12:59 AM** - SpaceX aborts Starship Flight 13 launch attempt (spacenews)
 - **Jul 17, 05:09 AM** - SDA awards L3Harris, Sierra  $1.75B for missile defense satellites (breaking_defense)
 - **Jul 17, 08:09 AM** - Space acquisition and NRO picks face SASC (spacenews)
@@ -78,7 +76,6 @@
 - **Jul 18, 01:34 PM** - Japan seeks to ramp up launch activity (spacenews)
 - **Jul 18, 02:09 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 02:44 PM** - On eve of retirement, Saltzman champions military’s role as ‘ballast’ for democracy (breaking_defense)
-- **Jul 18, 03:19 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 18, 03:54 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
 - **Jul 18, 04:29 PM** - Schiess likely to sail through Space Force chief confirmation (breaking_defense)
 - **Jul 18, 05:04 PM** - Pentagon awards $7.1 million to expand U.S. production of cover glass for satellites (spacenews)
@@ -103,11 +100,8 @@
 - **Jul 19, 12:29 PM** - Satellite investment sets annual record halfway through 2026 (spacenews)
 - **Jul 19, 01:05 PM** - SDA resumes data relay satellite launch following tech fixes (breaking_defense)
 - **Jul 19, 03:24 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
-- **Jul 19, 03:59 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 19, 04:34 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 19, 05:14 PM** - Rare Pair of Improbably Light ‘Super-Puff’ Planets Is Discovered (nyt)
-- **Jul 19, 05:49 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
-- **Jul 19, 07:34 PM** - Antaris™ Establishes Aeonyx™ to Advance All-Domain Mission Virtualization for Defense (spacenews)
 - **Jul 19, 08:09 PM** - DIU seeking ‘near-term’ power-beaming satellite demo (breaking_defense)
 - **Jul 19, 09:19 PM** - Commercial Space Federation Launches State and Local Council to Align States on National Space Capacity and Strengthen the U.S. Industrial Base (spacenews)
 - **Jul 19, 11:04 PM** - Laying the groundwork for the first human mission to Mars (spacenews)
