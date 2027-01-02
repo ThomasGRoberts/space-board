@@ -3,7 +3,7 @@
 | Source | Fetched (Last 1 Day) | Fetched (Last 2 Days) | Shown (Last 1 Day) | Shown (Last 2 Days) |
 |--------|------------------|------------------|----------------|----------------|
 | payload | 0 | 1 | 13 | 26 |
-| breaking_defense | 0 | 0 | 13 | 26 |
+| breaking_defense | 0 | 0 | 14 | 27 |
 | spacenews | 0 | 0 | 0 | 0 |
 | nyt | 0 | 0 | 0 | 0 |
 
@@ -4640,3 +4640,4 @@
 - **Jan 02, 03:06 PM** - Top 5 of 2026: Nuclear (payload)
 - **Jan 02, 03:42 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
 - **Jan 02, 04:16 PM** - Top 5 of 2026: Reentry (payload)
+- **Jan 02, 04:51 PM** - Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview (breaking_defense)
